@@ -112,35 +112,44 @@ export async function handleAiCall(request, env) {
   }
 
   // ── 6. Gọi AI API ────────────────────────────────────────────────
-  console.log(`[ai-call] model="${model}" type=${modelType} role=${profile.role} source=${modelSource}`);
-
+  const queue = [...new Set(model.split(/[,;\n]+/).map(s => s.trim()).filter(Boolean))];
+  if (!queue.length) return json({ error: 'Danh sách model trống.' }, 400);
   let aiData;
-  try {
-    const r = await fetch(`${AI_API_BASE_URL}/chat/completions`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${AI_API_KEY}` },
-      body: JSON.stringify({ model, messages, ...extra })
-    });
-    if (!r.ok) {
-      const t = await r.text();
-
-      const isModelMissing =
-        t.includes('not_found_error') ||
-        t.includes('model_not_found') ||
-        t.includes('is not available');
-      if (isModelMissing) {
-        console.error(`AI model unavailable: "${model}" — ${t}`);
-        return json({
-          error: 'Model AI đang không khả dụng trên hệ thống. Admin vui lòng cập nhật cấu hình model.'
-        }, 500);
+  for (const id of queue) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 90000);
+    try {
+      const r = await fetch(AI_API_BASE_URL + '/chat/completions', {
+        method: 'POST', signal: ctrl.signal,
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + AI_API_KEY },
+        body: JSON.stringify({ ...extra, model: id, messages, stream: false })
+      });
+      const text = await r.text();
+      let data;
+      try { data = JSON.parse(text); } catch {}
+      if (!r.ok || data?.error) {
+        const status = r.ok ? Number(data.error.status || data.error.code) : r.status;
+        if (status === 401 || status === 402 || /invalid_api_key|insufficient_balance/i.test(text))
+          return json({ error: 'Kiểm tra API key và số dư của dịch vụ AI.' }, 424);
+        if (status === 404 || status === 408 || status === 429 || status >= 500 ||
+            /model|not_found_error|not available|no channel|overload|rate.limit|timeout/i.test(text))
+          continue;
+        return json({ error: 'Dịch vụ AI từ chối yêu cầu.' }, 424);
       }
-
-      return json({ error: `AI error: ${t}` }, r.status);
+      const choice = data?.choices?.[0];
+      if (choice?.finish_reason === 'content_filter' || choice?.message?.refusal)
+        return json({ error: 'Dịch vụ AI từ chối nội dung.' }, 422);
+      if (typeof choice?.message?.content !== 'string' || !choice.message.content.trim()) continue;
+      aiData = data;
+      break;
+    } catch {
+      continue;
+    } finally {
+      clearTimeout(timer);
     }
-    aiData = await r.json();
-  } catch (e) {
-    return json({ error: 'Lỗi kết nối tới AI: ' + e.message }, 502);
   }
+  // Client retries 5xx and 429. Avoid replaying the whole list.
+  if (!aiData) return json({ error: 'Đã thử hết danh sách model. Vui lòng thử lại sau.' }, 424);
 
   // ── 7. Tăng usage counter ────────────────────────────────────────
   try {
@@ -168,4 +177,3 @@ export async function handleAiCall(request, env) {
     _usage: { used: currentCount + 1, limit: profile.daily_limit, role: profile.role }
   });
 }
-
