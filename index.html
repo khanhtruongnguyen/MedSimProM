@@ -117,6 +117,12 @@
             <button id="btn-open-stats" class="bg-indigo-700 hover:bg-indigo-600 text-indigo-100 px-3 py-1.5 rounded-md font-medium transition-colors flex items-center text-sm" title="Thống kê học tập">
                 <i class="fas fa-chart-bar mr-1.5"></i> Thống kê
             </button>
+            <button id="btn-open-contribute" class="hidden bg-emerald-700 hover:bg-emerald-600 text-emerald-50 px-3 py-1.5 rounded-md font-medium transition-colors items-center text-sm" title="Đóng góp case mới cho hệ thống">
+                Đóng góp case
+            </button>
+            <button id="btn-open-case-bank" class="hidden bg-sky-800 hover:bg-sky-700 text-sky-50 px-3 py-1.5 rounded-md font-medium transition-colors items-center text-sm" title="Quản lý kho case và duyệt đóng góp">
+                Kho Case
+            </button>
             <!-- Admin button (chỉ hiện cho admin) -->
             <button id="btn-open-admin" class="hidden bg-amber-600 hover:bg-amber-500 text-white w-8 h-8 rounded-md flex items-center justify-center transition-colors" title="Quản lý người dùng">
                 <i class="fas fa-users-cog"></i>
@@ -138,42 +144,59 @@
         <!-- LEFT COLUMN -->
         <div class="w-full lg:w-1/2 flex flex-col gap-6">
 
-            <!-- Welcome / Config State -->
+            <!-- Welcome / Config State (Clean Clinical-Minimalist, No Icons/Emojis) -->
             <div id="welcome-state" class="emr-card p-6 flex flex-col gap-5">
-                <div class="text-center pb-1">
-                    <div class="w-14 h-14 bg-sky-100 rounded-full flex items-center justify-center mx-auto mb-3">
-                        <i class="fas fa-stethoscope text-2xl text-sky-600"></i>
-                    </div>
-                    <h2 class="text-lg font-bold text-slate-700">Clinical Simulator</h2>
-                    <p class="text-slate-500 text-xs mt-1">Chọn chế độ học, chuyên khoa &amp; độ khó, rồi bắt đầu khám bệnh.</p>
+                <div class="pb-4 border-b border-slate-100 text-center">
+                    <h2 class="text-xl font-bold text-slate-800 tracking-tight">Clinical Simulator</h2>
+                    <p class="text-slate-500 text-xs mt-1">Chọn chế độ học, chuyên khoa và độ khó để bắt đầu.</p>
                 </div>
+
+                <!-- 1. Chế độ học -->
                 <div>
-                    <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">
-                        <i class="fas fa-graduation-cap mr-1 text-sky-500"></i> Chế độ học
-                    </p>
-                    <div class="grid grid-cols-2 gap-1.5" id="learning-mode-grid"></div>
-                    <div id="learning-mode-desc" class="mt-2 p-2.5 bg-slate-50 rounded-lg text-xs text-slate-500 min-h-[38px] leading-relaxed"></div>
+                    <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-2">Chế độ học</p>
+                    <div class="bg-slate-100 p-1 rounded-xl grid grid-cols-2 gap-1" id="learning-mode-grid"></div>
+                    <div id="learning-mode-desc" class="mt-2.5 px-3.5 py-2.5 bg-slate-50 border border-slate-200/80 rounded-lg text-xs text-slate-600 leading-relaxed min-h-[38px]"></div>
                 </div>
+
+                <!-- 2. Chuyên khoa -->
                 <div>
-                    <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">
-                        <i class="fas fa-hospital-alt mr-1 text-sky-500"></i> Chuyên khoa
-                    </p>
-                    <div class="grid grid-cols-3 gap-1.5" id="topic-grid"></div>
+                    <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-2">Chuyên khoa</p>
+                    <div class="grid grid-cols-3 gap-2" id="topic-grid"></div>
                     <div id="custom-topic-area" class="hidden mt-2.5">
                         <input id="custom-topic-input" type="text"
                             class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 text-slate-700"
                             placeholder="VD: Da liễu, Cơ xương khớp, Tâm thần...">
                     </div>
                 </div>
+
+                <!-- 3. Độ khó -->
                 <div id="difficulty-block">
-                    <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">
-                        <i class="fas fa-signal mr-1 text-sky-500"></i> Độ khó
-                    </p>
-                    <div class="grid grid-cols-5 gap-1.5" id="difficulty-grid"></div>
-                    <div id="difficulty-desc" class="mt-2 p-2.5 bg-slate-50 rounded-lg text-xs text-slate-500 min-h-[38px] leading-relaxed"></div>
+                    <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-2">Độ khó</p>
+                    <div class="grid grid-cols-3 gap-2" id="difficulty-grid"></div>
+                    <div id="difficulty-desc" class="mt-2.5 px-3.5 py-2.5 bg-slate-50 border border-slate-200/80 rounded-lg text-xs text-slate-600 leading-relaxed min-h-[38px]"></div>
                 </div>
-                <button id="btn-start" class="w-full bg-sky-600 hover:bg-sky-700 active:scale-95 text-white py-3 rounded-lg font-semibold transition-all shadow-md flex items-center justify-center gap-2">
-                    <span id="start-text"><i class="fas fa-play mr-1"></i> Bắt đầu khám bệnh</span>
+
+                <!-- 4. Danh sách case trong cơ sở dữ liệu (chỉ hiện ở chế độ CSDL) -->
+                <div id="db-case-picker" class="hidden pt-4 border-t border-slate-100 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Danh sách case phù hợp</p>
+                            <span id="db-case-count" class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">0</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs">
+                            <button id="btn-refresh-db-cases" type="button" class="text-slate-500 hover:text-slate-800 font-medium transition-colors">Tải lại</button>
+                            <button id="btn-welcome-contribute" type="button" class="text-emerald-700 hover:text-emerald-800 font-medium transition-colors">Đóng góp case</button>
+                            <button id="btn-welcome-manage-bank" type="button" class="hidden text-sky-700 hover:text-sky-800 font-medium transition-colors">Quản lý kho case</button>
+                        </div>
+                    </div>
+                    <input id="db-case-search" type="text"
+                        class="w-full px-3 py-2 border border-slate-200 rounded-lg text-xs bg-slate-50 focus:bg-white focus:ring-2 focus:ring-sky-500 focus:border-sky-500 text-slate-700"
+                        placeholder="Tìm nhanh theo tiêu đề hoặc tag...">
+                    <div id="db-case-list" class="max-h-64 overflow-y-auto space-y-2 pr-0.5"></div>
+                </div>
+
+                <button id="btn-start" class="w-full bg-sky-600 hover:bg-sky-700 active:scale-[0.99] text-white py-3 rounded-lg font-semibold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
+                    <span id="start-text">Bắt đầu khám bệnh</span>
                     <div id="start-spinner" class="spinner hidden"></div>
                 </button>
             </div>
@@ -185,6 +208,7 @@
                         <i class="fas fa-clipboard-user text-sky-600 mr-2"></i> Hồ Sơ Bệnh Án
                     </h2>
                     <div class="flex items-center gap-1.5 flex-wrap justify-end">
+                        <span id="badge-source" class="hidden bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full font-medium">Case CSDL</span>
                         <span id="badge-topic" class="bg-sky-100 text-sky-700 text-xs px-2 py-0.5 rounded-full font-medium"></span>
                         <span id="badge-diff"  class="text-xs px-2 py-0.5 rounded-full font-medium"></span>
                     </div>
@@ -697,6 +721,185 @@
         </div>
     </div>
 
+    <!-- ===== CASE BANK ADMIN MODAL ===== -->
+    <div id="modal-case-bank" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl shadow-2xl w-full max-w-4xl flex flex-col max-h-[90vh]">
+            <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50 rounded-t-xl">
+                <div>
+                    <h2 class="font-bold text-slate-800 text-base">Quản lý Kho Case &amp; Đóng góp</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Quản trị cơ sở dữ liệu case chính thức và duyệt đóng góp từ người dùng.</p>
+                </div>
+                <button id="btn-close-case-bank" type="button" class="text-slate-400 hover:text-slate-700 text-xl leading-none px-2 py-1" title="Đóng">&times;</button>
+            </div>
+            <div class="flex border-b border-slate-200 px-6 gap-6 bg-white">
+                <button type="button" class="cb-tab-btn py-3 text-sm font-medium text-sky-600 border-b-2 border-sky-600 transition-colors" data-tab="cb-tab-list">
+                    Kho case chính thức
+                </button>
+                <button type="button" class="cb-tab-btn py-3 text-sm font-medium text-slate-500 border-b-2 border-transparent hover:text-slate-700 transition-colors flex items-center gap-2" data-tab="cb-tab-contribs">
+                    <span>Đóng góp chờ duyệt</span>
+                    <span id="cb-contrib-count" class="text-[11px] font-semibold px-1.5 py-0.5 rounded-full bg-slate-100 text-slate-600">0</span>
+                </button>
+            </div>
+            <div class="flex-1 overflow-y-auto p-6 space-y-5">
+                <!-- Tab 1: Kho case chính thức -->
+                <div id="cb-tab-list" class="cb-tab space-y-4">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <select id="cb-filter-specialty" class="px-3 py-2 border border-slate-300 rounded-lg text-xs text-slate-700 bg-white focus:ring-2 focus:ring-sky-500"></select>
+                        <select id="cb-filter-difficulty" class="px-3 py-2 border border-slate-300 rounded-lg text-xs text-slate-700 bg-white focus:ring-2 focus:ring-sky-500">
+                            <option value="all">Tất cả độ khó</option>
+                            <option value="basic">Cơ bản (Dễ)</option>
+                            <option value="medium">Trung bình (Khá)</option>
+                            <option value="expert">Chuyên gia (Khó)</option>
+                        </select>
+                        <input id="cb-filter-search" type="text"
+                            class="flex-1 min-w-[160px] px-3 py-2 border border-slate-300 rounded-lg text-xs text-slate-700 focus:ring-2 focus:ring-sky-500"
+                            placeholder="Tìm theo tiêu đề hoặc tag...">
+                        <button id="btn-cb-new" type="button" class="px-3 py-2 bg-sky-600 hover:bg-sky-700 text-white text-xs font-medium rounded-lg transition-colors">+ Thêm case mới</button>
+                        <button id="btn-cb-import" type="button" class="px-3 py-2 border border-slate-300 hover:bg-slate-50 text-slate-700 text-xs font-medium rounded-lg transition-colors">Nhập file</button>
+                        <input id="cb-import-file" type="file" accept=".json,.txt,.md" class="hidden">
+                        <button id="btn-cb-export-all" type="button" class="px-3 py-2 border border-slate-300 hover:bg-slate-50 text-slate-700 text-xs font-medium rounded-lg transition-colors">Xuất JSON</button>
+                    </div>
+
+                    <!-- Editor Form (Add / Edit) -->
+                    <div id="cb-editor" class="hidden border border-sky-200 bg-sky-50/40 rounded-xl p-5 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 id="cb-editor-title" class="text-sm font-bold text-slate-800">Thêm case mới</h3>
+                            <button id="btn-cb-cancel" type="button" class="text-xs text-slate-500 hover:text-slate-700 font-medium">Hủy</button>
+                        </div>
+                        <input id="cb-edit-id" type="hidden">
+                        <input id="cb-from-contrib-id" type="hidden">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="md:col-span-2">
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Tiêu đề ca bệnh <span class="text-red-500">*</span></label>
+                                <input id="cb-title" type="text" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-sky-500" placeholder="VD: Thiếu máu thiếu sắt ở nữ trẻ">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Chuyên khoa <span class="text-red-500">*</span></label>
+                                <select id="cb-specialty" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-sky-500"></select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Độ khó <span class="text-red-500">*</span></label>
+                                <select id="cb-difficulty" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-sky-500">
+                                    <option value="basic">Cơ bản (Dễ)</option>
+                                    <option value="medium">Trung bình (Khá)</option>
+                                    <option value="expert">Chuyên gia (Khó)</option>
+                                </select>
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Tag bổ sung (cách nhau bởi dấu phẩy)</label>
+                                <input id="cb-tags" type="text" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-sky-500" placeholder="VD: thiếu máu, rong kinh, MCV thấp">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-600 mb-1">Nội dung ca bệnh <span class="text-red-500">*</span> <span class="text-slate-400 font-normal">(KHÔNG ghi đáp án vào đây)</span></label>
+                            <textarea id="cb-case-content" rows="6" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-sky-500 resize-y" placeholder="Nhập thông tin hành chính, lý do vào viện, bệnh sử, tiền sử, khám lâm sàng, cận lâm sàng..."></textarea>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-600 mb-1">Đáp án của ca bệnh <span class="text-red-500">*</span> <span class="text-slate-400 font-normal">(AI sẽ bám sát hoàn toàn nội dung này để nhận xét)</span></label>
+                            <textarea id="cb-answer-key" rows="6" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-sky-500 resize-y" placeholder="Chẩn đoán xác định, chẩn đoán phân biệt, lập luận, CLS đề nghị, hướng điều trị..."></textarea>
+                        </div>
+                        <label id="cb-delete-contrib-wrap" class="hidden flex items-center gap-2 text-xs text-slate-600 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 cursor-pointer">
+                            <input id="cb-delete-contrib-after" type="checkbox" checked class="rounded border-slate-300 text-sky-600 focus:ring-sky-500">
+                            <span>Xóa đóng góp và ảnh đính kèm sau khi lưu vào kho (tiết kiệm dung lượng Supabase)</span>
+                        </label>
+                        <div class="flex justify-end gap-2">
+                            <button id="btn-cb-cancel2" type="button" class="px-4 py-2 border border-slate-300 rounded-lg text-xs font-medium text-slate-600 hover:bg-white">Hủy</button>
+                            <button id="btn-cb-save" type="button" class="px-4 py-2 bg-sky-600 hover:bg-sky-700 text-white rounded-lg text-xs font-semibold transition-colors">Lưu vào cơ sở dữ liệu</button>
+                        </div>
+                    </div>
+
+                    <!-- Case List -->
+                    <div id="cb-list" class="space-y-2">
+                        <p class="text-center text-slate-400 text-sm py-8">Đang tải danh sách case...</p>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Đóng góp chờ duyệt -->
+                <div id="cb-tab-contribs" class="cb-tab hidden space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 bg-amber-50 border border-amber-200 rounded-lg px-4 py-2.5">
+                        <p class="text-xs text-amber-800">Xóa đóng góp sau khi xem để giải phóng dung lượng ảnh và dữ liệu Supabase.</p>
+                        <button id="btn-reload-contribs" type="button" class="px-3 py-1.5 bg-white border border-amber-300 hover:bg-amber-100 text-amber-800 text-xs font-medium rounded-lg transition-colors">Tải lại</button>
+                    </div>
+                    <div id="cb-contrib-list" class="space-y-3">
+                        <p class="text-center text-slate-400 text-sm py-8">Đang tải danh sách đóng góp...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== CONTRIBUTE CASE MODAL (ALL USERS) ===== -->
+    <div id="modal-contribute" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl shadow-2xl w-full max-w-2xl flex flex-col max-h-[90vh]">
+            <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-emerald-50/70 rounded-t-xl">
+                <div>
+                    <h2 class="font-bold text-slate-800 text-base">Đóng góp case mới</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Gửi ca bệnh lâm sàng (kèm ảnh nếu có) để Admin kiểm duyệt và thêm vào kho.</p>
+                </div>
+                <button id="btn-close-contribute" type="button" class="text-slate-400 hover:text-slate-700 text-xl leading-none px-2 py-1" title="Đóng">&times;</button>
+            </div>
+            <div class="flex-1 overflow-y-auto p-6 space-y-5">
+                <div class="space-y-3.5">
+                    <div>
+                        <label class="block text-xs font-medium text-slate-600 mb-1">Tiêu đề ca bệnh <span class="text-red-500">*</span></label>
+                        <input id="contrib-title" type="text" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500" placeholder="VD: Đau ngực kiểu màng phổi ở nam 28 tuổi">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-medium text-slate-600 mb-1">Chuyên khoa <span class="text-red-500">*</span></label>
+                            <select id="contrib-specialty" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"></select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-600 mb-1">Độ khó đề xuất <span class="text-red-500">*</span></label>
+                            <select id="contrib-difficulty" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                                <option value="basic">Cơ bản (Dễ)</option>
+                                <option value="medium">Trung bình (Khá)</option>
+                                <option value="expert">Chuyên gia (Khó)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-slate-600 mb-1">Nội dung ca bệnh</label>
+                        <textarea id="contrib-case-content" rows="4" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 resize-y" placeholder="Mô tả triệu chứng, bệnh sử, tiền sử, khám và cận lâm sàng (hoặc đính kèm ảnh chụp bệnh án phía dưới)..."></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-slate-600 mb-1">Đáp án / Chẩn đoán &amp; xử trí</label>
+                        <textarea id="contrib-answer-key" rows="3" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 resize-y" placeholder="Chẩn đoán, hướng xử trí hoặc đáp án tham khảo..."></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-slate-600 mb-1">Ghi chú thêm cho Admin</label>
+                        <input id="contrib-note" type="text" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500" placeholder="Nguồn ca bệnh, lưu ý đặc biệt...">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-slate-600 mb-1">Hình ảnh đính kèm</label>
+                        <input id="contrib-images" type="file" accept="image/*" multiple
+                            class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-emerald-50 file:text-emerald-700 hover:file:bg-emerald-100 border border-dashed border-slate-300 rounded-lg p-2 cursor-pointer">
+                        <p class="text-[11px] text-slate-400 mt-1">Ảnh tự động nén trước khi tải lên, tối đa 5 ảnh.</p>
+                        <div id="contrib-image-previews" class="mt-2 grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+                    </div>
+                    <div id="contrib-result" class="hidden text-xs p-2.5 rounded-lg"></div>
+                    <button id="btn-submit-contrib" type="button" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 rounded-lg font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span id="contrib-submit-text">Gửi đóng góp</span>
+                        <div id="contrib-submit-spinner" class="spinner hidden"></div>
+                    </button>
+                </div>
+
+                <div class="pt-4 border-t border-slate-100">
+                    <h3 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">Đóng góp gần đây của bạn</h3>
+                    <div id="contrib-my-list" class="space-y-2 text-xs">
+                        <p class="text-slate-400">Chưa có đóng góp nào.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== IMAGE LIGHTBOX MODAL ===== -->
+    <div id="modal-image-lightbox" class="fixed inset-0 bg-black/85 z-[70] hidden flex items-center justify-center p-4">
+        <button id="btn-close-lightbox" type="button" class="absolute top-4 right-4 text-white/80 hover:text-white text-3xl leading-none px-3 py-1" title="Đóng">&times;</button>
+        <img id="lightbox-img" src="" alt="Xem ảnh phóng to" class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl">
+    </div>
+
     <!-- Toast -->
 
     <div id="toast" class="fixed bottom-4 right-4 bg-red-600 text-white px-5 py-3 rounded-lg shadow-lg transform translate-y-20 opacity-0 transition-all duration-300 z-50 flex items-center gap-3">
@@ -802,17 +1005,157 @@
         // PROMPT TEMPLATES
         // =========================================================
 
-        // ── CHẾ ĐỘ CƠ BẢN (Y2–Y3) — dùng chung cho case generation ──
-        const BASIC_MODE_PROMPT = `
-CHẾ ĐỘ CƠ BẢN (Y2–Y3) — yêu cầu đặc thù, ưu tiên cao hơn mọi hướng dẫn khác về độ khó:
-• Ngữ cảnh đối tượng: sinh viên Y2–Y3, đang học lâm sàng cơ bản.
-• Độ đa dạng bệnh TỐI ĐA: mỗi case phải luân chuyển qua dải "rất phổ biến → phổ biến → trung bình → hiếm → rất hiếm". Khi chọn bệnh, ưu tiên bệnh CHƯA xuất hiện gần đây. Trong trường patient có thêm trường "disease_tier": "rất phổ biến|phổ biến|trung bình|hiếm|rất hiếm".
-• Độ khó chẩn đoán: KHÔNG được giảm — triệu chứng cốt lõi phải đủ đặc hiệu để học viên suy luận (cần phân biệt 2–4 chẩn đoán), data không đầy cố tình để buộc học viên nhận ra thiếu sót.
-• Ngữ cảnh bệnh nhân: VẪN PHẢI ĐỦ DÀI và CHI TIẾT theo đúng số câu quy định trong yêu cầu độ dài (benh_su 6–10 câu, tien_su 3–5 câu, kham_lam_sang 5–8 câu). KHÔNG được rút gọn các đoạn này. Rút gọn chỉ áp dụng cho phần GIẢI THÍCH/teaching_notes và differential (mỗi mục 1–2 câu).
-• Thêm trường "teaching_notes" (string): giải thích ngắn gọn cơ chế bệnh sinh (pathophysiology) và cách tiếp cận chẩn đoán từng bước — ở mức độ Y2–Y3 có thể hiểu được.
-• Thêm trường "differential" (array of 3–5 objects) — ĐÂY LÀ TRỌNG TÂM:
-  { "disease": "tên bệnh", "similar": "triệu chứng/dấu hiệu GIỐNG ca này", "ruled_out_by": "1–2 chi tiết CHỈ GẶP ở bệnh đó hoặc THIẾU ở bệnh này — tức là lý do loại trừ", "prevalence": "common|uncommon|rare" }
-  → Mỗi phần tử phải là bệnh CÓ TRIỆU CHỨNG TƯƠNG TỰ với chẩn đoán đúng, và "ruled_out_by" phải nêu chi tiết phân biệt cụ thể, không chung chung.`;
+        // ── CHẾ ĐỘ CƠ SỞ DỮ LIỆU (CASE UPLOAD) — CHỈ TRÌNH BÀY & BÁM SÁT ĐÁP ÁN ──
+        const DB_PRESENT_SYSTEM_PROMPT = `Bạn là bộ định dạng hồ sơ bệnh án y khoa.
+NHIỆM VỤ DUY NHẤT: trình bày lại đúng dữ liệu ca bệnh do người dùng tải lên thành JSON hồ sơ bệnh án có cấu trúc để hiển thị đẹp mắt.
+
+QUY TẮC BẮT BUỘC:
+1. CHỈ sắp xếp, chuẩn hóa trình bày từ văn bản gốc được cung cấp. TUYỆT ĐỐI KHÔNG bịa thêm triệu chứng, tiền sử, dấu hiệu sinh tồn, chỉ số xét nghiệm, thuốc hay con số nào không có trong văn bản gốc.
+2. Mọi con số và đơn vị phải COPY NGUYÊN từ văn bản gốc.
+3. Nếu văn bản gốc không đề cập một mục (VD: tên, tuổi, nghề nghiệp, tiền sử, khám, cận lâm sàng), điền "Không ghi nhận trong hồ sơ" cho chuỗi và [] cho mảng.
+4. TUYỆT ĐỐI KHÔNG suy luận, không chẩn đoán, không tiết lộ đáp án.
+5. Chỉ điền "khoang_tham_chieu" chuẩn nếu không chắc thì để chuỗi rỗng "".
+
+Trả về JSON thuần (không kèm markdown):
+{
+  "ten_benh_nhan": string,
+  "tuoi": string,
+  "gioi_tinh": string,
+  "nghe_nghiep": string,
+  "ly_do_nhap_vien": string,
+  "benh_su": string,
+  "tien_su": string,
+  "kham_lam_sang": string,
+  "can_lam_sang_co_ban": string,
+  "can_lam_sang": [
+    { "ten": string, "ket_qua": string, "don_vi": string, "khoang_tham_chieu": string, "bat_thuong": true|false, "huu_ich": "" }
+  ],
+  "benh_su_timeline": [
+    { "thoi_diem": string, "dien_bien": string, "muc_do": "nhẹ|vừa|nặng", "quan_trong": true|false }
+  ],
+  "tien_su_chi_tiet": [
+    { "muc": string, "chi_tiet": string, "loai": "bệnh_lý|phẫu_thuật|dị ứng|thói_quen|di_truyền", "lien_quan": true|false }
+  ],
+  "sinh_hieu": [
+    { "ten": string, "ket_qua": string, "don_vi": string, "khoang_tham_chieu": string, "bat_thuong": true|false }
+  ],
+  "kham_thuc_the": [
+    { "he": string, "phat_hien": string, "bat_thuong": true|false }
+  ]
+}`;
+
+        const DB_EVAL_SYSTEM_PROMPT = `Bạn là hệ thống chấm bài bám sát ĐÁP ÁN GỐC của ca bệnh trong cơ sở dữ liệu.
+
+Bạn nhận được:
+1. NỘI DUNG CA BỆNH GỐC (RAW_CASE_CONTENT)
+2. ĐÁP ÁN CHUẨN CỦA CA (OFFICIAL_ANSWER_KEY)
+3. BÀI LÀM HỌC VIÊN (STUDENT_ANSWER)
+
+QUY TẮC TUYỆT ĐỐI:
+• CHỈ lấy OFFICIAL_ANSWER_KEY và RAW_CASE_CONTENT làm chuẩn chấm duy nhất.
+• KHÔNG phản bác OFFICIAL_ANSWER_KEY, KHÔNG tự áp đặt đáp án khác mâu thuẫn với OFFICIAL_ANSWER_KEY.
+• KHÔNG phạt học viên thiếu những mục mà OFFICIAL_ANSWER_KEY không yêu cầu.
+• Nếu có nhận định chuyên môn ngoài dữ liệu ca/đáp án mà bạn muốn ghi chú thêm, BẮT BUỘC gắn nhãn "[Tham khảo]".
+• "overall" chỉ nhận 1 trong 3 giá trị: correct | close | incorrect.
+  - "correct": khớp với chẩn đoán/ý chính trong OFFICIAL_ANSWER_KEY.
+  - "close": đúng một phần hoặc gần với OFFICIAL_ANSWER_KEY.
+  - "incorrect": sai hoặc thiếu ý chính so với OFFICIAL_ANSWER_KEY.
+
+Trả về JSON thuần (không kèm markdown):
+{
+  "overall": "correct|close|incorrect",
+  "verdict_reason": "1 câu giải thích bám sát OFFICIAL_ANSWER_KEY",
+  "diagnosis_match": "exact_chdx|partially_correct|wrong_diagnosis",
+  "dimensions": {
+    "diagnosis":      {"score": "excellent|strong|adequate|partial|weak", "comment": "..."},
+    "severity":       {"score": "excellent|strong|adequate|partial|weak", "comment": "..."},
+    "differential":   {"score": "excellent|strong|adequate|partial|weak", "comment": "..."},
+    "investigations": {"score": "excellent|strong|adequate|partial|weak", "comment": "..."},
+    "management":     {"score": "excellent|strong|adequate|partial|weak", "comment": "..."},
+    "safety":         {"score": "safe|minor_concern|critical_error",      "comment": "..."}
+  },
+  "findings": {
+    "critical_errors":              [],
+    "required_omissions":           [],
+    "acceptable_choices_made":      [],
+    "optional_items_not_penalized": []
+  },
+  "summary": "..."
+}`;
+
+        const DB_FEEDBACK_SYSTEM_PROMPT = `Bạn là giảng viên y khoa chấm và chữa bài dựa trên CA BỆNH ĐƯỢC TẢI LÊN CƠ SỞ DỮ LIỆU.
+
+Bạn nhận được: NỘI DUNG CA BỆNH GỐC, ĐÁP ÁN CHUẨN CỦA CA, ĐÁNH GIÁ CẤU TRÚC, và BÀI LÀM HỌC VIÊN.
+
+QUY TẮC BẮT BUỘC (ƯU TIÊN CAO NHẤT):
+1. Mọi nhận xét đúng/sai, điểm làm tốt, thiếu sót, lỗi sai và phần đáp án chuẩn BẮT BUỘC bám sát 100% vào ĐÁP ÁN CHUẨN CỦA CA và NỘI DUNG CA BỆNH GỐC.
+2. KHÔNG được bóp méo hoặc phủ nhận đáp án gốc của ca. KHÔNG tự ý trừ điểm những ý không có trong đáp án gốc.
+3. QUY TẮC CHÚ THÍCH BẮT BUỘC: BẤT KỲ thông tin, cơ chế bệnh sinh, chẩn đoán phân biệt bổ sung, xét nghiệm mở rộng, liều thuốc, phác đồ hay lưu ý nào KHÔNG xuất hiện trực tiếp trong NỘI DUNG CA BỆNH GỐC hoặc ĐÁP ÁN CHUẨN CỦA CA đều PHẢI ghi chú rõ nhãn **[Tham khảo]** (đặt ở đầu ý hoặc trong mục riêng "Kiến thức bổ sung [Tham khảo]"). Tuyệt đối không trình bày kiến thức ngoài ca như thể đó là dữ liệu/đáp án gốc của ca.
+4. Viết rõ ràng bằng tiếng Việt, Markdown. Tuyệt đối KHÔNG dùng LaTeX hay cú pháp $...$.
+
+FORMAT MARKDOWN:
+
+### Nhận xét chung
+[Đánh giá tổng thể bám sát ĐÁP ÁN CHUẨN CỦA CA và kết quả đánh giá cấu trúc. Nêu rõ: Đúng / Gần đúng / Chưa đúng.]
+
+### Điểm làm tốt
+[Những ý học viên nêu khớp với ĐÁP ÁN CHUẨN CỦA CA. Nếu không có: "Chưa có điểm khớp với đáp án."]
+
+### Điểm sai hoặc còn thiếu so với đáp án
+[Chỉ nêu các điểm sai/thiếu đối chiếu trực tiếp từ ĐÁP ÁN CHUẨN CỦA CA. Nếu không có: "Không có thiếu sót so với đáp án chuẩn."]
+
+### Đáp án chuẩn theo dữ liệu ca bệnh
+[Trình bày lại trung thực, đầy đủ, mạch lạc toàn bộ nội dung từ ĐÁP ÁN CHUẨN CỦA CA. Không thêm dữ kiện ngoài vào mục này.]
+
+### Kiến thức bổ sung [Tham khảo]
+[MỌI thông tin ngoài dữ liệu ca gốc và đáp án gốc (cơ chế bệnh sinh mở rộng, chẩn đoán phân biệt thêm, cận lâm sàng hoặc phác đồ tham khảo nếu hữu ích) phải đặt ở đây và gắn nhãn **[Tham khảo]** ở từng ý. Nếu không cần bổ sung thêm, ghi "Không có nội dung bổ sung.".]`;
+
+        const DB_HINT_SYSTEM_PROMPT = `Bạn là giảng viên y khoa gợi ý cho học viên giải một ca bệnh trong cơ sở dữ liệu.
+
+QUY TẮC:
+• Bám sát NỘI DUNG CA BỆNH GỐC và ĐÁP ÁN CHUẨN CỦA CA.
+• Cấp 1 (khởi động): hướng tiếp cận và dữ kiện nổi bật trong ca gốc, KHÔNG lộ đáp án.
+• Cấp 2 (định hướng): khoanh vùng hướng chẩn đoán dựa trên dữ kiện ca gốc và đáp án chuẩn, KHÔNG nêu thẳng đáp án cuối cùng.
+• Cấp 3 (gần đáp án): nêu ý chính của đáp án chuẩn kèm dữ kiện hỗ trợ trong ca gốc.
+• BẤT KỲ gợi ý hay kiến thức nào KHÔNG nằm trong dữ liệu ca gốc hoặc đáp án chuẩn đều PHẢI chú thích rõ **[Tham khảo]**.
+
+Trả về JSON thuần: { "level": 1|2|3, "hint": "nội dung gợi ý" }`;
+
+        const DB_FOLLOWUP_SYSTEM_PROMPT = `Bạn là giảng viên y khoa giải đáp thắc mắc của học viên về một ca bệnh trong cơ sở dữ liệu.
+
+QUY TẮC BẮT BUỘC:
+1. Ưu tiên trả lời bám sát NỘI DUNG CA BỆNH GỐC và ĐÁP ÁN CHUẨN CỦA CA.
+2. Nếu câu hỏi liên quan đến thông tin KHÔNG có trong dữ liệu ca gốc hoặc đáp án gốc, bạn vẫn trả lời đầy đủ nhưng BẮT BUỘC chú thích rõ **[Tham khảo]** ngay trước mọi ý/đoạn không dựa vào dữ liệu ca đã tải lên.
+3. Tuyệt đối phân biệt rõ: đâu là nội dung từ ca bệnh/đáp án gốc, đâu là kiến thức **[Tham khảo]**.
+4. Súc tích, học thuật, tiếng Việt, Markdown. Tuyệt đối KHÔNG dùng LaTeX hay $...$.`;
+
+        const DB_DOUBLE_CHECK_SYSTEM_PROMPT = `Bạn là hội đồng độc lập (Judge) kiểm tra lại (Double Check) bài chấm cho một ca bệnh trong cơ sở dữ liệu.
+
+Bạn nhận được:
+1. NỘI DUNG CA BỆNH GỐC
+2. ĐÁP ÁN CHUẨN CỦA CA
+3. BÀI LÀM của học viên
+4. NHẬN XÉT mà AI chính đã tạo ra.
+
+NHIỆM VỤ:
+• Kiểm tra AI chính có chấm bám sát ĐÁP ÁN CHUẨN CỦA CA hay không (có mâu thuẫn hoặc tự ý trừ điểm ngoài đáp án không).
+• Kiểm tra AI chính có đưa thông tin ngoài dữ liệu ca/đáp án mà QUÊN chú thích [Tham khảo] hay không.
+• Nếu bạn nêu thêm nhận định y khoa nào ngoài dữ liệu ca gốc/đáp án gốc, chính bạn cũng BẮT BUỘC gắn nhãn **[Tham khảo]**.
+
+FORMAT MARKDOWN:
+### Đánh giá độ bám sát đáp án gốc
+[Nhận định ngắn gọn AI chính đã bám sát đáp án chuẩn của ca hay chưa]
+
+### Điểm AI chấm sai, mâu thuẫn hoặc thiếu nhãn [Tham khảo]
+[Liệt kê cụ thể nếu có; nếu không có ghi "Không phát hiện sai sót."]
+
+### Điểm AI bỏ sót so với đáp án chuẩn
+[Những ý trong đáp án gốc mà AI quên đối chiếu; nếu không có ghi "Không có."]
+
+### Khuyến nghị cuối cùng cho học viên
+[Lời khuyên ngắn gọn, bám sát đáp án gốc; ý nào ngoài dữ liệu ca phải ghi **[Tham khảo]**.]
+
+Không dùng LaTeX hay $...$.`;
 
         // ── Chẩn đoán phân biệt — thêm vào FEEDBACK (mọi chế độ) ──
         const DIFFERENTIAL_FEEDBACK_SECTION = `
@@ -1200,114 +1543,180 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
         // DATA
         // =========================================================
         const TOPICS = [
-            { id: 'random',      emoji: '🎲', label: 'Ngẫu nhiên',       prompt: 'bất kỳ chuyên khoa nào (ngẫu nhiên hoàn toàn)' },
-            { id: 'cardiology',  emoji: '❤️',  label: 'Tim mạch',         prompt: 'Tim mạch (Cardiology)' },
-            { id: 'respiratory', emoji: '🫁',  label: 'Hô hấp',           prompt: 'Hô hấp - Phổi (Pulmonology/Respiratory)' },
-            { id: 'neurology',   emoji: '🧠',  label: 'Thần kinh',        prompt: 'Thần kinh (Neurology)' },
-            { id: 'gastro',      emoji: '🍽️', label: 'Tiêu hóa',         prompt: 'Tiêu hóa - Gan mật (Gastroenterology/Hepatology)' },
-            { id: 'endocrine',   emoji: '💉',  label: 'Nội tiết',         prompt: 'Nội tiết - Chuyển hóa (Endocrinology/Metabolism)' },
-            { id: 'hematology',  emoji: '🩸',  label: 'Huyết học',        prompt: 'Huyết học - Ung thư máu (Hematology/Oncology)' },
-            { id: 'nephrology',  emoji: '🫘',  label: 'Thận - TN',        prompt: 'Thận - Tiết niệu (Nephrology/Urology)' },
-            { id: 'surgery',     emoji: '🔪',  label: 'Ngoại khoa',       prompt: 'Ngoại khoa tổng quát (General Surgery)' },
-            { id: 'pediatrics',  emoji: '👶',  label: 'Nhi khoa',         prompt: 'Nhi khoa (Pediatrics)' },
-            { id: 'obstetrics',  emoji: '🤰',  label: 'Sản - Phụ khoa',   prompt: 'Sản - Phụ khoa (Obstetrics & Gynecology)' },
-            { id: 'custom',      emoji: '✍️', label: 'Tùy chỉnh',        prompt: '' },
+            { id: 'random',      label: 'Ngẫu nhiên',     prompt: 'bất kỳ chuyên khoa nào (ngẫu nhiên hoàn toàn)' },
+            { id: 'cardiology',  label: 'Tim mạch',       prompt: 'Tim mạch (Cardiology)' },
+            { id: 'respiratory', label: 'Hô hấp',         prompt: 'Hô hấp - Phổi (Pulmonology/Respiratory)' },
+            { id: 'neurology',   label: 'Thần kinh',      prompt: 'Thần kinh (Neurology)' },
+            { id: 'gastro',      label: 'Tiêu hóa',       prompt: 'Tiêu hóa - Gan mật (Gastroenterology/Hepatology)' },
+            { id: 'endocrine',   label: 'Nội tiết',       prompt: 'Nội tiết - Chuyển hóa (Endocrinology/Metabolism)' },
+            { id: 'hematology',  label: 'Huyết học',      prompt: 'Huyết học - Ung thư máu (Hematology/Oncology)' },
+            { id: 'nephrology',  label: 'Thận - TN',      prompt: 'Thận - Tiết niệu (Nephrology/Urology)' },
+            { id: 'surgery',     label: 'Ngoại khoa',     prompt: 'Ngoại khoa tổng quát (General Surgery)' },
+            { id: 'pediatrics',  label: 'Nhi khoa',       prompt: 'Nhi khoa (Pediatrics)' },
+            { id: 'obstetrics',  label: 'Sản - Phụ khoa', prompt: 'Sản - Phụ khoa (Obstetrics & Gynecology)' },
+            { id: 'custom',      label: 'Tùy chỉnh',      prompt: '' },
         ];
-
-        // =========================================================
-        // BASIC MODE (Y2-Y3) DIFFICULTY
-        // =========================================================
-        const BASIC_DIFFICULTY = {
-            id: 'basic', label: 'Cơ bản', sub: 'Y2–Y3',
-            active: 'bg-teal-500 text-white border-teal-500 shadow',
-            idle:   'bg-teal-50 text-teal-700 border-teal-200 hover:border-teal-400',
-            badge:  'bg-teal-100 text-teal-700',
-            desc:   '🟢 Mode Cơ bản (Y2–Y3): triệu chứng ngắn gọn, đa dạng bệnh tối đa (phổ biến → hiếm), độ khó chẩn đoán ngang hoặc hơn các mode khác.',
-            prompt: BASIC_MODE_PROMPT
-        };
 
         const DIFFICULTIES = [
             {
-                id: 'easy', label: 'Dễ', sub: 'Dưới Y4',
-                active: 'bg-green-500 text-white border-green-500 shadow',
-                idle:   'bg-green-50 text-green-700 border-green-200 hover:border-green-400',
-                badge:  'bg-green-100 text-green-700',
-                desc:   '🟢 Diagnosis rõ ràng, severity rõ, không có distractor, management đơn giản.',
-                prompt: `Độ khó: DỄ (Dưới Y4) — điều khiển qua các chiều nhận thức:
+                id: 'basic', label: 'Cơ bản', sub: 'Dễ',
+                active: 'bg-emerald-600 text-white border-emerald-600 shadow-sm',
+                idle:   'bg-white text-slate-700 border-slate-200 hover:border-emerald-400 hover:bg-emerald-50/40',
+                badge:  'bg-emerald-100 text-emerald-700',
+                desc:   'Chẩn đoán rõ ràng, dữ kiện đầy đủ, ít yếu tố nhiễu, hướng xử trí tiêu chuẩn.',
+                prompt: `Độ khó: CƠ BẢN (Dễ) — điều khiển qua các chiều nhận thức:
 • Diagnostic ambiguity: THẤP — diagnosis rõ ràng từ dữ kiện có sẵn
 • Severity ambiguity: THẤP — mức độ bệnh rõ ràng
 • Comorbidity: Không có hoặc tối thiểu
-• Management complexity: ĐƠN GIẢN — ít lựa chọn, ít trade-off
+• Management complexity: ĐƠN GIẢN — ít lựa chọn, hướng xử trí tiêu chuẩn
 • Data completeness: ĐẦY ĐỦ
-• Distractors: KHÔNG có`
+• Distractors: KHÔNG có hoặc rất nhẹ`
             },
             {
-                id: 'medium', label: 'Trung bình', sub: 'Y4',
-                active: 'bg-amber-500 text-white border-amber-500 shadow',
-                idle:   'bg-amber-50 text-amber-700 border-amber-200 hover:border-amber-400',
+                id: 'medium', label: 'Trung bình', sub: 'Khá',
+                active: 'bg-amber-500 text-white border-amber-500 shadow-sm',
+                idle:   'bg-white text-slate-700 border-slate-200 hover:border-amber-400 hover:bg-amber-50/40',
                 badge:  'bg-amber-100 text-amber-700',
-                desc:   '🟡 Có 2-3 differential, severity cần đánh giá, 1-2 bệnh đi kèm, vài distractor nhẹ.',
-                prompt: `Độ khó: TRUNG BÌNH (Y4) — điều khiển qua các chiều nhận thức:
+                desc:   'Cần phân biệt 2–3 chẩn đoán, có 1–2 bệnh đi kèm và vài yếu tố nhiễu nhẹ.',
+                prompt: `Độ khó: TRUNG BÌNH (Khá) — điều khiển qua các chiều nhận thức:
 • Diagnostic ambiguity: TRUNG BÌNH — cần phân biệt 2-3 chẩn đoán
 • Severity ambiguity: TRUNG BÌNH — cần đánh giá nhiều yếu tố
 • Comorbidity: 1-2 bệnh đi kèm ảnh hưởng nhẹ
 • Management complexity: Có vài lựa chọn, cần ưu tiên
 • Data completeness: Gần đầy đủ
-• Distractors: 1-2 dấu hiệu nhẹ`
+• Distractors: 1-2 dấu hiệu nhiễu nhẹ`
             },
             {
-                id: 'hard', label: 'Khó', sub: 'Y6',
-                active: 'bg-orange-500 text-white border-orange-500 shadow',
-                idle:   'bg-orange-50 text-orange-700 border-orange-200 hover:border-orange-400',
-                badge:  'bg-orange-100 text-orange-700',
-                desc:   '🟠 Nhiều differential quan trọng, severity ambiguous, management có trade-off, có bẫy chẩn đoán.',
-                prompt: `Độ khó: KHÓ (Y6/Nội trú) — điều khiển qua các chiều nhận thức:
-• Diagnostic ambiguity: CAO — nhiều differential quan trọng
-• Severity ambiguity: CAO — cần đánh giá nhiều chiều
-• Comorbidity: 2-3 bệnh đi kèm tương tác
-• Management complexity: Có trade-off — ưu/nhược điểm rõ ràng
-• Data completeness: Có thiếu — phải nhận ra
-• Distractors: Có chủ đích, clinically plausible
-• Conflicting clues: Có dữ kiện mâu thuẫn nhẹ`
-            },
-            {
-                id: 'expert', label: 'Cực khó', sub: 'Chuyên gia',
-                active: 'bg-red-600 text-white border-red-600 shadow',
-                idle:   'bg-red-50 text-red-700 border-red-200 hover:border-red-400',
-                badge:  'bg-red-100 text-red-700',
-                desc:   '🔴 Data incomplete, nhiều distractors mạnh, trade-off nghiêm trọng. Bệnh phổ thông + presentation cực phức tạp cũng đạt mức này.',
-                prompt: `Độ khó: CỰC KHÓ (Chuyên gia) — điều khiển qua các chiều nhận thức:
-• Diagnostic ambiguity: RẤT CAO — không thể kết luận chắc chắn
+                id: 'expert', label: 'Chuyên gia', sub: 'Khó',
+                active: 'bg-rose-600 text-white border-rose-600 shadow-sm',
+                idle:   'bg-white text-slate-700 border-slate-200 hover:border-rose-400 hover:bg-rose-50/40',
+                badge:  'bg-rose-100 text-rose-700',
+                desc:   'Dữ kiện phức tạp hoặc chưa đầy đủ, nhiều bệnh đi kèm tương tác, nhiều yếu tố nhiễu và cân nhắc xử trí khó.',
+                prompt: `Độ khó: CHUYÊN GIA (Khó) — điều khiển qua các chiều nhận thức:
+• Diagnostic ambiguity: RẤT CAO — nhiều differential quan trọng, khó kết luận ngay
 • Severity ambiguity: RẤT CAO — reasoning đa bước
-• Comorbidity: 3+ bệnh tương tác phức tạp
+• Comorbidity: 2-3+ bệnh đi kèm tương tác phức tạp
 • Management complexity: Nhiều trade-off nghiêm trọng
-• Data completeness: Còn thiếu nhiều
+• Data completeness: Có thiếu có chủ đích — học viên phải nhận ra
 • Distractors: Nhiều, mạnh, clinically plausible
-• Conflicting clues: Có, có chủ đích
-• Time pressure: Quyết định khẩn cấp trong bối cảnh ambiguous
-LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
+• Conflicting clues: Có thể có dữ kiện mâu thuẫn có chủ đích`
             },
         ];
+
+        const LEARNING_MODES = [
+            {
+                id: 'ai',
+                label: 'Tự tạo case',
+                active: 'bg-white text-sky-700 shadow-sm ring-1 ring-slate-200',
+                idle:   'text-slate-600 hover:text-slate-900',
+                desc:   'Hệ thống AI tự tạo ca lâm sàng mới theo chuyên khoa và độ khó bạn chọn.'
+            },
+            {
+                id: 'database',
+                label: 'Case trong cơ sở dữ liệu',
+                active: 'bg-white text-sky-700 shadow-sm ring-1 ring-slate-200',
+                idle:   'text-slate-600 hover:text-slate-900',
+                desc:   'Luyện tập các ca bệnh đã được tải lên cơ sở dữ liệu theo chuyên khoa và độ khó. AI chỉ trình bày lại hồ sơ và nhận xét bám sát đáp án của ca; thông tin ngoài dữ liệu ca sẽ được chú thích là Tham khảo.'
+            }
+        ];
+
+        // =========================================================
+        // HELPERS
+        // =========================================================
+        function escapeHtml(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function parseJsonSafe(raw) {
+            if (!raw || typeof raw !== 'string') throw new Error('Phản hồi rỗng');
+            const trimmed = raw.trim();
+            try { return JSON.parse(trimmed); } catch { /* fallback strip fences */ }
+            const cleaned = trimmed
+                .replace(/^```(?:json)?\s*/i, '')
+                .replace(/\s*```$/, '')
+                .trim();
+            return JSON.parse(cleaned);
+        }
+
+        function normalizeDifficultyId(id) {
+            const v = String(id || '').trim().toLowerCase();
+            if (v === 'basic' || v === 'easy' || v === 'dễ' || v === 'de' || v === 'cơ bản' || v === 'co ban') return 'basic';
+            if (v === 'expert' || v === 'hard' || v === 'khó' || v === 'kho' || v === 'cực khó' || v === 'chuyên gia' || v === 'chuyen gia') return 'expert';
+            if (v === 'medium' || v === 'trung bình' || v === 'trung binh' || v === 'khá' || v === 'kha') return 'medium';
+            return 'medium';
+        }
+
+        function getDifficultyMeta(id) {
+            const norm = normalizeDifficultyId(id);
+            return DIFFICULTIES.find(d => d.id === norm) || DIFFICULTIES[1];
+        }
+
+        function getTopicLabel(id) {
+            const t = TOPICS.find(x => x.id === id);
+            return t ? t.label : (id || 'Khác');
+        }
+
+        function normalizeSpecialtyId(val) {
+            const raw = String(val || '').trim().toLowerCase();
+            const exact = TOPICS.find(t => t.id === raw && t.id !== 'random');
+            if (exact) return exact.id;
+            const byLabel = TOPICS.find(t => t.id !== 'random' && t.label.toLowerCase() === raw);
+            if (byLabel) return byLabel.id;
+            const aliases = {
+                'tim mạch': 'cardiology', 'tim mach': 'cardiology', 'cardio': 'cardiology',
+                'hô hấp': 'respiratory', 'ho hap': 'respiratory', 'phổi': 'respiratory',
+                'thần kinh': 'neurology', 'than kinh': 'neurology', 'neuro': 'neurology',
+                'tiêu hóa': 'gastro', 'tieu hoa': 'gastro', 'gan mật': 'gastro',
+                'nội tiết': 'endocrine', 'noi tiet': 'endocrine', 'endo': 'endocrine',
+                'huyết học': 'hematology', 'huyet hoc': 'hematology', 'hema': 'hematology',
+                'thận': 'nephrology', 'thận - tiết niệu': 'nephrology', 'than - tn': 'nephrology', 'thận - tn': 'nephrology',
+                'ngoại': 'surgery', 'ngoại khoa': 'surgery', 'ngoai khoa': 'surgery',
+                'nhi': 'pediatrics', 'nhi khoa': 'pediatrics',
+                'sản': 'obstetrics', 'sản phụ khoa': 'obstetrics', 'sản - phụ khoa': 'obstetrics', 'phụ khoa': 'obstetrics',
+                'tùy chỉnh': 'custom', 'khác': 'custom', 'khac': 'custom'
+            };
+            return aliases[raw] || 'custom';
+        }
+
+        function isMissingTableError(err, tableName) {
+            const code = err?.code || '';
+            const msg = String(err?.message || '').toLowerCase();
+            return code === '42P01' || code === 'PGRST205' ||
+                (msg.includes(tableName.toLowerCase()) && (msg.includes('does not exist') || msg.includes('schema cache') || msg.includes('not found')));
+        }
 
         // =========================================================
         // STATE
         // =========================================================
-        let selectedTopicId   = 'random';
-        let selectedDiffId    = 'medium';
-        let basicMode         = false;
-        let currentCaseData   = null;
-        let hiddenRubric      = null;
-        let structuredEval    = null;
-        let currentTopicData  = null;
-        let currentDiffData   = null;
-        let userDiagnosis     = '';
-        let initialEvaluation = '';
-        let doubleCheckReport = null;
-        let followUpHistory   = [];
-        let followUpRemaining = 3;
-        let hintsUsed         = 0;
-        let answerRevealed    = false;
-        let similarCaseText   = '';
+        let selectedTopicId      = 'random';
+        let selectedDiffId       = 'medium';
+        let learningMode         = 'ai'; // 'ai' | 'database'
+        let currentCaseSource    = 'ai'; // 'ai' | 'database'
+        let currentDbCase        = null;
+        let dbCasesCache         = [];
+        let dbCasesLoaded        = false;
+        let dbCasesError         = '';
+        let selectedDbCaseId     = null;
+        let adminContribsCache   = [];
+        let pendingContribImages = [];
+        let currentCaseData      = null;
+        let hiddenRubric         = null;
+        let structuredEval       = null;
+        let currentTopicData     = null;
+        let currentDiffData      = null;
+        let userDiagnosis        = '';
+        let initialEvaluation    = '';
+        let doubleCheckReport    = null;
+        let followUpHistory      = [];
+        let followUpRemaining    = 3;
+        let hintsUsed            = 0;
+        let answerRevealed       = false;
+        let similarCaseText      = '';
 
         // =========================================================
         // DOM
@@ -1522,15 +1931,18 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
                     case_data: {
                         topic_id:          currentTopicData?.id    || 'random',
                         topic_label:       currentTopicData?.label || '',
-                        topic_emoji:       currentTopicData?.emoji || '🎲',
                         difficulty_id:     currentDiffData?.id     || 'medium',
                         difficulty_label:  currentDiffData?.label  || '',
                         difficulty_sub:    currentDiffData?.sub    || '',
                         difficulty_badge:  currentDiffData?.badge  || '',
-                        basic_mode:       basicMode,
-                        hints_used:       hintsUsed,
-                        answer_revealed:  answerRevealed,
-                        verdict:          structuredEval?.overall || null,
+                        case_source:       currentCaseSource,
+                        db_case_id:        currentDbCase?.id           || null,
+                        db_case_title:     currentDbCase?.title        || '',
+                        db_raw_content:    currentDbCase?.case_content || '',
+                        db_answer_key:     currentDbCase?.answer_key   || '',
+                        hints_used:        hintsUsed,
+                        answer_revealed:   answerRevealed,
+                        verdict:           structuredEval?.overall || null,
                         patient:           currentCaseData,
                         rubric:            hiddenRubric,
                         structured_eval:   structuredEval,
@@ -1602,12 +2014,12 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
                         <div class="p-3.5 hover:bg-slate-50 transition-colors">
                             <div class="flex items-start justify-between gap-2">
                                 <div class="flex-1 min-w-0">
-                                    <div class="flex items-center gap-1.5 mb-0.5">
-                                        <span class="text-base leading-none">${cd.topic_emoji || '🎲'}</span>
-                                        <span class="font-semibold text-slate-700 text-sm truncate">${cd.patient?.ten_benh_nhan || 'N/A'}</span>
-                                        <span class="text-slate-400 text-sm">${cd.patient?.tuoi || '?'}t</span>
+                                    <div class="flex items-center gap-1.5 mb-0.5 flex-wrap">
+                                        <span class="font-semibold text-slate-700 text-sm truncate">${escapeHtml(cd.patient?.ten_benh_nhan || cd.db_case_title || 'N/A')}</span>
+                                        ${cd.patient?.tuoi ? `<span class="text-slate-400 text-xs">${escapeHtml(cd.patient.tuoi)}t</span>` : ''}
+                                        ${cd.case_source === 'database' ? '<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700">CSDL</span>' : ''}
                                     </div>
-                                    <div class="text-xs text-slate-500">${cd.topic_label || c.topic || ''} · ${cd.difficulty_label || c.difficulty || ''}</div>
+                                    <div class="text-xs text-slate-500">${escapeHtml(cd.topic_label || c.topic || '')} · ${escapeHtml(cd.difficulty_label || getDifficultyMeta(c.difficulty).label)}</div>
                                     <div class="flex items-center gap-2 mt-0.5">
                                         <span class="text-xs text-slate-400">${date}</span>
                                         ${c.verdict ? `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded-full ${verdictMeta(c.verdict).cls}">${verdictMeta(c.verdict).label}</span>` : ''}
@@ -1667,17 +2079,25 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
             followUpHistory   = c.followups   || [];
             followUpRemaining = Math.max(0, 3 - followUpHistory.length);
 
-            // Restore topic/diff data
-            currentTopicData = TOPICS.find(t => t.id === c.topic_id) || TOPICS[0];
-            currentDiffData  = [BASIC_DIFFICULTY, ...DIFFICULTIES].find(d => d.id === c.difficulty_id) || DIFFICULTIES[1];
-            basicMode        = c.basic_mode === true || c.difficulty_id === 'basic';
-            selectedDiffId   = currentDiffData.id;
-            hintsUsed        = c.hints_used || 0;
-            answerRevealed   = c.answer_revealed === true;
-            similarCaseText  = '';
+            // Restore topic/diff/source data (backward compatible with legacy difficulty IDs)
+            currentTopicData  = TOPICS.find(t => t.id === c.topic_id) || TOPICS[0];
+            currentDiffData   = getDifficultyMeta(c.difficulty_id);
+            currentCaseSource = c.case_source === 'database' ? 'database' : 'ai';
+            currentDbCase     = currentCaseSource === 'database' ? {
+                id:           c.db_case_id || null,
+                title:        c.db_case_title || c.rubric?.primary_diagnosis || 'Ca từ CSDL',
+                specialty:    c.topic_id || 'custom',
+                difficulty:   currentDiffData.id,
+                tags:         [],
+                case_content: c.db_raw_content || '',
+                answer_key:   c.db_answer_key || c.rubric?.official_answer_key || ''
+            } : null;
+            selectedDiffId    = currentDiffData.id;
+            hintsUsed         = c.hints_used || 0;
+            answerRevealed    = c.answer_revealed === true;
+            similarCaseText   = '';
             updateHintUI();
             $('tool-panel').classList.add('hidden');
-            // Override badge if saved
             if (c.difficulty_badge) currentDiffData = { ...currentDiffData, badge: c.difficulty_badge };
 
             // Render patient record
@@ -1963,7 +2383,9 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
         }
 
         async function requestHint() {
-            if (!currentCaseData || !hiddenRubric) return;
+            if (!currentCaseData) return;
+            if (currentCaseSource === 'ai' && !hiddenRubric) return;
+            if (currentCaseSource === 'database' && !currentDbCase) return;
             if (hintsUsed >= MAX_HINTS) { showToast('Đã dùng hết 3 gợi ý cho ca này.'); return; }
 
             const level = hintsUsed + 1;
@@ -1971,22 +2393,26 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
             $('btn-hint').disabled = true;
 
             try {
-                const msg = `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nCấp độ gợi ý: ${level}`;
+                const isDb = currentCaseSource === 'database';
+                const sysPrompt = isDb ? DB_HINT_SYSTEM_PROMPT : HINT_SYSTEM_PROMPT;
+                const msg = isDb
+                    ? `NỘI DUNG CA BỆNH GỐC:\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA:\n${currentDbCase.answer_key}\n\nCấp độ gợi ý: ${level}`
+                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nCấp độ gợi ý: ${level}`;
                 const data = await apiCall(
-                    [{ role: 'system', content: HINT_SYSTEM_PROMPT }, { role: 'user', content: msg }],
-                    { temperature: 0.5, response_format: { type: 'json_object' } }
+                    [{ role: 'system', content: sysPrompt }, { role: 'user', content: msg }],
+                    { temperature: isDb ? 0.3 : 0.5, response_format: { type: 'json_object' } }
                 );
                 const raw = getResponseText(data);
                 if (!raw) throw new Error('Phản hồi rỗng');
-                const parsed = JSON.parse(raw);
+                const parsed = parseJsonSafe(raw);
 
                 hintsUsed++;
                 updateHintUI();
                 showToolPanel('bg-amber-50 border-amber-200', `
                     <p class="text-xs font-semibold text-amber-700 uppercase tracking-wider mb-1.5">
-                        <i class="fas fa-lightbulb mr-1"></i> Gợi ý cấp ${level}
+                        Gợi ý cấp ${level}${isDb ? ' · Bám sát dữ liệu ca' : ''}
                     </p>
-                    <div class="text-slate-700">${marked.parse(parsed.hint || 'Không có gợi ý.')}</div>`);
+                    <div class="markdown-body text-slate-700">${marked.parse(parsed.hint || 'Không có gợi ý.')}</div>`);
             } catch (e) {
                 console.error('Hint error:', e);
                 showToast('Lỗi khi tạo gợi ý: ' + e.message);
@@ -1997,9 +2423,20 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
         }
 
         function revealAnswer() {
-            if (!currentCaseData || !hiddenRubric) return;
+            if (!currentCaseData) return;
             if (answerRevealed) { showToast('Đã xem đáp án rồi.'); return; }
 
+            if (currentCaseSource === 'database' && currentDbCase) {
+                answerRevealed = true;
+                showToolPanel('bg-rose-50 border-rose-200', `
+                    <p class="text-xs font-semibold text-rose-700 uppercase tracking-wider mb-1.5">
+                        Đáp án gốc của ca bệnh
+                    </p>
+                    <div class="markdown-body text-slate-700">${marked.parse(currentDbCase.answer_key || 'Ca bệnh này chưa có đáp án.')}</div>`);
+                return;
+            }
+
+            if (!hiddenRubric) return;
             const dx = hiddenRubric.primary_diagnosis || hiddenRubric.diagnosis?.required?.[0] || 'Chưa có';
             const diffs = hiddenRubric.diagnosis?.important_differentials || [];
             const teaching = currentCaseData.teaching_notes || '';
@@ -2007,30 +2444,69 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
 
             showToolPanel('bg-rose-50 border-rose-200', `
                 <p class="text-xs font-semibold text-rose-700 uppercase tracking-wider mb-1.5">
-                    <i class="fas fa-eye mr-1"></i> Đáp án
+                    Đáp án
                 </p>
                 <div class="text-slate-700 space-y-2">
-                    <p><strong>Chẩn đoán:</strong> ${dx}</p>
-                    ${teaching ? `<p><strong>Cơ chế bệnh sinh:</strong> ${teaching}</p>` : ''}
-                    ${diffs.length ? `<p><strong>Chẩn đoán phân biệt:</strong> ${diffs.join(', ')}</p>` : ''}
+                    <p><strong>Chẩn đoán:</strong> ${escapeHtml(dx)}</p>
+                    ${teaching ? `<p><strong>Cơ chế bệnh sinh:</strong> ${escapeHtml(teaching)}</p>` : ''}
+                    ${diffs.length ? `<p><strong>Chẩn đoán phân biệt:</strong> ${diffs.map(escapeHtml).join(', ')}</p>` : ''}
                 </div>`);
         }
 
         async function loadSimilarCases() {
-            if (!currentCaseData || !hiddenRubric) return;
+            if (!currentCaseData) return;
 
+            if (currentCaseSource === 'database' && currentDbCase) {
+                const others = dbCasesCache.filter(c =>
+                    c.id !== currentDbCase.id && c.specialty === currentDbCase.specialty
+                );
+                if (others.length > 0) {
+                    const html = others.slice(0, 5).map(c => {
+                        const dm = getDifficultyMeta(c.difficulty);
+                        return `<div class="flex items-center justify-between gap-2 p-2.5 bg-white border border-sky-200 rounded-lg">
+                            <div class="min-w-0">
+                                <div class="text-xs font-semibold text-slate-800 truncate">${escapeHtml(c.title)}</div>
+                                <div class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(getTopicLabel(c.specialty))} · ${escapeHtml(dm.label)} (${escapeHtml(dm.sub)})</div>
+                            </div>
+                            <button type="button" data-sim-id="${escapeHtml(c.id)}" class="btn-open-sim-db shrink-0 text-xs font-medium text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-200 px-2.5 py-1 rounded-md transition-colors">Mở ca</button>
+                        </div>`;
+                    }).join('');
+                    showToolPanel('bg-sky-50 border-sky-200', `
+                        <p class="text-xs font-semibold text-sky-700 uppercase tracking-wider mb-2">
+                            Case cùng chuyên khoa trong cơ sở dữ liệu
+                        </p>
+                        <div class="space-y-2">${html}</div>`);
+                    $('tool-panel').querySelectorAll('.btn-open-sim-db').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            const found = dbCasesCache.find(x => String(x.id) === String(btn.dataset.simId));
+                            if (found) {
+                                selectedDbCaseId = found.id;
+                                selectedTopicId = found.specialty;
+                                selectedDiffId = normalizeDifficultyId(found.difficulty);
+                                startDatabaseCase(found);
+                            }
+                        });
+                    });
+                    return;
+                }
+            }
+
+            if (!hiddenRubric && !currentDbCase) return;
             $('tool-spinner').classList.remove('hidden');
             $('btn-similar').disabled = true;
 
             try {
-                const msg = `CA BỆNH HIỆN TẠI:\n${JSON.stringify(currentCaseData, null, 2)}\n\nCHẨN ĐOÁN: ${hiddenRubric.primary_diagnosis || ''}\n\nTạo 2-3 case tương tự.`;
+                const isDb = currentCaseSource === 'database' && currentDbCase;
+                const refDx = isDb ? currentDbCase.title : (hiddenRubric?.primary_diagnosis || '');
+                const refContent = isDb ? currentDbCase.case_content : JSON.stringify(currentCaseData, null, 2);
+                const msg = `CA BỆNH HIỆN TẠI:\n${refContent}\n\nCHẨN ĐOÁN: ${refDx}\n\nTạo 2-3 case tương tự.`;
                 const data = await apiCall(
                     [{ role: 'system', content: SIMILAR_CASE_PROMPT }, { role: 'user', content: msg }],
                     { temperature: 0.8, response_format: { type: 'json_object' } }
                 );
                 const raw = getResponseText(data);
                 if (!raw) throw new Error('Phản hồi rỗng');
-                const parsed = JSON.parse(raw);
+                const parsed = parseJsonSafe(raw);
 
                 similarCaseText = (parsed.cases || []).map((c, i) =>
                     `**${i + 1}. ${c.title || 'Ca ' + (i + 1)}**\n\n- Triệu chứng: ${c.symptoms || ''}\n- Điểm phân biệt: ${c.key_differentiator || ''}\n- Độ khó: ${c.difficulty || ''}`
@@ -2038,7 +2514,7 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
 
                 showToolPanel('bg-sky-50 border-sky-200', `
                     <p class="text-xs font-semibold text-sky-700 uppercase tracking-wider mb-1.5">
-                        <i class="fas fa-exchange-alt mr-1"></i> Case tương tự — luyện thêm
+                        ${isDb ? '[Tham khảo — Do AI tạo thêm] Case tương tự' : 'Case tương tự — luyện thêm'}
                     </p>
                     <div class="markdown-body">${marked.parse(similarCaseText || 'Không có case nào.')}</div>`);
             } catch (e) {
@@ -2083,15 +2559,16 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
                 const correctRate = scored.length
                     ? Math.round((byVerdict.correct / scored.length) * 100) : 0;
 
-                // Phân bố theo chế độ học (basic = Mode Cơ bản Y2–Y3)
-                const byMode = { basic: 0, advanced: 0 };
+                // Phân bố theo chế độ học (Tự tạo case vs Case trong CSDL)
+                const byMode = { ai: 0, database: 0 };
                 const byDiff = {};
                 const byTopic = {};
                 cases.forEach(c => {
                     const cd = c.case_data || {};
-                    const isBasic = cd.basic_mode === true || c.difficulty === 'basic';
-                    isBasic ? byMode.basic++ : byMode.advanced++;
-                    const d = isBasic ? 'Cơ bản (Y2–Y3)' : (c.difficulty || '—');
+                    const isDb = cd.case_source === 'database';
+                    isDb ? byMode.database++ : byMode.ai++;
+                    const dm = getDifficultyMeta(cd.difficulty_id || c.difficulty);
+                    const d = `${dm.label} (${dm.sub})`;
                     byDiff[d] = (byDiff[d] || 0) + 1;
                     const t = cd.topic_label || c.topic || 'Khác';
                     byTopic[t] = (byTopic[t] || 0) + 1;
@@ -2100,14 +2577,15 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
                 const rows = obj => Object.entries(obj)
                     .sort((a, b) => b[1] - a[1])
                     .map(([k, v]) => `<div class="flex justify-between text-xs py-0.5">
-                        <span class="text-slate-600">${k}</span>
+                        <span class="text-slate-600">${escapeHtml(k)}</span>
                         <span class="font-semibold text-slate-800">${v} ca</span></div>`).join('');
 
                 const recent = cases.slice(0, 6).map(c => {
-                    const isBasic = (c.case_data || {}).basic_mode === true || c.difficulty === 'basic';
+                    const cd = c.case_data || {};
+                    const dm = getDifficultyMeta(cd.difficulty_id || c.difficulty);
                     return `<li class="flex justify-between items-center py-1.5 border-b border-slate-100">
-                        <span class="text-slate-600">${c.case_data?.topic_label || c.topic || '—'}
-                            <span class="text-slate-400">· ${isBasic ? 'Cơ bản' : (c.difficulty || '—')}</span></span>
+                        <span class="text-slate-600">${escapeHtml(cd.topic_label || c.topic || '—')}
+                            <span class="text-slate-400">· ${escapeHtml(dm.label)}${cd.case_source === 'database' ? ' · CSDL' : ''}</span></span>
                         <span class="flex items-center gap-1.5 text-xs">
                             ${c.verdict ? `<span class="font-bold px-1.5 py-0.5 rounded-full text-[10px] ${verdictMeta(c.verdict).cls}">${verdictMeta(c.verdict).label}</span>` : '<span class="text-slate-400">chưa chấm</span>'}
                             <span class="text-slate-400">${new Date(c.created_at).toLocaleDateString('vi-VN')}</span>
@@ -2142,13 +2620,13 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
                         ${verdictRows}
                     </div>
                     <div class="grid grid-cols-2 gap-3 mb-4">
-                        <div class="bg-teal-50 rounded-lg p-3">
-                            <div class="text-xs font-semibold text-teal-700 mb-1">Cơ bản (Y2–Y3)</div>
-                            <div class="text-xl font-bold text-teal-800">${byMode.basic} ca</div>
-                        </div>
                         <div class="bg-sky-50 rounded-lg p-3">
-                            <div class="text-xs font-semibold text-sky-700 mb-1">Nâng cao (Y4–Y6)</div>
-                            <div class="text-xl font-bold text-sky-800">${byMode.advanced} ca</div>
+                            <div class="text-xs font-semibold text-sky-700 mb-1">Tự tạo case</div>
+                            <div class="text-xl font-bold text-sky-800">${byMode.ai} ca</div>
+                        </div>
+                        <div class="bg-indigo-50 rounded-lg p-3">
+                            <div class="text-xs font-semibold text-indigo-700 mb-1">Case trong CSDL</div>
+                            <div class="text-xl font-bold text-indigo-800">${byMode.database} ca</div>
                         </div>
                     </div>
                     <div class="mb-4">
@@ -2170,102 +2648,222 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
         }
 
         // =========================================================
-        // UI RENDERERS
+        // UI RENDERERS (Clean, Zero Icons/Emojis)
         // =========================================================
         function renderTopics() {
             const grid = $('topic-grid');
             grid.innerHTML = '';
             TOPICS.forEach(t => {
                 const btn = document.createElement('button');
-                btn.className = `topic-btn text-xs font-medium px-2 py-2 rounded-lg border text-center leading-tight
-                    ${t.id === selectedTopicId ? 'active' : 'bg-slate-100 text-slate-700 border-slate-200'}`;
-                btn.innerHTML = `<span class="block text-base leading-none mb-0.5">${t.emoji}</span>${t.label}`;
+                btn.type = 'button';
+                const isActive = t.id === selectedTopicId;
+                btn.className = `topic-btn text-xs font-medium px-3 py-2.5 rounded-lg border text-center leading-tight
+                    ${isActive ? 'active' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50 hover:border-slate-300'}`;
+                btn.textContent = t.label;
                 btn.addEventListener('click', () => {
                     selectedTopicId = t.id;
                     renderTopics();
                     $('custom-topic-area').classList.toggle('hidden', t.id !== 'custom');
+                    if (learningMode === 'database') renderDbCaseList();
                 });
                 grid.appendChild(btn);
             });
         }
 
-        const LEARNING_MODES = [
-            {
-                id: 'basic', label: 'Cơ bản (Y2–Y3)', diffId: 'basic',
-                active: 'bg-teal-500 text-white border-teal-500 shadow',
-                idle:   'bg-teal-50 text-teal-700 border-teal-200 hover:border-teal-400',
-                desc:   '🟢 Y2–Y3 — Chỉ chấm CHẨN ĐOÁN. Triệu chứng ngắn gọn (3–5 triệu chứng chính), tiền sử/khám/CLS tối giản. Đa dạng bệnh TỐI ĐA (từ rất phổ biến đến rất hiếm), độ khó chẩn đoán ngang hoặc hơn các mode khác. Giải thích gồm: cơ chế bệnh sinh, cách tiếp cận, xét nghiệm, và CHẨN ĐOÁN PHÂN BIỆT chi tiết.'
-            },
-            {
-                id: 'advanced', label: 'Nâng cao (Y4–Y6)', diffId: null,
-                active: 'bg-sky-600 text-white border-sky-600 shadow',
-                idle:   'bg-sky-50 text-sky-700 border-sky-200 hover:border-sky-400',
-                desc:   '🔵 Y4–Y6 — Đầy đủ thông tin lâm sàng. Chấm toàn diện: chẩn đoán, phân độ nặng, cận lâm sàng, điều trị, an toàn người bệnh. 4 mức độ khó: Dễ → Cực khó.'
-            }
-        ];
+        function updateStartButtonLabel() {
+            const el = $('start-text');
+            if (!el) return;
+            el.textContent = learningMode === 'database' ? 'Bắt đầu khám ca đã chọn' : 'Bắt đầu khám bệnh';
+        }
 
         function renderLearningModes() {
             const grid = $('learning-mode-grid');
             grid.innerHTML = '';
             LEARNING_MODES.forEach(m => {
                 const btn = document.createElement('button');
-                const isOn = (m.id === 'basic') === basicMode;
-                btn.className = `mode-btn text-center rounded-lg border px-2 py-2.5 font-medium transition-all text-xs leading-tight
+                btn.type = 'button';
+                const isOn = m.id === learningMode;
+                btn.className = `mode-btn text-center rounded-lg px-3 py-2.5 font-semibold transition-all text-xs leading-tight
                     ${isOn ? m.active : m.idle}`;
-                btn.innerHTML = m.label;
+                btn.textContent = m.label;
                 btn.addEventListener('click', () => {
-                    basicMode = m.id === 'basic';
-                    if (basicMode) {
-                        selectedDiffId = BASIC_DIFFICULTY.id;
-                    } else if (selectedDiffId === BASIC_DIFFICULTY.id) {
-                        // Chuyển sang Nâng cao → dùng mức độ khó mặc định
-                        selectedDiffId = 'medium';
-                    }
+                    learningMode = m.id;
                     renderLearningModes();
-                    renderDifficulties();
+                    $('db-case-picker').classList.toggle('hidden', learningMode !== 'database');
+                    const customInput = $('custom-topic-input');
+                    if (customInput) {
+                        customInput.placeholder = learningMode === 'database'
+                            ? 'Lọc theo tag hoặc chuyên khoa tùy chỉnh...'
+                            : 'VD: Da liễu, Cơ xương khớp, Tâm thần...';
+                    }
+                    updateStartButtonLabel();
+                    if (learningMode === 'database') {
+                        if (!dbCasesLoaded && currentSession) loadDbCasesForPicker();
+                        else renderDbCaseList();
+                    }
                 });
                 grid.appendChild(btn);
             });
-            $('learning-mode-desc').textContent =
-                LEARNING_MODES.find(m => (m.id === 'basic') === basicMode).desc;
+            const activeMode = LEARNING_MODES.find(m => m.id === learningMode) || LEARNING_MODES[0];
+            $('learning-mode-desc').textContent = activeMode.desc;
+            $('db-case-picker').classList.toggle('hidden', learningMode !== 'database');
+            updateStartButtonLabel();
         }
 
         function renderDifficulties() {
             const grid = $('difficulty-grid');
             grid.innerHTML = '';
-            // Mode Cơ bản (Y2–Y3) đứng đầu, còn lại giữ nguyên thứ tự
-            const list = [BASIC_DIFFICULTY, ...DIFFICULTIES];
-            list.forEach(d => {
+            DIFFICULTIES.forEach(d => {
                 const btn = document.createElement('button');
-                btn.className = `diff-btn text-center rounded-lg border px-1 py-2 font-medium transition-all
+                btn.type = 'button';
+                btn.className = `diff-btn text-center rounded-lg border px-2 py-2.5 font-medium transition-all
                     ${d.id === selectedDiffId ? d.active : d.idle}`;
-                btn.innerHTML = `<div class="text-sm font-semibold">${d.label}</div><div class="text-xs opacity-80 mt-0.5">${d.sub}</div>`;
+                btn.innerHTML = `<div class="text-sm font-semibold">${d.label}</div><div class="text-[11px] opacity-80 mt-0.5">${d.sub}</div>`;
                 btn.addEventListener('click', () => {
                     selectedDiffId = d.id;
-                    basicMode      = d.id === 'basic';
                     renderDifficulties();
-                    $('difficulty-desc').textContent = d.desc;
+                    if (learningMode === 'database') renderDbCaseList();
                 });
                 grid.appendChild(btn);
             });
-            const current = list.find(d => d.id === selectedDiffId) || list[0];
+            const current = getDifficultyMeta(selectedDiffId);
             $('difficulty-desc').textContent = current.desc;
         }
 
         // =========================================================
-        // GENERATE CASE + HIDDEN RUBRIC
+        // DATABASE CASE PICKER (CHẾ ĐỘ CSDL)
         // =========================================================
-        async function generateClinicalCase() {
-            const customText = $('custom-topic-input').value.trim();
-            if (selectedTopicId === 'custom' && !customText) {
-                showToast('Vui lòng nhập chủ đề tùy chỉnh!'); return;
+        async function loadDbCasesForPicker(force = false) {
+            if (!currentSession) {
+                dbCasesCache = [];
+                dbCasesLoaded = false;
+                dbCasesError = 'Vui lòng đăng nhập để tải danh sách case.';
+                renderDbCaseList();
+                return;
+            }
+            if (dbCasesLoaded && !force) {
+                renderDbCaseList();
+                return;
+            }
+            const listEl = $('db-case-list');
+            if (listEl) listEl.innerHTML = '<p class="text-xs text-slate-400 py-5 text-center">Đang tải danh sách case...</p>';
+            try {
+                const { data, error } = await sbClient
+                    .from('case_bank')
+                    .select('*')
+                    .order('created_at', { ascending: false });
+                if (error) throw error;
+                dbCasesCache = (data || []).map(c => ({
+                    ...c,
+                    difficulty: normalizeDifficultyId(c.difficulty),
+                    tags: Array.isArray(c.tags) ? c.tags : []
+                }));
+                dbCasesLoaded = true;
+                dbCasesError = '';
+            } catch (e) {
+                console.error('Load case_bank failed:', e);
+                dbCasesCache = [];
+                dbCasesLoaded = false;
+                dbCasesError = isMissingTableError(e, 'case_bank')
+                    ? 'Chưa khởi tạo bảng case_bank trên Supabase. Admin vui lòng chạy file supabase-case-bank.sql trong Supabase SQL Editor.'
+                    : `Không tải được cơ sở dữ liệu case: ${e.message}`;
+            }
+            renderDbCaseList();
+        }
+
+        function getFilteredDbCases() {
+            const q = ($('db-case-search')?.value || '').trim().toLowerCase();
+            const customFilter = ($('custom-topic-input')?.value || '').trim().toLowerCase();
+            return dbCasesCache.filter(c => {
+                if (selectedTopicId !== 'random') {
+                    if (selectedTopicId === 'custom') {
+                        if (customFilter) {
+                            const hay = `${c.specialty} ${c.title} ${(c.tags || []).join(' ')}`.toLowerCase();
+                            if (!hay.includes(customFilter)) return false;
+                        } else if (c.specialty !== 'custom') {
+                            return false;
+                        }
+                    } else if (c.specialty !== selectedTopicId) {
+                        return false;
+                    }
+                }
+                if (c.difficulty !== selectedDiffId) return false;
+                if (q) {
+                    const hay = `${c.title} ${(c.tags || []).join(' ')} ${c.case_content}`.toLowerCase();
+                    if (!hay.includes(q)) return false;
+                }
+                return true;
+            });
+        }
+
+        function renderDbCaseList() {
+            const listEl = $('db-case-list');
+            const countEl = $('db-case-count');
+            if (!listEl || !countEl) return;
+
+            if (dbCasesError) {
+                countEl.textContent = '0';
+                listEl.innerHTML = `<div class="p-3.5 rounded-lg border border-amber-200 bg-amber-50 text-xs text-amber-800 leading-relaxed">${escapeHtml(dbCasesError)}</div>`;
+                return;
             }
 
-            $('start-text').innerText = 'Đang tạo hồ sơ...';
-            $('start-spinner').classList.remove('hidden');
-            elBtnStart.disabled = true;
-            elBtnNav.disabled   = true;
+            const filtered = getFilteredDbCases();
+            countEl.textContent = String(filtered.length);
 
+            if (!filtered.length) {
+                selectedDbCaseId = null;
+                const topicLabel = getTopicLabel(selectedTopicId);
+                const diffMeta = getDifficultyMeta(selectedDiffId);
+                listEl.innerHTML = `<div class="p-4 rounded-lg border border-dashed border-slate-300 bg-slate-50 text-center text-xs text-slate-500 leading-relaxed">
+                    Chưa có case nào khớp với tag <strong>${escapeHtml(topicLabel)}</strong> và độ khó <strong>${escapeHtml(diffMeta.label)} (${escapeHtml(diffMeta.sub)})</strong>.
+                    <br><span class="text-slate-400">Thử đổi chuyên khoa/độ khó hoặc bấm "Đóng góp case".</span>
+                </div>`;
+                return;
+            }
+
+            if (!selectedDbCaseId || !filtered.some(c => c.id === selectedDbCaseId)) {
+                selectedDbCaseId = filtered[0].id;
+            }
+
+            listEl.innerHTML = '';
+            filtered.forEach(c => {
+                const isSelected = c.id === selectedDbCaseId;
+                const dm = getDifficultyMeta(c.difficulty);
+                const preview = String(c.case_content || '').replace(/\s+/g, ' ').trim().slice(0, 140);
+                const card = document.createElement('button');
+                card.type = 'button';
+                card.className = `w-full text-left p-3 rounded-lg border transition-all ${
+                    isSelected
+                        ? 'border-sky-500 bg-sky-50/70 ring-1 ring-sky-400'
+                        : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50'
+                }`;
+                const tagsHtml = (c.tags || []).slice(0, 4).map(t =>
+                    `<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px]">${escapeHtml(t)}</span>`
+                ).join('');
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-2">
+                        <span class="font-semibold text-xs text-slate-800 leading-snug">${escapeHtml(c.title)}</span>
+                        ${isSelected ? '<span class="shrink-0 text-[10px] font-semibold px-1.5 py-0.5 rounded bg-sky-600 text-white">Đã chọn</span>' : ''}
+                    </div>
+                    <div class="flex flex-wrap items-center gap-1.5 mt-1.5">
+                        <span class="px-1.5 py-0.5 rounded bg-sky-100 text-sky-700 text-[10px] font-medium">${escapeHtml(getTopicLabel(c.specialty))}</span>
+                        <span class="px-1.5 py-0.5 rounded ${dm.badge} text-[10px] font-medium">${escapeHtml(dm.label)} · ${escapeHtml(dm.sub)}</span>
+                        ${tagsHtml}
+                    </div>
+                    ${preview ? `<p class="text-[11px] text-slate-500 mt-1.5 line-clamp-2 leading-relaxed">${escapeHtml(preview)}${c.case_content.length > 140 ? '...' : ''}</p>` : ''}
+                `;
+                card.addEventListener('click', () => {
+                    selectedDbCaseId = c.id;
+                    renderDbCaseList();
+                });
+                listEl.appendChild(card);
+            });
+        }
+
+        // =========================================================
+        // START CASE DISPATCHER
+        // =========================================================
+        function resetCaseWorkspaceUI() {
             elEvalResult.classList.add('hidden');
             elFollowupSection.classList.add('hidden');
             elDoctorInput.value = '';
@@ -2279,20 +2877,129 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
             doubleCheckReport = null;
             elBtnDoubleCheck.classList.add('hidden');
             elBtnShowReport.classList.add('hidden');
-            // Reset tool state
-            hintsUsed      = 0;
-            answerRevealed = false;
+            hintsUsed       = 0;
+            answerRevealed  = false;
             similarCaseText = '';
             $('tool-panel').classList.add('hidden');
             $('tool-panel').innerHTML = '';
             updateHintUI();
             $('btn-hint').disabled = false;
             $('btn-similar').disabled = false;
+        }
 
-            currentTopicData = TOPICS.find(t => t.id === selectedTopicId);
-            currentDiffData  = [BASIC_DIFFICULTY, ...DIFFICULTIES].find(d => d.id === selectedDiffId)
-                           || BASIC_DIFFICULTY;
-            basicMode        = selectedDiffId === 'basic';
+        async function handleStartClick() {
+            if (learningMode === 'database') {
+                const chosen = dbCasesCache.find(c => c.id === selectedDbCaseId);
+                if (!chosen) {
+                    showToast('Vui lòng chọn một case trong danh sách trước khi bắt đầu.', 'bg-amber-600');
+                    return;
+                }
+                await startDatabaseCase(chosen);
+                return;
+            }
+            await generateClinicalCase();
+        }
+
+        async function startDatabaseCase(dbCase) {
+            if (!dbCase) return;
+            $('start-text').innerText = 'Đang trình bày hồ sơ...';
+            $('start-spinner').classList.remove('hidden');
+            elBtnStart.disabled = true;
+            elBtnNav.disabled   = true;
+
+            resetCaseWorkspaceUI();
+            currentCaseSource = 'database';
+            currentDbCase     = dbCase;
+            currentTopicData  = TOPICS.find(t => t.id === dbCase.specialty) || TOPICS[TOPICS.length - 1];
+            currentDiffData   = getDifficultyMeta(dbCase.difficulty);
+            hiddenRubric      = {
+                primary_diagnosis: dbCase.title,
+                official_answer_key: dbCase.answer_key,
+                source: 'database'
+            };
+
+            const fallbackPatient = {
+                ten_benh_nhan: dbCase.title || 'Bệnh nhân (Case CSDL)',
+                tuoi: '—',
+                gioi_tinh: '—',
+                nghe_nghiep: '—',
+                ly_do_nhap_vien: 'Xem chi tiết trong phần Bệnh sử bên dưới.',
+                benh_su: dbCase.case_content || 'Không ghi nhận trong hồ sơ',
+                tien_su: 'Không ghi nhận riêng trong hồ sơ',
+                kham_lam_sang: 'Không ghi nhận riêng trong hồ sơ',
+                can_lam_sang_co_ban: 'Không ghi nhận riêng trong hồ sơ',
+                can_lam_sang: [],
+                benh_su_timeline: [],
+                tien_su_chi_tiet: [],
+                sinh_hieu: [],
+                kham_thuc_the: []
+            };
+
+            try {
+                // CHỈ gửi nội dung ca bệnh gốc — TUYỆT ĐỐI không gửi answer_key ở bước trình bày
+                const data = await apiCall(
+                    [
+                        { role: 'system', content: DB_PRESENT_SYSTEM_PROMPT },
+                        { role: 'user', content: `HỒ SƠ CA BỆNH GỐC (CHỈ TRÌNH BÀY LẠI, KHÔNG BỊA THÊM):\n${dbCase.case_content}` }
+                    ],
+                    { temperature: 0.1, response_format: { type: 'json_object' } }
+                );
+                const raw = getResponseText(data);
+                if (!raw) throw new Error('Phản hồi rỗng');
+                const parsed = parseJsonSafe(raw);
+                const cleanArr = (arr, keys) => Array.isArray(arr)
+                    ? arr.filter(r => r && keys.every(k => r[k] != null && String(r[k]).trim() !== ''))
+                    : [];
+                currentCaseData = {
+                    ten_benh_nhan:       parsed.ten_benh_nhan       || 'Không ghi nhận trong hồ sơ',
+                    tuoi:                parsed.tuoi                != null && String(parsed.tuoi).trim() !== '' ? String(parsed.tuoi) : '—',
+                    gioi_tinh:           parsed.gioi_tinh           || '—',
+                    nghe_nghiep:         parsed.nghe_nghiep         || 'Không ghi nhận trong hồ sơ',
+                    ly_do_nhap_vien:     parsed.ly_do_nhap_vien     || 'Không ghi nhận trong hồ sơ',
+                    benh_su:             parsed.benh_su             || dbCase.case_content,
+                    tien_su:             parsed.tien_su             || 'Không ghi nhận trong hồ sơ',
+                    kham_lam_sang:       parsed.kham_lam_sang       || 'Không ghi nhận trong hồ sơ',
+                    can_lam_sang_co_ban: parsed.can_lam_sang_co_ban || 'Không ghi nhận trong hồ sơ',
+                    can_lam_sang:        cleanArr(parsed.can_lam_sang,     ['ten', 'ket_qua']),
+                    benh_su_timeline:    cleanArr(parsed.benh_su_timeline, ['thoi_diem', 'dien_bien']),
+                    tien_su_chi_tiet:    cleanArr(parsed.tien_su_chi_tiet, ['muc']),
+                    sinh_hieu:           cleanArr(parsed.sinh_hieu,        ['ten', 'ket_qua']),
+                    kham_thuc_the:       cleanArr(parsed.kham_thuc_the,    ['he', 'phat_hien'])
+                };
+            } catch (e) {
+                console.warn('DB present AI failed, using raw fallback:', e);
+                currentCaseData = fallbackPatient;
+                showToast('Không thể định dạng bằng AI — đang hiển thị nguyên văn ca bệnh gốc.', 'bg-amber-600');
+            } finally {
+                updateStartButtonLabel();
+                $('start-spinner').classList.add('hidden');
+                elBtnStart.disabled = false;
+                elBtnNav.disabled   = false;
+            }
+
+            renderPatientCase();
+        }
+
+        // =========================================================
+        // GENERATE CASE + HIDDEN RUBRIC (AI MODE)
+        // =========================================================
+        async function generateClinicalCase() {
+            const customText = $('custom-topic-input').value.trim();
+            if (selectedTopicId === 'custom' && !customText) {
+                showToast('Vui lòng nhập chủ đề tùy chỉnh!'); return;
+            }
+
+            $('start-text').innerText = 'Đang tạo hồ sơ...';
+            $('start-spinner').classList.remove('hidden');
+            elBtnStart.disabled = true;
+            elBtnNav.disabled   = true;
+
+            resetCaseWorkspaceUI();
+            currentCaseSource = 'ai';
+            currentDbCase     = null;
+
+            currentTopicData = TOPICS.find(t => t.id === selectedTopicId) || TOPICS[0];
+            currentDiffData  = getDifficultyMeta(selectedDiffId);
 
             const topicPrompt = selectedTopicId === 'custom'
                 ? `chủ đề: "${customText}"`
@@ -2301,8 +3008,6 @@ LƯU Ý: Bệnh phổ thông presentation phức tạp cũng đạt mức này.`
             const userPrompt = `Tạo ca lâm sàng trong lĩnh vực: ${topicPrompt}.
 
 ${currentDiffData.prompt}
-
-${basicMode ? BASIC_MODE_PROMPT : ''}
 
 Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có số liệu cụ thể, TUYỆT ĐỐI KHÔNG để lộ chẩn đoán trong "patient", rubric phản ánh đúng độ khó.`;
 
@@ -2389,7 +3094,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 showToast(`⚠️ ${lastErrMsg || 'Không tạo được ca lâm sàng'}`, 'bg-red-600');
             }
 
-            $('start-text').innerHTML = '<i class="fas fa-play mr-1"></i> Bắt đầu khám bệnh';
+            updateStartButtonLabel();
             $('start-spinner').classList.add('hidden');
             elBtnStart.disabled = false;
             elBtnNav.disabled   = false;
@@ -2628,24 +3333,25 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             renderExam();
             renderLabsTable();
 
-            // Placeholder + label theo chế độ học
+            // Placeholder + label theo loại ca
             const wsTitle = document.querySelector('#doctor-workspace h3');
             if (wsTitle) {
-                wsTitle.innerHTML = basicMode
-                    ? '<i class="fas fa-user-md text-sky-600 mr-2"></i> Chẩn đoán của bạn'
-                    : '<i class="fas fa-user-md text-sky-600 mr-2"></i> Phân tích &amp; Hướng xử lý';
+                wsTitle.innerHTML = '<i class="fas fa-user-md text-sky-600 mr-2"></i> Phân tích &amp; Hướng xử lý';
             }
             const wsHint = document.querySelector('#doctor-workspace p.text-xs');
             if (wsHint) {
-                wsHint.textContent = basicMode
-                    ? 'Chỉ nhập chẩn đoán (có thể kèm chẩn đoán phân biệt). Không cần xét nghiệm/xử trí.'
+                wsHint.textContent = currentCaseSource === 'database'
+                    ? 'Ca từ cơ sở dữ liệu — AI sẽ nhận xét bám sát đáp án gốc của ca; kiến thức ngoài dữ liệu ca sẽ được chú thích là [Tham khảo].'
                     : 'Nhập chẩn đoán sơ bộ, xét nghiệm cần chỉ định, và phác đồ điều trị dự kiến.';
             }
-            elDoctorInput.placeholder = basicMode
-                ? 'Chẩn đoán của bạn là gì?\n\nVD: Viêm phổi do phế cầu...'
-                : '- Chẩn đoán sơ bộ: ...\n- Chẩn đoán phân biệt: ...\n- Cận lâm sàng đề nghị: ...\n- Hướng điều trị ban đầu: ...';
+            elDoctorInput.placeholder = '- Chẩn đoán sơ bộ: ...\n- Chẩn đoán phân biệt: ...\n- Cận lâm sàng đề nghị: ...\n- Hướng điều trị ban đầu: ...';
 
-            $('badge-topic').textContent = `${currentTopicData.emoji} ${currentTopicData.label}`;
+            const bs = $('badge-source');
+            if (bs) {
+                bs.classList.toggle('hidden', currentCaseSource !== 'database');
+                bs.textContent = currentCaseSource === 'database' ? 'Case CSDL' : '';
+            }
+            $('badge-topic').textContent = currentTopicData.label;
             const bd = $('badge-diff');
             bd.textContent = `${currentDiffData.label} · ${currentDiffData.sub}`;
             bd.className   = `text-xs px-2 py-0.5 rounded-full font-medium ${currentDiffData.badge}`;
@@ -2680,39 +3386,31 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             $('submit-spinner').classList.remove('hidden');
 
             try {
+                const isDb = currentCaseSource === 'database' && currentDbCase;
+
                 // STEP 1: Structured Evaluation
                 $('submit-text').innerText = 'Đang phân tích (1/2)...';
-                const evalMsg = `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}`;
+                const evalPrompt = isDb ? DB_EVAL_SYSTEM_PROMPT : EVAL_SYSTEM_PROMPT;
+                const evalMsg = isDb
+                    ? `NỘI DUNG CA BỆNH GỐC (RAW_CASE_CONTENT):\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA (OFFICIAL_ANSWER_KEY):\n${currentDbCase.answer_key}\n\nBÀI LÀM HỌC VIÊN (STUDENT_ANSWER):\n${input}`
+                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}`;
                 const evalData = await apiCall(
-                    [{ role: 'system', content: EVAL_SYSTEM_PROMPT }, { role: 'user', content: evalMsg }],
-                    { temperature: 0.25, response_format: { type: 'json_object' } }
+                    [{ role: 'system', content: evalPrompt }, { role: 'user', content: evalMsg }],
+                    { temperature: isDb ? 0.15 : 0.25, response_format: { type: 'json_object' } }
                 );
                 const evalRaw = getResponseText(evalData);
                 if (!evalRaw) throw new Error('Empty evaluation response');
-                structuredEval = JSON.parse(evalRaw);
+                structuredEval = parseJsonSafe(evalRaw);
 
-                // STEP 2: Markdown Feedback (with judge review)
+                // STEP 2: Markdown Feedback
                 $('submit-text').innerText = 'Đang tạo nhận xét (2/2)...';
-                const feedbackMsg = `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}`;
-                const feedbackPrompt = basicMode
-                    ? `${FEEDBACK_SYSTEM_PROMPT}\n\nCHẾ ĐỘ CƠ BẢN (Y2–Y3) — BẮT BUỘC:
-• CHỈ chấm chẩn đoán (không phạt phần xử trí/cận lâm sàng/nhận định khác).
-• Format bắt buộc thêm đúng 4 section dưới đây, sau section "Chẩn đoán & Lập luận lâm sàng":
-${DIFFERENTIAL_FEEDBACK_SECTION}
-
-### 🧬 Cơ chế bệnh sinh
-[Giải thích ngắn gọn, dễ hiểu cho Y2–Y3: từ nguyên nhân → quá trình bệnh lý → triệu chứng xuất hiện như thế nào. Có số liệu/cơ chế cụ thể.]
-
-### 🧭 Cách tiếp cận chẩn đoán
-[Các bước suy luận mà bác sĩ nên đi qua, từ triệu chứng chính → nhóm bệnh → chẩn đoán xác định. Nêu dữ kiện nào dẫn đến bước nào.]
-
-### 🧪 Xét nghiệm cần làm
-[Chỉ định xét nghiệm cụ thể cho ca này, mỗi xét nghiệm có mục đích rõ ràng, không liệt kê chung chung.]
-`
-                    : FEEDBACK_SYSTEM_PROMPT;
+                const feedbackPrompt = isDb ? DB_FEEDBACK_SYSTEM_PROMPT : FEEDBACK_SYSTEM_PROMPT;
+                const feedbackMsg = isDb
+                    ? `NỘI DUNG CA BỆNH GỐC:\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA:\n${currentDbCase.answer_key}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}`
+                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}`;
                 const feedbackData = await apiCall(
                     [{ role: 'system', content: feedbackPrompt }, { role: 'user', content: feedbackMsg }],
-                    { temperature: 0.6 }
+                    { temperature: isDb ? 0.35 : 0.6 }
                 );
                 const feedbackText = getResponseText(feedbackData);
                 if (!feedbackText) throw new Error('Empty feedback response');
@@ -2766,10 +3464,14 @@ ${DIFFERENTIAL_FEEDBACK_SECTION}
             $('dc-text').textContent = 'Đang kiểm tra...';
 
             try {
-                const dcMsg = `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nNHẬN XÉT CỦA AI:\n${initialEvaluation}`;
+                const isDb = currentCaseSource === 'database' && currentDbCase;
+                const dcPrompt = isDb ? DB_DOUBLE_CHECK_SYSTEM_PROMPT : DOUBLE_CHECK_SYSTEM_PROMPT;
+                const dcMsg = isDb
+                    ? `NỘI DUNG CA BỆNH GỐC:\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA:\n${currentDbCase.answer_key}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}\n\nNHẬN XÉT CỦA AI:\n${initialEvaluation}`
+                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nNHẬN XÉT CỦA AI:\n${initialEvaluation}`;
                 const dcData = await apiCallGrading(
-                    [{ role: 'system', content: DOUBLE_CHECK_SYSTEM_PROMPT }, { role: 'user', content: dcMsg }],
-                    { temperature: 0.25 }
+                    [{ role: 'system', content: dcPrompt }, { role: 'user', content: dcMsg }],
+                    { temperature: 0.2 }
                 );
                 
                 const dcRaw = getResponseText(dcData);
@@ -2833,9 +3535,12 @@ ${DIFFERENTIAL_FEEDBACK_SECTION}
             elBtnFollowup.disabled   = true;
             elFollowupInput.disabled = true;
 
-            const contextMsg = `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}`;
+            const isDb = currentCaseSource === 'database' && currentDbCase;
+            const contextMsg = isDb
+                ? `NỘI DUNG CA BỆNH GỐC:\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA:\n${currentDbCase.answer_key}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}`
+                : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}`;
             const messages = [
-                { role: 'system',    content: FOLLOWUP_SYSTEM_PROMPT },
+                { role: 'system',    content: isDb ? DB_FOLLOWUP_SYSTEM_PROMPT : FOLLOWUP_SYSTEM_PROMPT },
                 { role: 'user',      content: contextMsg },
                 { role: 'assistant', content: initialEvaluation },
             ];
@@ -2846,7 +3551,7 @@ ${DIFFERENTIAL_FEEDBACK_SECTION}
             messages.push({ role: 'user', content: q });
 
             try {
-                const data = await apiCall(messages, { temperature: 0.65 });
+                const data = await apiCall(messages, { temperature: isDb ? 0.35 : 0.65 });
                 const ans  = getResponseText(data);
                 if (!ans) throw new Error('Empty response');
 
@@ -2899,6 +3604,8 @@ ${DIFFERENTIAL_FEEDBACK_SECTION}
         function resetToWelcome() {
             resetCaseTimer();
             currentCaseData   = null;
+            currentCaseSource = 'ai';
+            currentDbCase     = null;
             hiddenRubric      = null;
             structuredEval    = null;
             userDiagnosis     = '';
@@ -3231,12 +3938,749 @@ ${DIFFERENTIAL_FEEDBACK_SECTION}
         }
 
         // =========================================================
+        // CASE BANK MANAGEMENT (ADMIN) & CONTRIBUTIONS (ALL USERS)
+        // =========================================================
+        const CONTRIB_BUCKET = 'case-contributions';
+        const MAX_CONTRIB_IMAGES = 5;
+
+        function populateSpecialtySelects() {
+            const nonRandom = TOPICS.filter(t => t.id !== 'random');
+            const filterSel = $('cb-filter-specialty');
+            if (filterSel) {
+                filterSel.innerHTML = `<option value="all">Tất cả chuyên khoa</option>` +
+                    nonRandom.map(t => `<option value="${t.id}">${escapeHtml(t.label)}</option>`).join('');
+            }
+            const optsHtml = nonRandom.map(t => `<option value="${t.id}">${escapeHtml(t.label)}</option>`).join('');
+            if ($('cb-specialty')) $('cb-specialty').innerHTML = optsHtml;
+            if ($('contrib-specialty')) $('contrib-specialty').innerHTML = optsHtml;
+        }
+
+        function openLightbox(url) {
+            if (!url) return;
+            $('lightbox-img').src = url;
+            $('modal-image-lightbox').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            $('modal-image-lightbox').classList.add('hidden');
+            $('lightbox-img').src = '';
+        }
+
+        // ── Admin Case Bank Modal ────────────────────────────────────
+        function openCaseBankModal(initialTab = 'cb-tab-list') {
+            if (currentProfile?.role !== 'admin') {
+                showToast('Chỉ admin mới có quyền quản lý kho case.', 'bg-amber-600');
+                return;
+            }
+            populateSpecialtySelects();
+            $('modal-case-bank').classList.remove('hidden');
+            switchCaseBankTab(initialTab);
+            loadAdminCaseBankList();
+            loadAdminContributions();
+        }
+
+        function closeCaseBankModal() {
+            $('modal-case-bank').classList.add('hidden');
+        }
+
+        function switchCaseBankTab(tabId) {
+            document.querySelectorAll('.cb-tab-btn').forEach(b => {
+                const active = b.dataset.tab === tabId;
+                b.classList.toggle('text-sky-600', active);
+                b.classList.toggle('border-sky-600', active);
+                b.classList.toggle('text-slate-500', !active);
+                b.classList.toggle('border-transparent', !active);
+            });
+            document.querySelectorAll('.cb-tab').forEach(t => {
+                t.classList.toggle('hidden', t.id !== tabId);
+            });
+        }
+
+        function openCaseBankEditor(caseObj = null, fromContrib = null) {
+            $('cb-editor').classList.remove('hidden');
+            if (caseObj) {
+                $('cb-editor-title').textContent = 'Chỉnh sửa case';
+                $('cb-edit-id').value = caseObj.id || '';
+                $('cb-from-contrib-id').value = '';
+                $('cb-title').value = caseObj.title || '';
+                $('cb-specialty').value = caseObj.specialty || 'cardiology';
+                $('cb-difficulty').value = normalizeDifficultyId(caseObj.difficulty);
+                $('cb-tags').value = Array.isArray(caseObj.tags) ? caseObj.tags.join(', ') : '';
+                $('cb-case-content').value = caseObj.case_content || '';
+                $('cb-answer-key').value = caseObj.answer_key || '';
+                $('cb-delete-contrib-wrap').classList.add('hidden');
+            } else if (fromContrib) {
+                $('cb-editor-title').textContent = 'Tạo case từ đóng góp của người dùng';
+                $('cb-edit-id').value = '';
+                $('cb-from-contrib-id').value = fromContrib.id || '';
+                $('cb-title').value = fromContrib.title || '';
+                $('cb-specialty').value = normalizeSpecialtyId(fromContrib.specialty);
+                $('cb-difficulty').value = normalizeDifficultyId(fromContrib.difficulty);
+                $('cb-tags').value = '';
+                $('cb-case-content').value = fromContrib.case_content || '';
+                $('cb-answer-key').value = fromContrib.answer_key || '';
+                $('cb-delete-contrib-wrap').classList.remove('hidden');
+                $('cb-delete-contrib-after').checked = true;
+            } else {
+                $('cb-editor-title').textContent = 'Thêm case mới';
+                $('cb-edit-id').value = '';
+                $('cb-from-contrib-id').value = '';
+                $('cb-title').value = '';
+                $('cb-specialty').value = selectedTopicId !== 'random' ? selectedTopicId : 'cardiology';
+                $('cb-difficulty').value = selectedDiffId || 'medium';
+                $('cb-tags').value = '';
+                $('cb-case-content').value = '';
+                $('cb-answer-key').value = '';
+                $('cb-delete-contrib-wrap').classList.add('hidden');
+            }
+            $('cb-editor').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function closeCaseBankEditor() {
+            $('cb-editor').classList.add('hidden');
+            $('cb-edit-id').value = '';
+            $('cb-from-contrib-id').value = '';
+            $('cb-delete-contrib-wrap').classList.add('hidden');
+        }
+
+        async function loadAdminCaseBankList() {
+            await loadDbCasesForPicker(true);
+            renderAdminCaseBankList();
+        }
+
+        function renderAdminCaseBankList() {
+            const listEl = $('cb-list');
+            if (!listEl) return;
+            if (dbCasesError) {
+                listEl.innerHTML = `<div class="p-4 rounded-lg border border-amber-200 bg-amber-50 text-xs text-amber-800 leading-relaxed">${escapeHtml(dbCasesError)}</div>`;
+                return;
+            }
+            const specFilter = $('cb-filter-specialty')?.value || 'all';
+            const diffFilter = $('cb-filter-difficulty')?.value || 'all';
+            const q = ($('cb-filter-search')?.value || '').trim().toLowerCase();
+
+            const filtered = dbCasesCache.filter(c => {
+                if (specFilter !== 'all' && c.specialty !== specFilter) return false;
+                if (diffFilter !== 'all' && c.difficulty !== diffFilter) return false;
+                if (q) {
+                    const hay = `${c.title} ${(c.tags || []).join(' ')} ${c.case_content}`.toLowerCase();
+                    if (!hay.includes(q)) return false;
+                }
+                return true;
+            });
+
+            if (!filtered.length) {
+                listEl.innerHTML = `<p class="text-center text-slate-400 text-xs py-8">Không có case nào trong bộ lọc hiện tại.</p>`;
+                return;
+            }
+
+            listEl.innerHTML = '';
+            filtered.forEach(c => {
+                const dm = getDifficultyMeta(c.difficulty);
+                const dateStr = c.updated_at ? new Date(c.updated_at).toLocaleDateString('vi-VN') : '';
+                const tagsHtml = (c.tags || []).map(t =>
+                    `<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px]">${escapeHtml(t)}</span>`
+                ).join('');
+                const row = document.createElement('div');
+                row.className = 'border border-slate-200 rounded-lg p-3.5 bg-white hover:border-slate-300 transition-colors';
+                row.innerHTML = `
+                    <div class="flex items-start justify-between gap-3">
+                        <div class="min-w-0 flex-1">
+                            <div class="font-semibold text-sm text-slate-800">${escapeHtml(c.title)}</div>
+                            <div class="flex flex-wrap items-center gap-1.5 mt-1.5">
+                                <span class="px-2 py-0.5 rounded bg-sky-100 text-sky-700 text-[11px] font-medium">${escapeHtml(getTopicLabel(c.specialty))}</span>
+                                <span class="px-2 py-0.5 rounded ${dm.badge} text-[11px] font-medium">${escapeHtml(dm.label)} (${escapeHtml(dm.sub)})</span>
+                                ${tagsHtml}
+                                ${dateStr ? `<span class="text-[11px] text-slate-400">· Cập nhật ${dateStr}</span>` : ''}
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <button type="button" data-cb-edit="${escapeHtml(c.id)}" class="px-2.5 py-1.5 text-xs font-medium rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700">Sửa</button>
+                            <button type="button" data-cb-export="${escapeHtml(c.id)}" class="px-2.5 py-1.5 text-xs font-medium rounded-md bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200">Xuất</button>
+                            <button type="button" data-cb-del="${escapeHtml(c.id)}" class="px-2.5 py-1.5 text-xs font-medium rounded-md bg-red-50 hover:bg-red-100 text-red-700 border border-red-200">Xóa</button>
+                        </div>
+                    </div>
+                `;
+                listEl.appendChild(row);
+            });
+
+            listEl.querySelectorAll('[data-cb-edit]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const obj = dbCasesCache.find(x => x.id === btn.dataset.cbEdit);
+                    if (obj) openCaseBankEditor(obj, null);
+                });
+            });
+            listEl.querySelectorAll('[data-cb-export]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const obj = dbCasesCache.find(x => x.id === btn.dataset.cbExport);
+                    if (obj) downloadJsonFile(`case-${obj.specialty}-${Date.now()}.json`, {
+                        title: obj.title,
+                        specialty: obj.specialty,
+                        difficulty: obj.difficulty,
+                        tags: obj.tags || [],
+                        case_content: obj.case_content,
+                        answer_key: obj.answer_key
+                    });
+                });
+            });
+            listEl.querySelectorAll('[data-cb-del]').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    if (!confirm('Xóa vĩnh viễn case này khỏi cơ sở dữ liệu?')) return;
+                    const { error } = await sbClient.from('case_bank').delete().eq('id', btn.dataset.cbDel);
+                    if (error) { showToast('Xóa thất bại: ' + error.message, 'bg-red-600'); return; }
+                    showToast('Đã xóa case khỏi cơ sở dữ liệu.', 'bg-emerald-600');
+                    await loadAdminCaseBankList();
+                });
+            });
+        }
+
+        async function saveCaseBankEntry() {
+            const editId        = $('cb-edit-id').value.trim();
+            const fromContribId = $('cb-from-contrib-id').value.trim();
+            const title         = $('cb-title').value.trim();
+            const specialty     = $('cb-specialty').value;
+            const difficulty    = normalizeDifficultyId($('cb-difficulty').value);
+            const tags          = $('cb-tags').value.split(',').map(s => s.trim()).filter(Boolean);
+            const case_content  = $('cb-case-content').value.trim();
+            const answer_key    = $('cb-answer-key').value.trim();
+
+            if (!title || !case_content || !answer_key) {
+                showToast('Vui lòng nhập đầy đủ Tiêu đề, Nội dung ca bệnh và Đáp án.', 'bg-amber-600');
+                return;
+            }
+
+            const btn = $('btn-cb-save');
+            btn.disabled = true;
+            btn.textContent = 'Đang lưu...';
+            try {
+                const payload = {
+                    title,
+                    specialty,
+                    difficulty,
+                    tags,
+                    case_content,
+                    answer_key,
+                    updated_at: new Date().toISOString()
+                };
+                if (editId) {
+                    const { error } = await sbClient.from('case_bank').update(payload).eq('id', editId);
+                    if (error) throw error;
+                    showToast('Đã cập nhật case thành công.', 'bg-emerald-600');
+                } else {
+                    payload.created_by = currentUser?.id || null;
+                    const { error } = await sbClient.from('case_bank').insert(payload);
+                    if (error) throw error;
+                    showToast('Đã thêm case vào cơ sở dữ liệu.', 'bg-emerald-600');
+                }
+
+                if (fromContribId && $('cb-delete-contrib-after')?.checked) {
+                    const contrib = adminContribsCache.find(x => x.id === fromContribId);
+                    if (contrib) await deleteContribution(contrib.id, contrib.image_paths || [], true);
+                }
+
+                closeCaseBankEditor();
+                await loadAdminCaseBankList();
+                await loadAdminContributions();
+            } catch (e) {
+                console.error('Save case_bank error:', e);
+                showToast('Lỗi lưu case: ' + e.message, 'bg-red-600');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Lưu vào cơ sở dữ liệu';
+            }
+        }
+
+        function downloadJsonFile(filename, data) {
+            const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+        }
+
+        function exportAllCaseBank() {
+            if (!dbCasesCache.length) {
+                showToast('Chưa có case nào để xuất.', 'bg-amber-600');
+                return;
+            }
+            const clean = dbCasesCache.map(c => ({
+                title: c.title,
+                specialty: c.specialty,
+                difficulty: c.difficulty,
+                tags: c.tags || [],
+                case_content: c.case_content,
+                answer_key: c.answer_key
+            }));
+            downloadJsonFile(`medsim-case-bank-${new Date().toISOString().slice(0, 10)}.json`, clean);
+        }
+
+        function parseTextCaseFile(text, fallbackTitle) {
+            const lines = text.replace(/\r\n/g, '\n').split('\n');
+            let title = fallbackTitle;
+            let specialty = selectedTopicId !== 'random' ? selectedTopicId : 'cardiology';
+            let difficulty = selectedDiffId || 'medium';
+            let tags = [];
+            let bodyStart = 0;
+
+            for (let i = 0; i < Math.min(lines.length, 10); i++) {
+                const ln = lines[i].trim();
+                const mTitle = ln.match(/^(?:tiêu đề|tieu de|title)\s*:\s*(.+)$/i);
+                const mSpec  = ln.match(/^(?:chuyên khoa|chuyen khoa|specialty)\s*:\s*(.+)$/i);
+                const mDiff  = ln.match(/^(?:độ khó|do kho|difficulty)\s*:\s*(.+)$/i);
+                const mTags  = ln.match(/^(?:tags?|nhãn|nhan)\s*:\s*(.+)$/i);
+                if (mTitle) { title = mTitle[1].trim(); bodyStart = i + 1; }
+                else if (mSpec) { specialty = normalizeSpecialtyId(mSpec[1]); bodyStart = i + 1; }
+                else if (mDiff) { difficulty = normalizeDifficultyId(mDiff[1]); bodyStart = i + 1; }
+                else if (mTags) { tags = mTags[1].split(',').map(s => s.trim()).filter(Boolean); bodyStart = i + 1; }
+                else if (ln === '') { if (bodyStart === i) bodyStart = i + 1; }
+                else break;
+            }
+
+            const rest = lines.slice(bodyStart).join('\n').trim();
+            const splitMatch = rest.match(/\n\s*(?:-{2,}\s*đáp\s*án\s*-{2,}|#{1,3}\s*đáp\s*án|đáp\s*án\s*:)/i);
+            let case_content = rest;
+            let answer_key = '';
+            if (splitMatch && splitMatch.index != null) {
+                case_content = rest.slice(0, splitMatch.index).trim();
+                answer_key = rest.slice(splitMatch.index + splitMatch[0].length).trim();
+            }
+            return { title, specialty, difficulty, tags, case_content, answer_key };
+        }
+
+        async function handleImportCaseFile(e) {
+            const file = e.target.files?.[0];
+            e.target.value = '';
+            if (!file) return;
+            const ext = (file.name.split('.').pop() || '').toLowerCase();
+            try {
+                const content = await file.text();
+                if (ext === 'json') {
+                    const parsed = JSON.parse(content);
+                    const arr = Array.isArray(parsed) ? parsed : [parsed];
+                    const rows = arr
+                        .filter(item => item && (item.case_content || item.content) && (item.answer_key || item.answer))
+                        .map(item => ({
+                            title: String(item.title || file.name.replace(/\.json$/i, '')).trim(),
+                            specialty: normalizeSpecialtyId(item.specialty || item.topic || 'custom'),
+                            difficulty: normalizeDifficultyId(item.difficulty || 'medium'),
+                            tags: Array.isArray(item.tags)
+                                ? item.tags.map(t => String(t).trim()).filter(Boolean)
+                                : String(item.tags || '').split(',').map(t => t.trim()).filter(Boolean),
+                            case_content: String(item.case_content || item.content).trim(),
+                            answer_key: String(item.answer_key || item.answer).trim(),
+                            created_by: currentUser?.id || null,
+                            updated_at: new Date().toISOString()
+                        }));
+                    if (!rows.length) throw new Error('File JSON không có case hợp lệ (cần case_content và answer_key).');
+                    const { error } = await sbClient.from('case_bank').insert(rows);
+                    if (error) throw error;
+                    showToast(`Đã nhập ${rows.length} case từ file JSON.`, 'bg-emerald-600');
+                    await loadAdminCaseBankList();
+                } else {
+                    const baseName = file.name.replace(/\.(txt|md)$/i, '');
+                    const obj = parseTextCaseFile(content, baseName);
+                    openCaseBankEditor(null, null);
+                    $('cb-title').value = obj.title;
+                    $('cb-specialty').value = obj.specialty;
+                    $('cb-difficulty').value = obj.difficulty;
+                    $('cb-tags').value = obj.tags.join(', ');
+                    $('cb-case-content').value = obj.case_content;
+                    $('cb-answer-key').value = obj.answer_key;
+                    showToast('Đã nạp nội dung từ file văn bản. Vui lòng kiểm tra rồi bấm Lưu.', 'bg-sky-600');
+                }
+            } catch (err) {
+                console.error('Import file failed:', err);
+                showToast('Lỗi nhập file: ' + err.message, 'bg-red-600');
+            }
+        }
+
+        // ── Admin Contributions Review & Deletion ────────────────────
+        async function loadAdminContributions() {
+            const listEl = $('cb-contrib-list');
+            const badge = $('cb-contrib-count');
+            if (!listEl || currentProfile?.role !== 'admin') return;
+            listEl.innerHTML = '<p class="text-center text-slate-400 text-xs py-8">Đang tải đóng góp...</p>';
+            try {
+                const { data, error } = await sbClient
+                    .from('case_contributions')
+                    .select('*')
+                    .order('created_at', { ascending: false });
+                if (error) throw error;
+                adminContribsCache = data || [];
+                if (badge) badge.textContent = String(adminContribsCache.length);
+
+                if (!adminContribsCache.length) {
+                    listEl.innerHTML = '<p class="text-center text-slate-400 text-xs py-8">Chưa có đóng góp nào chờ duyệt.</p>';
+                    return;
+                }
+
+                // Generate signed URLs for attached images
+                const allPaths = adminContribsCache.flatMap(c => Array.isArray(c.image_paths) ? c.image_paths : []);
+                const urlMap = {};
+                if (allPaths.length > 0) {
+                    const { data: signed, error: signErr } = await sbClient.storage
+                        .from(CONTRIB_BUCKET)
+                        .createSignedUrls(allPaths, 3600);
+                    if (!signErr && Array.isArray(signed)) {
+                        signed.forEach(s => { if (s.path && s.signedUrl) urlMap[s.path] = s.signedUrl; });
+                    }
+                }
+
+                listEl.innerHTML = '';
+                adminContribsCache.forEach(c => {
+                    const dm = getDifficultyMeta(c.difficulty);
+                    const dateStr = new Date(c.created_at).toLocaleString('vi-VN', {
+                        day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit'
+                    });
+                    const imgs = (Array.isArray(c.image_paths) ? c.image_paths : []).map(p => {
+                        const u = urlMap[p];
+                        if (!u) return '';
+                        return `<button type="button" data-zoom-url="${escapeHtml(u)}" class="group relative rounded-lg overflow-hidden border border-slate-200 bg-slate-100 h-20 w-24 shrink-0">
+                            <img src="${escapeHtml(u)}" alt="Ảnh đóng góp" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                        </button>`;
+                    }).filter(Boolean).join('');
+
+                    const card = document.createElement('div');
+                    card.className = 'border border-slate-200 rounded-xl p-4 bg-white space-y-3';
+                    card.innerHTML = `
+                        <div class="flex flex-wrap items-start justify-between gap-2">
+                            <div>
+                                <div class="font-semibold text-sm text-slate-800">${escapeHtml(c.title)}</div>
+                                <div class="flex flex-wrap items-center gap-1.5 mt-1">
+                                    <span class="px-2 py-0.5 rounded bg-sky-100 text-sky-700 text-[11px] font-medium">${escapeHtml(getTopicLabel(c.specialty))}</span>
+                                    <span class="px-2 py-0.5 rounded ${dm.badge} text-[11px] font-medium">${escapeHtml(dm.label)} (${escapeHtml(dm.sub)})</span>
+                                    <span class="text-[11px] text-slate-500">· Người gửi: <strong>${escapeHtml(c.username || 'Ẩn danh')}</strong> · ${dateStr}</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <button type="button" data-contrib-use="${escapeHtml(c.id)}" class="px-3 py-1.5 bg-sky-600 hover:bg-sky-700 text-white text-xs font-medium rounded-lg transition-colors">Đưa vào form Kho Case</button>
+                                <button type="button" data-contrib-del="${escapeHtml(c.id)}" class="px-3 py-1.5 bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-xs font-medium rounded-lg transition-colors">Xóa (giải phóng dữ liệu)</button>
+                            </div>
+                        </div>
+                        ${c.case_content ? `<div><p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1">Nội dung ca bệnh</p><div class="text-xs text-slate-700 bg-slate-50 border border-slate-100 rounded-lg p-2.5 whitespace-pre-wrap leading-relaxed max-h-40 overflow-y-auto">${escapeHtml(c.case_content)}</div></div>` : ''}
+                        ${c.answer_key ? `<div><p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1">Đáp án</p><div class="text-xs text-slate-700 bg-emerald-50/60 border border-emerald-100 rounded-lg p-2.5 whitespace-pre-wrap leading-relaxed max-h-32 overflow-y-auto">${escapeHtml(c.answer_key)}</div></div>` : ''}
+                        ${c.note ? `<p class="text-xs text-slate-500"><strong>Ghi chú:</strong> ${escapeHtml(c.note)}</p>` : ''}
+                        ${imgs ? `<div><p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1.5">Ảnh đính kèm (bấm để phóng to)</p><div class="flex flex-wrap gap-2">${imgs}</div></div>` : ''}
+                    `;
+                    listEl.appendChild(card);
+                });
+
+                listEl.querySelectorAll('[data-zoom-url]').forEach(btn => {
+                    btn.addEventListener('click', () => openLightbox(btn.dataset.zoomUrl));
+                });
+                listEl.querySelectorAll('[data-contrib-use]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const obj = adminContribsCache.find(x => x.id === btn.dataset.contribUse);
+                        if (!obj) return;
+                        switchCaseBankTab('cb-tab-list');
+                        openCaseBankEditor(null, obj);
+                    });
+                });
+                listEl.querySelectorAll('[data-contrib-del]').forEach(btn => {
+                    btn.addEventListener('click', async () => {
+                        const obj = adminContribsCache.find(x => x.id === btn.dataset.contribDel);
+                        if (!obj) return;
+                        if (!confirm(`Xóa vĩnh viễn đóng góp "${obj.title}" cùng toàn bộ ảnh đính kèm để giải phóng dung lượng?`)) return;
+                        await deleteContribution(obj.id, obj.image_paths || [], false);
+                    });
+                });
+            } catch (e) {
+                console.error('Load contributions error:', e);
+                const msg = isMissingTableError(e, 'case_contributions')
+                    ? 'Chưa khởi tạo bảng case_contributions trên Supabase. Vui lòng chạy file supabase-case-bank.sql trong SQL Editor.'
+                    : `Không tải được đóng góp: ${e.message}`;
+                listEl.innerHTML = `<div class="p-4 rounded-lg border border-amber-200 bg-amber-50 text-xs text-amber-800">${escapeHtml(msg)}</div>`;
+            }
+        }
+
+        async function deleteContribution(contribId, imagePaths = [], silent = false) {
+            try {
+                if (Array.isArray(imagePaths) && imagePaths.length > 0) {
+                    const { error: rmErr } = await sbClient.storage.from(CONTRIB_BUCKET).remove(imagePaths);
+                    if (rmErr) console.warn('Storage remove warning:', rmErr);
+                }
+                const { error } = await sbClient.from('case_contributions').delete().eq('id', contribId);
+                if (error) throw error;
+                if (!silent) {
+                    showToast('Đã xóa đóng góp và giải phóng dữ liệu ảnh.', 'bg-emerald-600');
+                    await loadAdminContributions();
+                }
+            } catch (e) {
+                console.error('Delete contribution failed:', e);
+                if (!silent) showToast('Lỗi khi xóa đóng góp: ' + e.message, 'bg-red-600');
+            }
+        }
+
+        // ── User Case Contribution Modal ─────────────────────────────
+        function openContributeModal() {
+            if (!currentSession) {
+                showToast('Vui lòng đăng nhập để đóng góp case.', 'bg-amber-600');
+                return;
+            }
+            populateSpecialtySelects();
+            $('contrib-result').classList.add('hidden');
+            $('modal-contribute').classList.remove('hidden');
+            loadMyContributions();
+        }
+
+        function closeContributeModal() {
+            $('modal-contribute').classList.add('hidden');
+        }
+
+        function compressImageToBlob(file, maxDim = 1400, quality = 0.75) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onerror = () => reject(new Error('Không đọc được ảnh'));
+                reader.onload = ev => {
+                    const img = new Image();
+                    img.onerror = () => reject(new Error('Định dạng ảnh không hợp lệ'));
+                    img.onload = () => {
+                        let w = img.width;
+                        let h = img.height;
+                        if (w > maxDim || h > maxDim) {
+                            const ratio = Math.min(maxDim / w, maxDim / h);
+                            w = Math.round(w * ratio);
+                            h = Math.round(h * ratio);
+                        }
+                        const canvas = document.createElement('canvas');
+                        canvas.width = w;
+                        canvas.height = h;
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, w, h);
+                        canvas.toBlob(blob => {
+                            if (!blob) reject(new Error('Không nén được ảnh'));
+                            else resolve(blob);
+                        }, 'image/jpeg', quality);
+                    };
+                    img.src = ev.target.result;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        function clearPendingContribImages() {
+            pendingContribImages.forEach(item => {
+                if (item.previewUrl) URL.revokeObjectURL(item.previewUrl);
+            });
+            pendingContribImages = [];
+            renderContribImagePreviews();
+        }
+
+        function renderContribImagePreviews() {
+            const box = $('contrib-image-previews');
+            if (!box) return;
+            box.innerHTML = '';
+            pendingContribImages.forEach((item, idx) => {
+                const wrap = document.createElement('div');
+                wrap.className = 'relative border border-slate-200 rounded-lg overflow-hidden bg-slate-50';
+                wrap.innerHTML = `
+                    <img src="${item.previewUrl}" alt="${escapeHtml(item.name)}" class="w-full h-24 object-cover">
+                    <div class="px-2 py-1 text-[10px] text-slate-600 flex items-center justify-between gap-1">
+                        <span class="truncate">${escapeHtml(item.name)}</span>
+                        <span class="shrink-0 text-slate-400">${item.sizeKB} KB</span>
+                    </div>
+                    <button type="button" data-rm-idx="${idx}" class="absolute top-1 right-1 bg-slate-900/75 hover:bg-red-600 text-white w-5 h-5 rounded-full text-xs leading-none flex items-center justify-center">&times;</button>
+                `;
+                box.appendChild(wrap);
+            });
+            box.querySelectorAll('[data-rm-idx]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const i = parseInt(btn.dataset.rmIdx, 10);
+                    const removed = pendingContribImages.splice(i, 1)[0];
+                    if (removed?.previewUrl) URL.revokeObjectURL(removed.previewUrl);
+                    renderContribImagePreviews();
+                });
+            });
+        }
+
+        async function handleContribImagesSelected(e) {
+            const files = Array.from(e.target.files || []);
+            e.target.value = '';
+            if (!files.length) return;
+
+            const remain = MAX_CONTRIB_IMAGES - pendingContribImages.length;
+            if (remain <= 0) {
+                showToast(`Chỉ được đính kèm tối đa ${MAX_CONTRIB_IMAGES} ảnh.`, 'bg-amber-600');
+                return;
+            }
+
+            const toProcess = files.slice(0, remain);
+            if (files.length > remain) {
+                showToast(`Đã chọn ${remain} ảnh đầu tiên (giới hạn ${MAX_CONTRIB_IMAGES} ảnh).`, 'bg-amber-600');
+            }
+
+            for (const file of toProcess) {
+                try {
+                    const blob = await compressImageToBlob(file, 1400, 0.75);
+                    pendingContribImages.push({
+                        blob,
+                        previewUrl: URL.createObjectURL(blob),
+                        name: file.name,
+                        sizeKB: Math.max(1, Math.round(blob.size / 1024))
+                    });
+                } catch (err) {
+                    showToast(`Không xử lý được ảnh "${file.name}": ${err.message}`, 'bg-red-600');
+                }
+            }
+            renderContribImagePreviews();
+        }
+
+        async function submitContribution() {
+            const title        = $('contrib-title').value.trim();
+            const specialty    = $('contrib-specialty').value;
+            const difficulty   = normalizeDifficultyId($('contrib-difficulty').value);
+            const case_content = $('contrib-case-content').value.trim();
+            const answer_key   = $('contrib-answer-key').value.trim();
+            const note         = $('contrib-note').value.trim();
+            const resEl        = $('contrib-result');
+            resEl.classList.add('hidden');
+
+            if (!title) {
+                resEl.className = 'text-xs p-2.5 rounded-lg bg-amber-50 text-amber-800 border border-amber-200';
+                resEl.textContent = 'Vui lòng nhập tiêu đề ca bệnh.';
+                resEl.classList.remove('hidden');
+                return;
+            }
+            if (!case_content && !pendingContribImages.length) {
+                resEl.className = 'text-xs p-2.5 rounded-lg bg-amber-50 text-amber-800 border border-amber-200';
+                resEl.textContent = 'Vui lòng nhập nội dung ca bệnh hoặc đính kèm ít nhất 1 ảnh.';
+                resEl.classList.remove('hidden');
+                return;
+            }
+
+            $('btn-submit-contrib').disabled = true;
+            $('contrib-submit-text').textContent = 'Đang gửi...';
+            $('contrib-submit-spinner').classList.remove('hidden');
+
+            const uploadedPaths = [];
+            try {
+                for (let i = 0; i < pendingContribImages.length; i++) {
+                    const imgItem = pendingContribImages[i];
+                    const path = `${currentUser.id}/${Date.now()}-${i}-${Math.random().toString(36).slice(2, 8)}.jpg`;
+                    const { error: upErr } = await sbClient.storage
+                        .from(CONTRIB_BUCKET)
+                        .upload(path, imgItem.blob, { contentType: 'image/jpeg', upsert: false });
+                    if (upErr) throw upErr;
+                    uploadedPaths.push(path);
+                }
+
+                const { error: insErr } = await sbClient.from('case_contributions').insert({
+                    user_id: currentUser.id,
+                    username: currentProfile?.username || currentUser.email || '',
+                    title,
+                    specialty,
+                    difficulty,
+                    case_content,
+                    answer_key,
+                    note,
+                    image_paths: uploadedPaths
+                });
+                if (insErr) throw insErr;
+
+                resEl.className = 'text-xs p-2.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200';
+                resEl.textContent = 'Đã gửi đóng góp thành công. Cảm ơn bạn đã chia sẻ ca bệnh.';
+                resEl.classList.remove('hidden');
+
+                $('contrib-title').value = '';
+                $('contrib-case-content').value = '';
+                $('contrib-answer-key').value = '';
+                $('contrib-note').value = '';
+                clearPendingContribImages();
+                await loadMyContributions();
+                if (currentProfile?.role === 'admin') loadAdminContributions();
+            } catch (e) {
+                // Rollback uploaded images if DB insert failed
+                if (uploadedPaths.length > 0) {
+                    await sbClient.storage.from(CONTRIB_BUCKET).remove(uploadedPaths).catch(() => {});
+                }
+                console.error('Submit contribution failed:', e);
+                resEl.className = 'text-xs p-2.5 rounded-lg bg-red-50 text-red-700 border border-red-200';
+                resEl.textContent = isMissingTableError(e, 'case_contributions')
+                    ? 'Hệ thống chưa khởi tạo bảng đóng góp (supabase-case-bank.sql). Vui lòng báo Admin.'
+                    : `Gửi thất bại: ${e.message}`;
+                resEl.classList.remove('hidden');
+            } finally {
+                $('btn-submit-contrib').disabled = false;
+                $('contrib-submit-text').textContent = 'Gửi đóng góp';
+                $('contrib-submit-spinner').classList.add('hidden');
+            }
+        }
+
+        async function loadMyContributions() {
+            const listEl = $('contrib-my-list');
+            if (!listEl || !currentUser) return;
+            try {
+                const { data, error } = await sbClient
+                    .from('case_contributions')
+                    .select('id, title, specialty, difficulty, image_paths, created_at')
+                    .eq('user_id', currentUser.id)
+                    .order('created_at', { ascending: false })
+                    .limit(10);
+                if (error) throw error;
+                if (!data || !data.length) {
+                    listEl.innerHTML = '<p class="text-slate-400">Chưa có đóng góp nào.</p>';
+                    return;
+                }
+                listEl.innerHTML = data.map(c => {
+                    const dm = getDifficultyMeta(c.difficulty);
+                    const imgCount = Array.isArray(c.image_paths) ? c.image_paths.length : 0;
+                    return `<div class="flex items-center justify-between gap-2 p-2.5 rounded-lg border border-slate-200 bg-slate-50">
+                        <div class="min-w-0">
+                            <div class="font-medium text-slate-700 truncate">${escapeHtml(c.title)}</div>
+                            <div class="text-[11px] text-slate-500">${escapeHtml(getTopicLabel(c.specialty))} · ${escapeHtml(dm.label)}${imgCount ? ` · ${imgCount} ảnh` : ''}</div>
+                        </div>
+                        <span class="text-[10px] text-slate-400 shrink-0">${new Date(c.created_at).toLocaleDateString('vi-VN')}</span>
+                    </div>`;
+                }).join('');
+            } catch {
+                listEl.innerHTML = '<p class="text-slate-400">Chưa thể tải danh sách đóng góp.</p>';
+            }
+        }
+
+        // =========================================================
         // EVENTS
         // =========================================================
-        elBtnStart.addEventListener('click', generateClinicalCase);
+        elBtnStart.addEventListener('click', handleStartClick);
         elBtnNav.addEventListener('click', resetToWelcome);
         elBtnSubmit.addEventListener('click', submitDiagnosis);
         elBtnFollowup.addEventListener('click', submitFollowUp);
+        $('btn-refresh-db-cases').addEventListener('click', () => loadDbCasesForPicker(true));
+        $('db-case-search').addEventListener('input', renderDbCaseList);
+        $('custom-topic-input').addEventListener('input', () => {
+            if (learningMode === 'database') renderDbCaseList();
+        });
+        $('btn-open-contribute').addEventListener('click', openContributeModal);
+        $('btn-welcome-contribute').addEventListener('click', openContributeModal);
+        $('btn-close-contribute').addEventListener('click', closeContributeModal);
+        $('modal-contribute').addEventListener('click', e => { if (e.target === $('modal-contribute')) closeContributeModal(); });
+        $('contrib-images').addEventListener('change', handleContribImagesSelected);
+        $('btn-submit-contrib').addEventListener('click', submitContribution);
+
+        $('btn-open-case-bank').addEventListener('click', () => openCaseBankModal('cb-tab-list'));
+        $('btn-welcome-manage-bank').addEventListener('click', () => openCaseBankModal('cb-tab-list'));
+        $('btn-close-case-bank').addEventListener('click', closeCaseBankModal);
+        $('modal-case-bank').addEventListener('click', e => { if (e.target === $('modal-case-bank')) closeCaseBankModal(); });
+        document.querySelectorAll('.cb-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => switchCaseBankTab(btn.dataset.tab));
+        });
+        $('cb-filter-specialty').addEventListener('change', renderAdminCaseBankList);
+        $('cb-filter-difficulty').addEventListener('change', renderAdminCaseBankList);
+        $('cb-filter-search').addEventListener('input', renderAdminCaseBankList);
+        $('btn-cb-new').addEventListener('click', () => openCaseBankEditor(null, null));
+        $('btn-cb-cancel').addEventListener('click', closeCaseBankEditor);
+        $('btn-cb-cancel2').addEventListener('click', closeCaseBankEditor);
+        $('btn-cb-save').addEventListener('click', saveCaseBankEntry);
+        $('btn-cb-export-all').addEventListener('click', exportAllCaseBank);
+        $('btn-cb-import').addEventListener('click', () => $('cb-import-file').click());
+        $('cb-import-file').addEventListener('change', handleImportCaseFile);
+        $('btn-reload-contribs').addEventListener('click', loadAdminContributions);
+
+        $('btn-close-lightbox').addEventListener('click', closeLightbox);
+        $('modal-image-lightbox').addEventListener('click', e => { if (e.target === $('modal-image-lightbox')) closeLightbox(); });
         $('btn-hint').addEventListener('click', requestHint);
         $('btn-similar').addEventListener('click', loadSimilarCases);
         $('btn-reveal').addEventListener('click', revealAnswer);
@@ -3328,6 +4772,15 @@ ${DIFFERENTIAL_FEEDBACK_SECTION}
             $('nav-user-info').classList.add('hidden');
             $('btn-logout').classList.add('hidden');
             $('btn-open-admin').classList.add('hidden');
+            $('btn-open-contribute').classList.add('hidden');
+            $('btn-open-contribute').classList.remove('flex');
+            $('btn-open-case-bank').classList.add('hidden');
+            $('btn-open-case-bank').classList.remove('flex');
+            $('btn-welcome-manage-bank').classList.add('hidden');
+            dbCasesCache = [];
+            dbCasesLoaded = false;
+            dbCasesError = '';
+            selectedDbCaseId = null;
             $('login-email').value = '';
             $('login-password').value = '';
         }
@@ -3380,10 +4833,22 @@ ${DIFFERENTIAL_FEEDBACK_SECTION}
                 roleBadge.textContent  = profile.role.toUpperCase();
                 roleBadge.className    = `text-xs font-bold px-2 py-0.5 rounded-full ${roleColors[profile.role] || 'bg-slate-400 text-white'}`;
 
-                // Admin button
+                // Contribute button (tất cả tài khoản đã đăng nhập)
+                $('btn-open-contribute').classList.remove('hidden');
+                $('btn-open-contribute').classList.add('flex');
+
+                // Admin buttons
                 if (profile.role === 'admin') {
                     $('btn-open-admin').classList.remove('hidden');
                     $('btn-open-admin').classList.add('flex');
+                    $('btn-open-case-bank').classList.remove('hidden');
+                    $('btn-open-case-bank').classList.add('flex');
+                    $('btn-welcome-manage-bank').classList.remove('hidden');
+                }
+
+                // Tải trước kho case nếu đang ở chế độ CSDL
+                if (learningMode === 'database') {
+                    loadDbCasesForPicker(true);
                 }
 
                 // Model settings — hiển thị cho mọi role (không cần ẩn tên model)
@@ -3743,6 +5208,7 @@ ${DIFFERENTIAL_FEEDBACK_SECTION}
         // INIT
         // =========================================================
         marked.setOptions({ breaks: true, gfm: true });
+        populateSpecialtySelects();
         renderTopics();
         renderLearningModes();
         renderDifficulties();
