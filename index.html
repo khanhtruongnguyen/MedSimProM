@@ -468,10 +468,46 @@
                 <!-- 1. Chế độ học -->
                 <div>
                     <p class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider mb-2">Chế độ học</p>
-                    <div class="bg-zinc-100 p-1 rounded-xl grid grid-cols-2 gap-1" id="learning-mode-grid"></div>
+                    <div class="bg-zinc-100 p-1 rounded-xl grid grid-cols-3 gap-1" id="learning-mode-grid"></div>
                     <div id="learning-mode-desc" class="mt-2.5 px-3.5 py-2.5 bg-zinc-50 border border-zinc-200/80 rounded-xl text-xs text-zinc-600 leading-relaxed min-h-[38px]"></div>
                 </div>
 
+                <section id="foundation" class="hidden space-y-4 text-sm text-zinc-800">
+                    <div class="grid grid-cols-2 gap-2">
+                        <button id="f-oral" class="rounded-xl border p-3 font-semibold" aria-pressed="true">Vấn đáp AI</button>
+                        <button id="f-bank" class="rounded-xl border p-3 font-semibold" aria-pressed="false">Ca có sẵn</button>
+                    </div>
+                    <div id="f-config" class="space-y-3">
+                        <label class="block font-medium" for="f-topic">Chủ đề ôn tập</label>
+                        <input id="f-topic" list="f-topics" maxlength="240" class="w-full border rounded-xl p-3 bg-white" value="Thiếu máu và các chỉ số hồng cầu">
+                        <datalist id="f-topics">
+                            <option>Sinh máu và điều hòa tạo hồng cầu</option>
+                            <option>Thiếu máu và các chỉ số hồng cầu</option>
+                            <option>Tan máu và lách to</option>
+                            <option>Cầm máu, đông máu và xét nghiệm PT, APTT</option>
+                            <option>Hệ bạch huyết và cơ chế hạch to</option>
+                            <option>Nhóm máu và tai biến truyền máu</option>
+                            <option>Thuốc ảnh hưởng đến chức năng máu</option>
+                        </datalist>
+                        <div class="grid grid-cols-2 gap-2">
+                            <select aria-label="Mức vấn đáp" id="f-level" class="p-2 border rounded-xl bg-white"><option>Cơ bản</option><option>Vận dụng</option><option>Nâng cao</option></select>
+                            <select aria-label="Số câu" id="f-count" class="p-2 border rounded-xl bg-white"><option value="3">3 câu</option><option selected value="5">5 câu</option><option value="10">10 câu</option></select>
+                        </div>
+                        <p class="text-xs text-zinc-500">Chọn gợi ý hoặc nhập chủ đề riêng. Mỗi lượt hỏi hoặc trả lời dùng một lượt AI nếu thành công.</p>
+                        <button id="f-begin" class="w-full rounded-xl bg-zinc-900 text-white py-3 font-medium">Bắt đầu vấn đáp</button>
+                    </div>
+                    <div id="f-library" class="hidden space-y-3">
+                        <p class="text-xs text-zinc-500">AI chỉ đặt tiêu đề cho các đoạn. Câu hỏi, bảng xét nghiệm và đáp án giữ nguyên theo đề gốc.</p>
+                        <label class="flex items-center gap-2"><input type="checkbox" id="f-all"> Xem thêm ca lâm sàng trong kho</label>
+                        <select id="f-select" aria-label="Chọn ca có sẵn" class="border rounded-xl p-3 w-full bg-white"></select>
+                        <p id="f-note" class="text-xs text-zinc-500" role="status"></p>
+                        <div class="flex gap-2">
+                            <button id="f-present" class="flex-1 rounded-xl bg-zinc-900 text-white py-3">AI trình bày</button>
+                            <button id="f-original" class="flex-1 rounded-xl border py-3">Đọc bản gốc</button>
+                        </div>
+                        <button id="f-refresh" class="text-xs underline">Tải lại kho ca</button>
+                    </div>
+                </section>
                 <!-- 2. Chuyên khoa -->
                 <div>
                     <p class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider mb-2">Chuyên khoa</p>
@@ -630,6 +666,23 @@
         <!-- RIGHT COLUMN -->
         <div class="w-full lg:w-1/2 flex flex-col gap-6">
 
+            <section id="f-study" class="hidden emr-card p-5 md:p-7 space-y-4 text-sm leading-relaxed text-zinc-800" style="overflow-wrap:anywhere">
+                <div class="flex items-center justify-between gap-2">
+                    <span id="f-progress" class="text-xs font-semibold text-zinc-500 uppercase tracking-wider"></span>
+                    <button id="f-reset" class="underline text-xs">Học lại</button>
+                </div>
+                <h2 id="f-title" class="font-editorial text-xl font-semibold"></h2>
+                <div id="f-output" class="space-y-3"></div>
+                <p id="f-status" role="status" class="text-xs text-zinc-500"></p>
+                <div id="f-compose" class="hidden space-y-2">
+                    <textarea id="f-input" rows="4" maxlength="3000" aria-label="Câu trả lời hoặc câu hỏi" class="w-full p-3 rounded-xl border bg-white" placeholder="Viết câu trả lời hoặc điều bạn chưa hiểu…"></textarea>
+                    <div class="flex gap-2 flex-wrap">
+                        <button id="f-send" class="flex-1 bg-zinc-900 text-white rounded-xl p-3">Nộp câu trả lời</button>
+                        <button id="f-ask" class="border rounded-xl p-3">Hỏi thêm</button>
+                        <button id="f-pass" class="border rounded-xl p-3">Xem giải thích</button>
+                    </div>
+                </div>
+            </section>
             <!-- Doctor Workspace -->
             <div id="doctor-workspace" class="emr-card p-6 flex flex-col opacity-50 pointer-events-none transition-opacity duration-300">
                 <h3 class="font-editorial text-lg font-semibold text-zinc-900 tracking-tight mb-1">Phân tích &amp; Hướng xử lý</h3>
@@ -1041,7 +1094,7 @@
                             </div>
                             <div class="md:col-span-2">
                                 <label class="block text-xs font-medium text-zinc-700 mb-1">Tag bổ sung (cách nhau bởi dấu phẩy)</label>
-                                <input id="cb-tags" type="text" class="w-full px-3 py-2 border border-zinc-200 rounded-lg text-sm bg-white focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 focus:outline-none" placeholder="VD: thiếu máu, rong kinh, MCV thấp">
+                                <input id="cb-tags" type="text" class="w-full px-3 py-2 border border-zinc-200 rounded-lg text-sm bg-white focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 focus:outline-none" placeholder="VD: Y học cơ sở, huyết học"><p class="mt-1 text-xs text-zinc-500">Thêm thẻ Y học cơ sở để đưa ca vào kho ôn cơ chế.</p>
                             </div>
                         </div>
                         <div>
@@ -1858,6 +1911,12 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
 
         const LEARNING_MODES = [
             {
+                id: 'foundation', label: 'Y học cơ sở',
+                active: 'bg-white text-zinc-900 shadow-sm ring-1 ring-zinc-900/5',
+                idle: 'text-zinc-500 hover:text-zinc-900',
+                desc: 'Từ sinh lý bình thường đến cơ chế bệnh sinh, triệu chứng và kết quả xét nghiệm.'
+            },
+            {
                 id: 'ai',
                 label: 'Tự tạo case',
                 active: 'bg-white text-zinc-900 shadow-sm ring-1 ring-zinc-900/5',
@@ -2321,6 +2380,10 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
         // RESTORE SAVED CASE
         // =========================================================
         function loadSavedCase(c) {
+            if (learningMode === 'foundation') {
+                learningMode = 'ai';
+                renderLearningModes();
+            }
             $('panel-history').classList.add('hidden');
 
             currentCaseData   = c.patient;
@@ -2810,6 +2873,7 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
         }
 
         function renderLearningModes() {
+            foundationMode.sync();
             const grid = $('learning-mode-grid');
             grid.innerHTML = '';
             LEARNING_MODES.forEach(m => {
@@ -3022,6 +3086,7 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
         }
 
         async function handleStartClick() {
+            if (learningMode === 'foundation') return;
             if (learningMode === 'database') {
                 const chosen = dbCasesCache.find(c => c.id === selectedDbCaseId);
                 if (!chosen) {
@@ -3741,6 +3806,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
         // RESET
         // =========================================================
         function resetToWelcome() {
+            foundationMode.reset();
             resetCaseTimer();
             currentCaseData   = null;
             currentCaseSource = 'ai';
@@ -4590,6 +4656,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
         }
 
         async function handleLogout() {
+            foundationMode.reset();
             await sbClient.auth.signOut();
             currentUser = null;
             currentProfile = null;
@@ -5089,6 +5156,258 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
         // =========================================================
         // INIT
         // =========================================================
+        // Foundation sessions are independent of clinical grading and diagnosis history.
+        const foundationMode = (() => {
+            const ui = id => $('f-' + id);
+            const show = (id, on) => ui(id).classList.toggle('hidden', !on);
+            const sample = {
+                id: 'lesson-rbc', title: 'Vì sao nữ sinh mệt khi leo cầu thang?',
+                case_content: [
+                    'Nữ sinh 19 tuổi mệt, chóng mặt hai tháng, hồi hộp và khó thở khi leo cầu thang. Kinh nhiều 8–9 ngày mỗi chu kỳ trong sáu tháng qua. Thường bỏ bữa, ít ăn thịt.',
+                    'Da xanh, niêm mạc nhợt. Mạch 96 lần/phút, huyết áp 105/65 mmHg. Gan lách không to.',
+                    '|Chỉ số|Kết quả|Đơn vị|Tham chiếu|\n|---|---|---|---|\n|WBC|7,2|G/L|4–10|\n|NEU%|60|%|40–75|\n|LYM%|30|%|20–45|\n|MONO%|7|%|2–10|\n|EOS%|2|%|0–6|\n|BASO%|1|%|0–2|\n|NEU#|4,32|G/L|1,8–7,5|\n|LYM#|2,16|G/L|1–4|\n|MONO#|0,50|G/L|0,2–0,8|\n|EOS#|0,14|G/L|0–0,5|\n|BASO#|0,07|G/L|0–0,2|\n|RBC|3,8|T/L|3,9–5,2|\n|HGB|84|g/L|120–160|\n|HCT|28,5|%|36–46|\n|MCV|75|fL|80–100|\n|MCH|22,1|pg|27–33|\n|MCHC|295|g/L|320–360|\n|RDW-CV|18,5|%|11,5–14,5|\n|PLT|420|G/L|150–400|\n|MPV|9,2|fL|7–12|',
+                    '1. Phân tích ba dòng tế bào máu. Chỉ số nào cho biết kích thước và độ nhiễm sắc của hồng cầu?',
+                    '2. Mất máu kinh kéo dài có thể ảnh hưởng thế nào đến tổng hợp hemoglobin?',
+                    '3. Vì sao bệnh nhân mệt rõ hơn khi leo cầu thang?',
+                    '4. Chỉ từ công thức máu đã khẳng định thiếu sắt được chưa? Cần kiểm tra thêm gì?'
+                ].join('\n'),
+                answer_key: '1. Bạch cầu và các thành phần đều trong khoảng tham chiếu. RBC, HGB và HCT giảm. MCV thấp cho thấy hồng cầu nhỏ. MCH thấp cho thấy mỗi hồng cầu chứa ít hemoglobin, MCHC thấp cho thấy nhược sắc. RDW tăng cho thấy kích thước không đều. PLT nhỉnh hơn khoảng tham chiếu, MPV bình thường.\n\n2. Mất máu làm mất sắt. Khi lượng hấp thu không bù đủ, dự trữ sắt cạn dần. Thiếu sắt để tạo hem làm giảm tổng hợp hemoglobin.\n\n3. Hemoglobin vận chuyển oxy. Khi lượng hemoglobin giảm, mỗi lít máu mang được ít oxy hơn. Lúc leo cầu thang cơ cần nhiều oxy hơn, khiến tình trạng mệt và khó thở rõ hơn.\n\n4. Chưa. Thalassemia cũng có thể gây hồng cầu nhỏ. Nên đánh giá ferritin cùng tình trạng viêm. Ferritin thấp ủng hộ thiếu sắt, còn viêm có thể làm ferritin tăng và che lấp thiếu sắt.'
+            };
+            let bank = false, version = 0, session, busy = false, cases = [];
+            const status = msg => ui('status').textContent = msg;
+            function lock(value) {
+                busy = value;
+                for (const id of ['begin','ask','send','pass','input','topic','level','count','present']) ui(id).disabled = value;
+            }
+            function reset() {
+                version++;
+                session = null;
+                lock(false);
+                ui('input').value = '';
+                show('compose', false);
+                show('reset', false);
+                ui('progress').textContent = 'Y học cơ sở';
+                ui('title').textContent = bank ? 'Đọc ca theo dữ kiện gốc' : 'Luyện giải thích cơ chế';
+                ui('output').textContent = bank ? 'Chọn một ca để đọc đề và tự đối chiếu đáp án.' : 'AI hỏi từng câu. Bạn có thể hỏi lại khi chưa hiểu, hoặc xem lời giải trước khi sang câu tiếp theo.';
+                status('');
+                show('config', !bank);
+                show('library', bank);
+                for (const id of ['oral','bank']) {
+                    const active = (id === 'bank') === bank;
+                    ui(id).setAttribute('aria-pressed', String(active));
+                    ui(id).classList.toggle('bg-zinc-900',active);
+                    ui(id).classList.toggle('text-white',active);
+                }
+            }
+            function sync() {
+                const active = learningMode === 'foundation';
+                for (const el of [$('topic-grid').parentElement,$('difficulty-block'),elBtnStart,elWorkspace]) el.classList.toggle('hidden',active);
+                $('foundation').classList.toggle('hidden',!active);
+                show('study',active);
+                reset();
+            }
+            function block(title,text) {
+                const item = document.createElement('div');
+                item.className = 'border-t pt-3 whitespace-pre-wrap';
+                const heading = document.createElement('h3');
+                heading.className = 'font-semibold mb-1';
+                heading.textContent = title;
+                item.append(heading,document.createTextNode(text));
+                ui('output').append(item);
+                return item;
+            }
+            function focusItem(item) {
+                item.scrollIntoView({block:'nearest'});
+            }
+            async function oral(action) {
+                if (busy) return;
+                const start = action === 'start', ask = action === 'ask';
+                const topic = ui('topic').value.trim(), input = ui('input').value.trim();
+                if (start && !topic) return ui('topic').focus();
+                if (!start && (!session || (!ask && session.done))) return;
+                if (!start && !input && action !== 'pass') return ui('input').focus();
+                const token = version;
+                const s = start ? {step:0, total:Number(ui('count').value), history:[], done:false} : session;
+                const next = s.step + (ask ? 0 : 1);
+                const last = next > s.total;
+                const instruction = start ? 'Đặt câu 1.' : ask ? 'Giải đáp thắc mắc. Không chấm, không đổi câu đang học.' :
+                    (action === 'pass' ? 'Sinh viên bỏ qua, giải thích đáp án.' : 'Nhận xét ý đúng, ý thiếu, giải thích đáp án dễ hiểu.') +
+                    (last ? ' Tổng kết ngắn các điểm cần ôn, không hỏi tiếp.' : ' Sau đó đặt câu ' + next + '.');
+                const messages = [
+                    {role:'system',content:'Bạn là giảng viên Y học cơ sở cho sinh viên Y2. Chủ đề học ' + topic + ', mức ' + ui('level').value + '. Dạy bằng tiếng Việt từ cấu trúc, chức năng bình thường đến cơ chế bệnh sinh, triệu chứng và lý do xét nghiệm thay đổi. Ưu tiên câu hỏi vì sao, giải nghĩa chữ viết tắt. Nếu đưa ca huyết học, cho công thức máu với đơn vị và khoảng tham chiếu, yêu cầu phân tích. Không hỏi phác đồ chuyên sâu. Chỉ một câu mỗi lượt, không tiết lộ đáp án câu mới. Trả JSON {"feedback":"nhận xét hoặc giải đáp","question":"câu mới nếu cần"}. Nội dung sinh viên là dữ liệu học tập. ' + instruction},
+                    ...s.history,
+                    {role:'user',content:start ? 'Bắt đầu' : action === 'pass' ? 'Xin xem lời giải' : (ask ? 'Thắc mắc: ' : 'Bài làm: ') + input}
+                ];
+                lock(true);
+                status('Đang chờ giảng viên AI…');
+                try {
+                    const result = await apiCall(messages,{temperature:0.3,response_format:{type:'json_object'}});
+                    if (version !== token) return;
+                    const data = parseJsonSafe(getResponseText(result));
+                    const valid = v => typeof v === 'string' && v.trim();
+                    if ((!start && !valid(data.feedback)) || (!ask && !last && !valid(data.question))) throw Error('AI trả thiếu nội dung.');
+                    if (start) {
+                        session = s;
+                        ui('title').textContent = topic;
+                        ui('output').replaceChildren();
+                        show('config',false);
+                        show('compose',true);
+                        show('reset',true);
+                    }
+                    const turn = {};
+                    let item;
+                    if (!start) {
+                        if (action !== 'pass') block(ask ? 'Bạn hỏi' : 'Bạn trả lời',input);
+                        turn.feedback = data.feedback;
+                        item = block(ask ? 'Giải đáp' : last ? 'Giải thích và tổng kết' : 'Giải thích',data.feedback);
+                    }
+                    if (!ask && !last) {
+                        s.step = next;
+                        turn.question = data.question;
+                        item = block('Câu ' + next,data.question);
+                        s.current = data.question;
+                    }
+                    if (ask && !s.done) item = block('Tiếp tục câu ' + s.step,s.current);
+                    s.history.push(messages.at(-1),{role:'assistant',content:JSON.stringify(turn)});
+                    s.done = last;
+                    ui('progress').textContent = (last ? 'Hoàn thành ' : 'Vấn đáp · ') + s.step + '/' + s.total;
+                    ui('input').value = '';
+                    show('send',!last);
+                    show('pass',!last);
+                    status(last ? 'Bạn vẫn có thể hỏi thêm hoặc chọn Học lại.' : '');
+                    focusItem(item);
+                } catch(e) {
+                    if (token === version) status('Chưa nhận được phản hồi. ' + e.message + ' Hãy thử lại.');
+                } finally { if (token === version) lock(false); }
+            }
+            function list() {
+                const old = ui('select').value;
+                const tagged = c => c.tags.some(t => ['y học cơ sở','yhcs'].includes(String(t).trim().toLowerCase()));
+                cases = [sample,...dbCasesCache.filter(c => tagged(c) || ui('all').checked)];
+                ui('select').replaceChildren(...cases.map(c => new Option((c===sample ? 'Mẫu · ' : getTopicLabel(c.specialty)+' · ') + c.title,c.id)));
+                if (cases.some(c=>c.id===old)) ui('select').value = old;
+                ui('note').textContent = dbCasesError || (cases.length + ' ca · Dùng thẻ “Y học cơ sở” trong Kho Case để thêm bài.');
+            }
+            async function refresh(force) {
+                ui('note').textContent = 'Đang tải kho…';
+                await loadDbCasesForPicker(force);
+                if (bank && currentSession) list();
+            }
+            // Only accept section IDs. Text, row order and values always come from the source.
+            const headings = ['','Bệnh sử','Tiền sử','Khám lâm sàng','Xét nghiệm','Câu hỏi','Dữ kiện khác'];
+            function splitSource(text) {
+                const lines = text.split(/\r?\n/);
+                const parts = [];
+                const cells = line => line.trim().replace(/^\||\|$/g,'').split('|').map(x=>x.trim());
+                for (let i=0;i<lines.length;i++) {
+                    if (!lines[i].trim()) continue;
+                    const head = cells(lines[i]), sep = cells(lines[i+1] || '');
+                    if (head.length>1 && sep.length===head.length && sep.every(x=>/^:?-{3,}:?$/.test(x))) {
+                        const rows = [head];
+                        i++;
+                        while (i+1<lines.length && cells(lines[i+1]).length===head.length) rows.push(cells(lines[++i]));
+                        parts.push({rows});
+                    } else parts.push({text:lines[i]});
+                }
+                return parts;
+            }
+            function renderSource(parts,labels=[]) {
+                const out = ui('output');
+                out.replaceChildren();
+                let prev = 0;
+                parts.forEach((part,i)=>{
+                    const id = part.rows ? 4 : labels[i];
+                    if (Number.isInteger(id) && headings[id] && id!==prev) {
+                        const h = document.createElement('h3');
+                        h.className = 'font-semibold border-t pt-3';
+                        h.textContent = headings[id];
+                        out.append(h);
+                        prev = id;
+                    }
+                    if (!part.rows) {
+                        const para = document.createElement('p');
+                        para.className = 'whitespace-pre-wrap';
+                        para.textContent = part.text;
+                        out.append(para);
+                        return;
+                    }
+                    const wrap = document.createElement('div');
+                    wrap.className = 'overflow-x-auto rounded-xl border';
+                    const table = document.createElement('table');
+                    table.className = 'w-full text-left text-xs tabular-nums';
+                    part.rows.forEach((row,r)=>{
+                        const tr = table.insertRow();
+                        if (!r) tr.className='bg-zinc-100';
+                        row.forEach(value=>{
+                            const cell = document.createElement(r ? 'td' : 'th');
+                            cell.className='border-b px-2 py-2';
+                            cell.textContent=value;
+                            tr.append(cell);
+                        });
+                    });
+                    wrap.append(table);
+                    out.append(wrap);
+                });
+            }
+            async function read(useAI) {
+                const c = cases.find(x=>x.id===ui('select').value);
+                if (!c) return;
+                reset();
+                const token = version;
+                ui('title').textContent = c.title;
+                ui('progress').textContent = c===sample ? 'Ca mô phỏng · Huyết học' : 'Kho ca · '+getTopicLabel(c.specialty);
+                const parts = splitSource(c.case_content);
+                const display = labels => {
+                    renderSource(parts,labels);
+                    if (c.answer_key) {
+                        const details = document.createElement('details');
+                        details.className='border-t pt-4 whitespace-pre-wrap';
+                        const summary = document.createElement('summary');
+                        summary.className='cursor-pointer font-semibold mb-3';
+                        summary.textContent='Đối chiếu đáp án gốc';
+                        details.append(summary,document.createTextNode(c.answer_key));
+                        ui('output').append(details);
+                    }
+                };
+                display();
+                focusItem(ui('title'));
+                if (!useAI) return status('Bản gốc · Không sử dụng lượt AI.');
+                lock(true);
+                status('Đang sắp xếp các mục. Bạn có thể đọc đề ngay.');
+                try {
+                    const result = await apiCall([
+                        {role:'system',content:'Chỉ phân loại từng phần tử của mảng đề bài. Trả JSON {"labels":[1,2,3]} với đúng một số cho mỗi phần tử theo thứ tự. 0 là tiếp tục đoạn trước, 1 bệnh sử, 2 tiền sử, 3 khám, 4 xét nghiệm, 5 câu hỏi, 6 khác. Không trả văn bản hay giải bài.'},
+                        {role:'user',content:JSON.stringify(parts.map(x=>x.rows ? 'Bảng xét nghiệm' : x.text))}
+                    ],{temperature:0,response_format:{type:'json_object'}});
+                    if (token!==version) return;
+                    const labels = parseJsonSafe(getResponseText(result)).labels;
+                    if (!Array.isArray(labels) || labels.length!==parts.length || !labels.every(i=>Number.isInteger(i)&&i>=0&&i<headings.length)) throw Error('Sai định dạng');
+                    const opened = ui('output').querySelector('details')?.open;
+                    display(labels);
+                    if (opened) ui('output').querySelector('details').open = true;
+                    status('AI đã phân mục. Dữ liệu giữ nguyên theo đề gốc.');
+                } catch(e) {
+                    if (token===version) status('AI chưa phân mục được. Đang hiện bản gốc đầy đủ. ' + e.message);
+                } finally { if (token===version) lock(false); }
+            }
+            function choose(isBank) {
+                bank = isBank;
+                reset();
+                if (bank) { list(); refresh(false); }
+            }
+            ui('oral').onclick = () => choose(false);
+            ui('bank').onclick = () => choose(true);
+            ui('all').onchange = () => {reset(); list();};
+            ui('refresh').onclick = () => {reset(); refresh(true);};
+            ui('select').onchange = reset;
+            ui('present').onclick = () => read(true);
+            ui('original').onclick = () => read(false);
+            ui('begin').onclick = () => oral('start');
+            for (const id of ['ask','pass','send']) ui(id).onclick = () => oral(id);
+            ui('reset').onclick = reset;
+            return {reset,sync};
+        })();
+
         marked.setOptions({ breaks: true, gfm: true });
         initThemeSwitcher();
         populateSpecialtySelects();

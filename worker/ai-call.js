@@ -87,12 +87,11 @@ export async function handleAiCall(request, env) {
   const envModel = modelType === 'judge' ? AI_JUDGE_MODEL : AI_MAIN_MODEL;
   const isElevated = profile.role === 'admin' || profile.role === 'ultra';
 
-  let model = envModel;
-  let modelSource = 'env';
+  let preferred = '';
 
   if (isElevated) {
     const own = modelType === 'judge' ? profile.custom_judge_model : profile.custom_main_model;
-    if (own && own.trim()) { model = own.trim(); modelSource = 'personal'; }
+    preferred = own || '';
   } else {
     try {
       const r = await fetch(`${SUPABASE_URL}/rest/v1/app_settings?id=eq.1&select=group_main_model,group_judge_model`, {
@@ -101,21 +100,23 @@ export async function handleAiCall(request, env) {
       if (r.ok) {
         const s = (await r.json())[0];
         const g = s ? (modelType === 'judge' ? s.group_judge_model : s.group_main_model) : '';
-        if (g && g.trim()) { model = g.trim(); modelSource = 'group'; }
+        preferred = g || '';
       }
     } catch { /* non-fatal — fallback env */ }
   }
 
-  if (!model || !model.trim()) {
+  // Keep role preferences first, then try the corresponding system defaults.
+  const queue = [...new Set([preferred, envModel || '']
+    .flatMap(list => list.split(/[,;\n]+/)).map(s => s.trim()).filter(Boolean))];
+  if (!queue.length) {
     console.error(`Missing env var: ${modelType === 'judge' ? 'AI_JUDGE_MODEL' : 'AI_MAIN_MODEL'}`);
     return json({ error: 'Hệ thống chưa cấu hình model AI. Liên hệ admin.' }, 500);
   }
 
   // ── 6. Gọi AI API ────────────────────────────────────────────────
-  const queue = [...new Set(model.split(/[,;\n]+/).map(s => s.trim()).filter(Boolean))];
-  if (!queue.length) return json({ error: 'Danh sách model trống.' }, 400);
   let aiData;
-  for (const id of queue) {
+  for (const [index, id] of queue.entries()) {
+    const warn = reason => console.warn('AI attempt failed', { attempt: index + 1, total: queue.length, reason });
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 90000);
     try {
@@ -129,6 +130,7 @@ export async function handleAiCall(request, env) {
       try { data = JSON.parse(text); } catch {}
       if (!r.ok || data?.error) {
         const status = r.ok ? Number(data.error.status || data.error.code) : r.status;
+        warn(Number.isFinite(status) ? status : 'provider_error');
         if (status === 401 || status === 402 || /invalid_api_key|insufficient_balance/i.test(text))
           return json({ error: 'Kiểm tra API key và số dư của dịch vụ AI.' }, 424);
         if (status === 404 || status === 408 || status === 429 || status >= 500 ||
@@ -139,10 +141,14 @@ export async function handleAiCall(request, env) {
       const choice = data?.choices?.[0];
       if (choice?.finish_reason === 'content_filter' || choice?.message?.refusal)
         return json({ error: 'Dịch vụ AI từ chối nội dung.' }, 422);
-      if (typeof choice?.message?.content !== 'string' || !choice.message.content.trim()) continue;
+      if (typeof choice?.message?.content !== 'string' || !choice.message.content.trim()) {
+        warn('empty_response');
+        continue;
+      }
       aiData = data;
       break;
     } catch {
+      warn(ctrl.signal.aborted ? 'timeout' : 'network');
       continue;
     } finally {
       clearTimeout(timer);
