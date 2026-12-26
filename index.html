@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Hệ Thống Giả Lập Lâm Sàng - Clinical Simulator</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
@@ -338,13 +338,31 @@
             color: var(--text-primary) !important;
             border-color: var(--accent) !important;
         }
+        html, body { max-width: 100%; overflow-x: hidden; }
+        .markdown-body { overflow-wrap: anywhere; }
+        .markdown-body table { display: block; overflow-x: auto; max-width: 100%; border-collapse: collapse; margin: 0.75rem 0; }
+        .markdown-body th, .markdown-body td { border: 1px solid var(--border-color); padding: 0.4rem 0.6rem; font-size: 0.8rem; }
+        .markdown-body pre { overflow-x: auto; max-width: 100%; background: var(--bg-subtle); padding: 0.75rem; border-radius: 0.6rem; }
+        .qr-frame { background-color: #ffffff !important; border-color: #e4e4e7 !important; }
+        @keyframes donatePulse {
+            0%, 100% { box-shadow: 0 0 0 0 transparent; }
+            40% { box-shadow: 0 0 0 4px var(--accent-ring); }
+        }
+        .donate-highlight { animation: donatePulse 1.1s ease-in-out 1; }
+        @media (max-width: 639px) {
+            input:not([type="checkbox"]):not([type="file"]),
+            textarea,
+            select {
+                font-size: 16px !important;
+            }
+        }
     </style>
 </head>
-<body class="text-zinc-900 antialiased h-screen flex flex-col overflow-hidden">
+<body class="text-zinc-900 antialiased min-h-[100dvh] lg:h-[100dvh] flex flex-col lg:overflow-hidden">
 
     <!-- ===== LOGIN OVERLAY ===== -->
     <div id="login-overlay" class="fixed inset-0 bg-zinc-950/95 z-[100] flex items-center justify-center p-4">
-        <div class="bg-white rounded-2xl border border-zinc-200 shadow-2xl w-full max-w-sm p-8">
+        <div class="bg-white rounded-2xl border border-zinc-200 shadow-2xl w-full max-w-sm p-6 sm:p-8">
             <div class="text-center mb-7">
                 <div class="inline-flex items-center gap-2 mb-3">
                     <span class="font-editorial text-2xl font-bold tracking-tight text-zinc-900">MedSim</span>
@@ -377,89 +395,172 @@
     </div>
 
 
-    <nav class="bg-white/95 backdrop-blur-md text-zinc-900 border-b border-zinc-200/80 px-5 h-14 flex justify-between items-center z-20 shrink-0">
-        <div class="flex items-center gap-2">
+    <nav class="sticky top-0 bg-white/95 backdrop-blur-md text-zinc-900 border-b border-zinc-200/80 px-3 sm:px-5 h-14 flex justify-between items-center gap-2 z-30 shrink-0 w-full">
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <h1 class="font-editorial text-lg font-bold tracking-tight text-zinc-900">MedSim</h1>
             <span class="text-[10px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded-md bg-zinc-100 text-zinc-600 border border-zinc-200">Pro</span>
         </div>
-        <div class="text-sm flex items-center gap-1.5">
+        <div class="text-sm flex items-center gap-1 sm:gap-1.5 shrink-0 min-w-0">
             <!-- Case timer -->
-            <div id="case-timer" class="hidden items-center gap-1.5 text-xs font-mono font-medium bg-zinc-100 text-zinc-800 border border-zinc-200 px-2.5 py-1 rounded-lg mr-1" title="Thời gian từ lúc ca bệnh bắt đầu">
+            <div id="case-timer" class="hidden items-center gap-1.5 text-[11px] sm:text-xs font-mono font-medium bg-zinc-100 text-zinc-800 border border-zinc-200 px-2 sm:px-2.5 py-1 rounded-lg mr-0.5 sm:mr-1 whitespace-nowrap shrink-0" title="Thời gian từ lúc ca bệnh bắt đầu">
                 <span class="timer-dot w-1.5 h-1.5 rounded-full bg-zinc-900"></span>
                 <span id="case-timer-value">00:00</span>
             </div>
-            <!-- User info (hiện sau khi đăng nhập) -->
-            <div id="nav-user-info" class="hidden items-center gap-2 mr-1.5">
-                <span id="nav-usage" class="text-xs text-zinc-400 hidden sm:inline font-mono"></span>
-                <span id="nav-username" class="text-xs font-medium text-zinc-700 bg-zinc-100 border border-zinc-200/80 px-2 py-1 rounded-md"></span>
-                <span id="nav-role-badge" class="text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-md"></span>
+            <!-- Desktop-only nav items (kept inside wrapper so JS hidden/flex toggles don't expose them on mobile) -->
+            <div id="nav-desktop-items" class="hidden lg:flex items-center gap-1.5">
+                <!-- User info (hiện sau khi đăng nhập) -->
+                <div id="nav-user-info" class="hidden items-center gap-2 mr-1.5">
+                    <span id="nav-usage" class="text-xs text-zinc-400 hidden xl:inline font-mono whitespace-nowrap"></span>
+                    <span id="nav-username" class="text-xs font-medium text-zinc-700 bg-zinc-100 border border-zinc-200/80 px-2 py-1 rounded-md max-w-[140px] truncate"></span>
+                    <span id="nav-role-badge" class="text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-md whitespace-nowrap"></span>
+                </div>
+                <button id="btn-open-history" class="text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors flex items-center text-[13px] whitespace-nowrap" title="Lịch sử ca bệnh">
+                    Lịch sử
+                </button>
+                <button id="btn-open-contribute" class="hidden text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center text-[13px] whitespace-nowrap" title="Đóng góp case mới cho hệ thống">
+                    Đóng góp case
+                </button>
+                <button id="btn-open-case-bank" class="hidden text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center text-[13px] whitespace-nowrap" title="Quản lý kho case và duyệt đóng góp">
+                    Kho Case
+                </button>
+                <span class="w-px h-4 bg-zinc-200 mx-0.5"></span>
+                <!-- Theme switcher dropdown -->
+                <div class="relative" id="theme-switcher-wrap">
+                    <button id="btn-theme-toggle" type="button" class="flex items-center gap-1.5 text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-zinc-200 transition-colors whitespace-nowrap" title="Đổi giao diện">
+                        <span id="theme-swatch-dot" class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#c96442;"></span>
+                        <span id="theme-current-label" class="hidden xl:inline">Vàng cam</span>
+                    </button>
+                    <div id="theme-menu" class="hidden absolute right-0 mt-1.5 w-44 bg-white border border-zinc-200 rounded-xl shadow-xl p-1.5 z-50 space-y-0.5">
+                        <button type="button" data-set-theme="claude" class="theme-option w-full flex items-center justify-between px-2.5 py-2 rounded-lg text-xs text-zinc-700 hover:bg-zinc-100 transition-colors">
+                            <span class="flex items-center gap-2">
+                                <span class="flex -space-x-1"><span class="w-3 h-3 rounded-full border border-black/10" style="background:#faf9f5;"></span><span class="w-3 h-3 rounded-full border border-black/10" style="background:#c96442;"></span></span>
+                                <span>Vàng cam</span>
+                            </span>
+                            <span class="theme-check text-[10px] font-semibold hidden">Đang dùng</span>
+                        </button>
+                        <button type="button" data-set-theme="monochrome" class="theme-option w-full flex items-center justify-between px-2.5 py-2 rounded-lg text-xs text-zinc-700 hover:bg-zinc-100 transition-colors">
+                            <span class="flex items-center gap-2">
+                                <span class="flex -space-x-1"><span class="w-3 h-3 rounded-full border border-black/10" style="background:#f7f7f8;"></span><span class="w-3 h-3 rounded-full border border-black/10" style="background:#18181b;"></span></span>
+                                <span>Tối giản</span>
+                            </span>
+                            <span class="theme-check text-[10px] font-semibold hidden">Đang dùng</span>
+                        </button>
+                        <button type="button" data-set-theme="dark" class="theme-option w-full flex items-center justify-between px-2.5 py-2 rounded-lg text-xs text-zinc-700 hover:bg-zinc-100 transition-colors">
+                            <span class="flex items-center gap-2">
+                                <span class="flex -space-x-1"><span class="w-3 h-3 rounded-full border border-white/20" style="background:#1e1d1b;"></span><span class="w-3 h-3 rounded-full border border-white/20" style="background:#d97757;"></span></span>
+                                <span>Vàng cam tối</span>
+                            </span>
+                            <span class="theme-check text-[10px] font-semibold hidden">Đang dùng</span>
+                        </button>
+                    </div>
+                </div>
+                <!-- Admin button (chỉ hiện cho admin) -->
+                <button id="btn-open-admin" class="hidden text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 w-8 h-8 rounded-lg flex items-center justify-center transition-colors" title="Quản lý người dùng">
+                    <i class="fas fa-users-cog text-sm"></i>
+                </button>
+                <!-- Logout button -->
+                <button id="btn-logout" class="hidden text-zinc-500 hover:text-rose-600 hover:bg-rose-50 w-8 h-8 rounded-lg flex items-center justify-center transition-colors" title="Đăng xuất">
+                    <i class="fas fa-sign-out-alt text-sm"></i>
+                </button>
             </div>
-            <button id="btn-new-case-nav" class="bg-zinc-900 hover:bg-zinc-800 text-white px-3 py-1.5 rounded-lg font-medium transition-colors flex items-center text-[13px]">
+            <button id="btn-new-case-nav" class="bg-zinc-900 hover:bg-zinc-800 text-white px-2.5 sm:px-3 py-1.5 rounded-lg font-medium transition-colors flex items-center text-xs sm:text-[13px] whitespace-nowrap shrink-0">
                 Ca mới
             </button>
-            <button id="btn-open-history" class="text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors flex items-center text-[13px]" title="Lịch sử ca bệnh">
-                Lịch sử
+            <button id="btn-open-settings" class="text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0" title="Cài đặt">
+                <i class="fas fa-cog text-sm"></i>
             </button>
-            <button id="btn-open-contribute" class="hidden text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center text-[13px]" title="Đóng góp case mới cho hệ thống">
-                Đóng góp case
+            <button id="btn-mobile-menu" type="button" class="lg:hidden text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 w-9 h-9 rounded-lg flex items-center justify-center transition-colors shrink-0" aria-label="Mở menu">
+                <i class="fas fa-bars text-sm"></i>
             </button>
-            <button id="btn-open-case-bank" class="hidden text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center text-[13px]" title="Quản lý kho case và duyệt đóng góp">
-                Kho Case
-            </button>
-            <span class="w-px h-4 bg-zinc-200 mx-0.5 hidden sm:inline-block"></span>
-            <!-- Theme switcher dropdown -->
-            <div class="relative" id="theme-switcher-wrap">
-                <button id="btn-theme-toggle" type="button" class="flex items-center gap-1.5 text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-zinc-200 transition-colors" title="Đổi giao diện">
-                    <span id="theme-swatch-dot" class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#c96442;"></span>
-                    <span id="theme-current-label" class="hidden md:inline">Vàng cam</span>
+        </div>
+    </nav>
+
+    <!-- ===== MOBILE NAVIGATION DRAWER ===== -->
+    <div id="mobile-nav-drawer" class="fixed inset-0 overlay z-[60] hidden flex justify-end lg:hidden">
+        <div id="mobile-nav-backdrop" class="flex-1"></div>
+        <aside class="bg-white w-[84vw] max-w-[300px] h-full shadow-2xl border-l border-zinc-200 flex flex-col">
+            <div class="px-4 h-14 border-b border-zinc-200/80 flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-1.5">
+                    <span class="font-editorial text-lg font-bold tracking-tight text-zinc-900">MedSim</span>
+                    <span class="text-[10px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded-md bg-zinc-100 text-zinc-600 border border-zinc-200">Pro</span>
+                </div>
+                <button id="btn-close-mobile-menu" type="button" class="text-zinc-400 hover:text-zinc-700 w-8 h-8 rounded-lg flex items-center justify-center text-xl leading-none" aria-label="Đóng menu">&times;</button>
+            </div>
+            <div id="mobile-user-card" class="hidden mx-3 mt-3 p-3 rounded-xl bg-zinc-50 border border-zinc-200/80">
+                <div class="flex items-center justify-between gap-2">
+                    <span id="mobile-username" class="text-sm font-semibold text-zinc-900 truncate"></span>
+                    <span id="mobile-role-badge" class="text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-md shrink-0"></span>
+                </div>
+                <p id="mobile-usage" class="hidden text-[11px] text-zinc-500 font-mono mt-1.5"></p>
+            </div>
+            <div class="flex-1 overflow-y-auto p-3 space-y-1">
+                <button id="mobile-btn-new-case" type="button" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                    <i class="fas fa-plus w-4 text-center text-zinc-500"></i>
+                    <span>Ca mới</span>
                 </button>
-                <div id="theme-menu" class="hidden absolute right-0 mt-1.5 w-44 bg-white border border-zinc-200 rounded-xl shadow-xl p-1.5 z-50 space-y-0.5">
-                    <button type="button" data-set-theme="claude" class="theme-option w-full flex items-center justify-between px-2.5 py-2 rounded-lg text-xs text-zinc-700 hover:bg-zinc-100 transition-colors">
-                        <span class="flex items-center gap-2">
+                <button id="mobile-btn-history" type="button" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                    <i class="fas fa-history w-4 text-center text-zinc-500"></i>
+                    <span>Lịch sử ca bệnh</span>
+                </button>
+                <button id="mobile-btn-contribute" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                    <i class="fas fa-file-medical w-4 text-center text-zinc-500"></i>
+                    <span>Đóng góp case</span>
+                </button>
+                <button id="mobile-btn-case-bank" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                    <i class="fas fa-database w-4 text-center text-zinc-500"></i>
+                    <span>Kho Case</span>
+                </button>
+                <button id="mobile-btn-admin" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                    <i class="fas fa-users-cog w-4 text-center text-zinc-500"></i>
+                    <span>Quản lý tài khoản</span>
+                </button>
+
+                <div class="my-2.5 border-t border-zinc-100 pt-2.5">
+                    <p class="px-3 text-[10px] font-semibold text-zinc-400 uppercase tracking-wider mb-2">Giao diện</p>
+                    <div class="grid grid-cols-3 gap-1.5 px-1">
+                        <button type="button" data-set-theme="claude" class="mobile-theme-btn rounded-lg border border-zinc-200 bg-white px-2 py-2 text-[11px] font-medium text-zinc-700 flex flex-col items-center gap-1 transition-all">
                             <span class="flex -space-x-1"><span class="w-3 h-3 rounded-full border border-black/10" style="background:#faf9f5;"></span><span class="w-3 h-3 rounded-full border border-black/10" style="background:#c96442;"></span></span>
-                            <span>Vàng cam</span>
-                        </span>
-                        <span class="theme-check text-[10px] font-semibold hidden">Đang dùng</span>
-                    </button>
-                    <button type="button" data-set-theme="monochrome" class="theme-option w-full flex items-center justify-between px-2.5 py-2 rounded-lg text-xs text-zinc-700 hover:bg-zinc-100 transition-colors">
-                        <span class="flex items-center gap-2">
+                            <span class="leading-tight">Vàng cam</span>
+                        </button>
+                        <button type="button" data-set-theme="monochrome" class="mobile-theme-btn rounded-lg border border-zinc-200 bg-white px-2 py-2 text-[11px] font-medium text-zinc-700 flex flex-col items-center gap-1 transition-all">
                             <span class="flex -space-x-1"><span class="w-3 h-3 rounded-full border border-black/10" style="background:#f7f7f8;"></span><span class="w-3 h-3 rounded-full border border-black/10" style="background:#18181b;"></span></span>
-                            <span>Tối giản</span>
-                        </span>
-                        <span class="theme-check text-[10px] font-semibold hidden">Đang dùng</span>
-                    </button>
-                    <button type="button" data-set-theme="dark" class="theme-option w-full flex items-center justify-between px-2.5 py-2 rounded-lg text-xs text-zinc-700 hover:bg-zinc-100 transition-colors">
-                        <span class="flex items-center gap-2">
+                            <span class="leading-tight">Tối giản</span>
+                        </button>
+                        <button type="button" data-set-theme="dark" class="mobile-theme-btn rounded-lg border border-zinc-200 bg-white px-2 py-2 text-[11px] font-medium text-zinc-700 flex flex-col items-center gap-1 transition-all">
                             <span class="flex -space-x-1"><span class="w-3 h-3 rounded-full border border-white/20" style="background:#1e1d1b;"></span><span class="w-3 h-3 rounded-full border border-white/20" style="background:#d97757;"></span></span>
-                            <span>Vàng cam tối</span>
-                        </span>
-                        <span class="theme-check text-[10px] font-semibold hidden">Đang dùng</span>
+                            <span class="leading-tight">Tối</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="my-2.5 border-t border-zinc-100 pt-2.5 space-y-1">
+                    <button id="mobile-btn-settings" type="button" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                        <i class="fas fa-cog w-4 text-center text-zinc-500"></i>
+                        <span>Cài đặt</span>
+                    </button>
+                    <button id="mobile-btn-donate" type="button" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-700 hover:bg-zinc-100 transition-colors text-left">
+                        <i class="fas fa-mug-hot w-4 text-center text-zinc-500"></i>
+                        <span>Ủng hộ tác giả</span>
                     </button>
                 </div>
             </div>
-            <!-- Admin button (chỉ hiện cho admin) -->
-            <button id="btn-open-admin" class="hidden text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 w-8 h-8 rounded-lg flex items-center justify-center transition-colors" title="Quản lý người dùng">
-                <i class="fas fa-users-cog text-sm"></i>
-            </button>
-            <button id="btn-open-settings" class="text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 w-8 h-8 rounded-lg flex items-center justify-center transition-colors" title="Cài đặt">
-                <i class="fas fa-cog text-sm"></i>
-            </button>
-            <!-- Logout button -->
-            <button id="btn-logout" class="hidden text-zinc-500 hover:text-rose-600 hover:bg-rose-50 w-8 h-8 rounded-lg flex items-center justify-center transition-colors" title="Đăng xuất">
-                <i class="fas fa-sign-out-alt text-sm"></i>
-            </button>
-        </div>
-
-    </nav>
+            <div class="p-3 border-t border-zinc-100 shrink-0">
+                <button id="mobile-btn-logout" type="button" class="hidden w-full flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-sm font-medium text-rose-600 bg-rose-50 hover:bg-rose-100 border border-rose-200 transition-colors">
+                    <i class="fas fa-sign-out-alt text-xs"></i>
+                    <span>Đăng xuất</span>
+                </button>
+            </div>
+        </aside>
+    </div>
 
     <!-- Main -->
-    <main class="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8 flex flex-col lg:flex-row gap-6 max-w-[1440px] w-full mx-auto">
+    <main class="flex-1 lg:overflow-y-auto px-3 py-3.5 sm:p-5 md:p-6 lg:p-8 pb-10 lg:pb-8 flex flex-col lg:flex-row gap-4 sm:gap-6 max-w-[1440px] w-full mx-auto min-w-0">
 
         <!-- LEFT COLUMN -->
-        <div class="w-full lg:w-1/2 flex flex-col gap-6">
+        <div class="w-full lg:w-1/2 flex flex-col gap-4 sm:gap-6 min-w-0">
 
             <!-- Welcome / Config State (Clinical Monochrome, Zero Icons/Emojis) -->
-            <div id="welcome-state" class="emr-card p-6 md:p-7 flex flex-col gap-5">
+            <div id="welcome-state" class="emr-card p-4 sm:p-6 md:p-7 flex flex-col gap-4 sm:gap-5">
                 <div class="pb-4 border-b border-zinc-100">
                     <h2 class="font-editorial text-2xl font-semibold text-zinc-900 tracking-tight">Clinical Simulator</h2>
                     <p class="text-zinc-500 text-xs mt-1">Chọn chế độ học, chuyên khoa và độ khó để bắt đầu.</p>
@@ -511,7 +612,7 @@
                 <!-- 2. Chuyên khoa -->
                 <div>
                     <p class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider mb-2">Chuyên khoa</p>
-                    <div class="grid grid-cols-3 gap-2" id="topic-grid"></div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2" id="topic-grid"></div>
                     <div id="custom-topic-area" class="hidden mt-2.5">
                         <input id="custom-topic-input" type="text"
                             class="w-full px-3.5 py-2 border border-zinc-200 rounded-xl text-sm bg-zinc-50/50 focus:bg-white focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 focus:outline-none text-zinc-800"
@@ -549,11 +650,17 @@
                     <span id="start-text">Bắt đầu khám bệnh</span>
                     <div id="start-spinner" class="spinner hidden"></div>
                 </button>
+                <div class="text-center -mt-1">
+                    <button id="btn-welcome-donate" type="button" class="text-[11px] text-zinc-400 hover:text-zinc-700 transition-colors inline-flex items-center gap-1.5 py-1">
+                        <i class="fas fa-mug-hot text-[10px]"></i>
+                        <span>Thấy hữu ích? Mời tác giả một ly cà phê</span>
+                    </button>
+                </div>
             </div>
 
             <!-- Patient Record -->
             <div id="patient-record" class="hidden flex flex-col gap-4">
-                <div class="flex items-center justify-between pb-1">
+                <div class="flex items-center justify-between flex-wrap gap-2 pb-1">
                     <h2 class="font-editorial text-lg font-semibold text-zinc-900 tracking-tight">Hồ sơ bệnh án</h2>
                     <div class="flex items-center gap-1.5 flex-wrap justify-end">
                         <span id="badge-source" class="hidden bg-zinc-900 text-white text-[11px] px-2.5 py-0.5 rounded-full font-medium">Case CSDL</span>
@@ -567,14 +674,14 @@
                     <div><span class="text-zinc-400 block text-[10px] font-semibold uppercase tracking-wider mb-0.5">Giới tính</span><span id="pt-gender" class="font-semibold text-zinc-900">-</span></div>
                     <div><span class="text-zinc-400 block text-[10px] font-semibold uppercase tracking-wider mb-0.5">Nghề nghiệp</span><span id="pt-job" class="font-semibold text-zinc-900">-</span></div>
                 </div>
-                <div class="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-sm space-y-5 text-sm">
+                <div class="bg-white rounded-2xl p-4 sm:p-6 border border-zinc-200/80 shadow-sm space-y-5 text-sm">
                     <div>
                         <h4 class="text-[11px] font-semibold text-zinc-900 uppercase tracking-wider">Lý do vào viện</h4>
                         <p id="pt-reason" class="text-zinc-800 mt-1.5 font-medium leading-relaxed">-</p>
                     </div>
                     <hr class="border-zinc-100">
                     <div>
-                        <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center">
+                        <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center flex-wrap gap-2">
                             <span>Bệnh sử</span>
                             <button id="btn-toggle-timeline" class="hidden items-center gap-1 ml-auto text-[11px] px-2.5 py-1 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 transition-colors font-medium normal-case tracking-normal">
                                 <span>Xem dạng văn bản</span>
@@ -585,7 +692,7 @@
                     </div>
                     <hr class="border-zinc-100">
                     <div>
-                        <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center">
+                        <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center flex-wrap gap-2">
                             <span>Tiền sử</span>
                             <button id="btn-toggle-chips" class="hidden items-center gap-1 ml-auto text-[11px] px-2.5 py-1 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 transition-colors font-medium normal-case tracking-normal">
                                 <span>Xem dạng văn bản</span>
@@ -596,7 +703,7 @@
                     </div>
                     <hr class="border-zinc-100">
                     <div>
-                        <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center">
+                        <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center flex-wrap gap-2">
                             <span>Khám lâm sàng</span>
                             <button id="btn-toggle-exam" class="hidden items-center gap-1 ml-auto text-[11px] px-2.5 py-1 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 transition-colors font-medium normal-case tracking-normal">
                                 <span>Xem dạng văn bản</span>
@@ -609,17 +716,19 @@
                                     <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Dấu hiệu sinh tồn</span>
                                     <span id="vitals-badge" class="hidden text-[10px] px-1.5 py-0.5 rounded-full font-semibold"></span>
                                 </div>
-                                <table class="w-full text-xs border border-zinc-200 rounded-xl overflow-hidden">
-                                    <thead>
-                                        <tr class="bg-zinc-50 text-zinc-500">
-                                            <th class="text-left font-medium px-3 py-2">Chỉ số</th>
-                                            <th class="text-right font-medium px-3 py-2">Kết quả</th>
-                                            <th class="text-left font-medium px-3 py-2">Tham chiếu</th>
-                                            <th class="text-center font-medium px-3 py-2">T</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody id="vitals-body" class="font-mono tabular-nums"></tbody>
-                                </table>
+                                <div class="overflow-x-auto rounded-xl border border-zinc-200">
+                                    <table class="w-full min-w-[300px] text-[11px] sm:text-xs">
+                                        <thead>
+                                            <tr class="bg-zinc-50 text-zinc-500">
+                                                <th class="text-left font-medium px-2 sm:px-3 py-2">Chỉ số</th>
+                                                <th class="text-right font-medium px-2 sm:px-3 py-2">Kết quả</th>
+                                                <th class="text-left font-medium px-2 sm:px-3 py-2">Tham chiếu</th>
+                                                <th class="text-center font-medium px-2 sm:px-3 py-2">T</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="vitals-body" class="font-mono tabular-nums"></tbody>
+                                    </table>
+                                </div>
                             </div>
                             <!-- Dấu hiệu thực thể theo hệ cơ quan -->
                             <div>
@@ -631,7 +740,7 @@
                     </div>
                     <hr class="border-zinc-100">
                     <div>
-                        <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center">
+                        <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center flex-wrap gap-2">
                             <span>Cận lâm sàng cơ bản có sẵn</span>
                             <button id="btn-toggle-labs" class="hidden items-center gap-1 ml-auto text-[11px] px-2.5 py-1 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 transition-colors font-medium normal-case tracking-normal">
                                 <span>Ẩn giá trị tiêu chuẩn</span>
@@ -641,17 +750,19 @@
                             <span id="labs-badge" class="hidden text-[10px] px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-semibold"></span>
                         </div>
                         <div id="labs-table-wrap" class="hidden mt-1">
-                            <table class="w-full text-xs border border-zinc-200 rounded-xl overflow-hidden">
-                                <thead>
-                                    <tr class="bg-zinc-50 text-zinc-500">
-                                        <th class="text-left font-medium px-3 py-2">Chỉ số</th>
-                                        <th class="text-right font-medium px-3 py-2">Kết quả</th>
-                                        <th class="text-left font-medium px-3 py-2">Tham chiếu</th>
-                                        <th class="text-center font-medium px-3 py-2">T</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="labs-table-body" class="font-mono tabular-nums"></tbody>
-                            </table>
+                            <div class="overflow-x-auto rounded-xl border border-zinc-200">
+                                <table class="w-full min-w-[320px] text-[11px] sm:text-xs">
+                                    <thead>
+                                        <tr class="bg-zinc-50 text-zinc-500">
+                                            <th class="text-left font-medium px-2 sm:px-3 py-2">Chỉ số</th>
+                                            <th class="text-right font-medium px-2 sm:px-3 py-2">Kết quả</th>
+                                            <th class="text-left font-medium px-2 sm:px-3 py-2">Tham chiếu</th>
+                                            <th class="text-center font-medium px-2 sm:px-3 py-2">T</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="labs-table-body" class="font-mono tabular-nums"></tbody>
+                                </table>
+                            </div>
                             <p class="text-[10px] text-zinc-400 mt-1.5">
                                 T = tham chiếu · <span class="text-rose-600 font-semibold">H</span> = cao hơn ngưỡng,
                                 <span class="text-slate-600 font-semibold">T</span> = thấp hơn ngưỡng
@@ -664,9 +775,9 @@
         </div>
 
         <!-- RIGHT COLUMN -->
-        <div class="w-full lg:w-1/2 flex flex-col gap-6">
+        <div class="w-full lg:w-1/2 flex flex-col gap-4 sm:gap-6 min-w-0">
 
-            <section id="f-study" class="hidden emr-card p-5 md:p-7 space-y-4 text-sm leading-relaxed text-zinc-800" style="overflow-wrap:anywhere">
+            <section id="f-study" class="hidden emr-card p-4 sm:p-5 md:p-7 space-y-4 text-sm leading-relaxed text-zinc-800" style="overflow-wrap:anywhere">
                 <div class="flex items-center justify-between gap-2">
                     <span id="f-progress" class="text-xs font-semibold text-zinc-500 uppercase tracking-wider"></span>
                     <button id="f-reset" class="underline text-xs">Học lại</button>
@@ -684,11 +795,11 @@
                 </div>
             </section>
             <!-- Doctor Workspace -->
-            <div id="doctor-workspace" class="emr-card p-6 flex flex-col opacity-50 pointer-events-none transition-opacity duration-300">
+            <div id="doctor-workspace" class="emr-card p-4 sm:p-6 flex flex-col opacity-50 pointer-events-none transition-opacity duration-300">
                 <h3 class="font-editorial text-lg font-semibold text-zinc-900 tracking-tight mb-1">Phân tích &amp; Hướng xử lý</h3>
                 <p class="text-xs text-zinc-500 mb-3.5">Nhập chẩn đoán sơ bộ, xét nghiệm cần chỉ định, và phác đồ điều trị dự kiến.</p>
                 <textarea id="doctor-input"
-                    class="w-full min-h-[220px] p-4 bg-zinc-50/70 focus:bg-white border border-zinc-200 rounded-xl focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 focus:outline-none resize-y text-zinc-800 placeholder-zinc-400 text-sm transition-colors"
+                    class="w-full min-h-[180px] sm:min-h-[220px] p-3.5 sm:p-4 bg-zinc-50/70 focus:bg-white border border-zinc-200 rounded-xl focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 focus:outline-none resize-y text-zinc-800 placeholder-zinc-400 text-sm transition-colors"
                     placeholder="- Chẩn đoán sơ bộ: ...&#10;- Chẩn đoán phân biệt: ...&#10;- Cận lâm sàng đề nghị: ...&#10;- Hướng điều trị ban đầu: ..."></textarea>
                 <!-- Tools: Gợi ý / Case tương tự / Xem đáp án -->
                 <div class="mt-3.5 flex flex-wrap items-center gap-2">
@@ -705,7 +816,7 @@
                 </div>
                 <div id="tool-panel" class="hidden mt-3 p-4 rounded-xl border text-sm leading-relaxed"></div>
                 <div class="mt-4 flex justify-end">
-                    <button id="btn-submit" class="bg-zinc-900 hover:bg-zinc-800 active:scale-[0.99] text-white px-5 py-2.5 rounded-xl font-medium text-sm transition-all flex items-center gap-2 shadow-sm">
+                    <button id="btn-submit" class="w-full sm:w-auto justify-center bg-zinc-900 hover:bg-zinc-800 active:scale-[0.99] text-white px-5 py-2.5 rounded-xl font-medium text-sm transition-all flex items-center gap-2 shadow-sm">
                         <span id="submit-text">Gửi đánh giá</span>
                         <div id="submit-spinner" class="spinner hidden"></div>
                     </button>
@@ -714,9 +825,9 @@
 
             <!-- Evaluation Result -->
             <div id="evaluation-result" class="emr-card p-0 hidden flex-col overflow-hidden">
-                <div class="bg-zinc-50/80 px-5 py-3.5 border-b border-zinc-200/80 flex items-center justify-between flex-wrap gap-2">
+                <div class="bg-zinc-50/80 px-4 sm:px-5 py-3.5 border-b border-zinc-200/80 flex items-center justify-between flex-wrap gap-2">
                     <h3 class="font-editorial font-semibold text-zinc-900 text-base tracking-tight">Đánh giá lâm sàng</h3>
-                    <div class="flex items-center gap-2">
+                    <div class="flex items-center gap-2 flex-wrap">
                         <span id="verdict-badge" class="hidden px-2.5 py-0.5 rounded-full text-xs font-semibold"></span>
                         <span id="save-status" class="text-xs text-zinc-400"></span>
                         <button id="btn-double-check" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-white hover:bg-zinc-100 text-zinc-700 border border-zinc-200 transition-all"
@@ -731,21 +842,28 @@
                         </button>
                     </div>
                 </div>
-                <div id="evaluation-content" class="p-6 markdown-body bg-white text-sm"></div>
+                <div id="evaluation-content" class="p-4 sm:p-6 markdown-body bg-white text-sm overflow-x-auto"></div>
+                <div id="eval-donate-bar" class="px-4 sm:px-5 py-2.5 bg-zinc-50/70 border-t border-zinc-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-400">
+                    <span>Thấy ca bệnh này bổ ích? Tiếp sức duy trì API AI nhé.</span>
+                    <button id="btn-eval-donate" type="button" class="text-zinc-600 hover:text-zinc-900 font-medium inline-flex items-center gap-1 transition-colors">
+                        <i class="fas fa-mug-hot text-[10px]"></i>
+                        <span>Ủng hộ nhẹ</span>
+                    </button>
+                </div>
             </div>
 
             <!-- Double Check Report Modal -->
-            <div id="modal-dc-report" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-4">
-                <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-2xl flex flex-col max-h-[85vh] overflow-hidden">
-                    <div class="px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between bg-white">
-                        <h2 class="font-semibold text-zinc-900 flex items-center gap-2 text-sm">
+            <div id="modal-dc-report" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-2.5 sm:p-4">
+                <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-2xl flex flex-col max-h-[92dvh] overflow-hidden">
+                    <div class="px-4 sm:px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between gap-2 bg-white">
+                        <h2 class="font-semibold text-zinc-900 flex items-center flex-wrap gap-2 text-sm">
                             Báo cáo Double Check
                             <span id="dc-report-model-badge" class="text-[11px] font-medium bg-zinc-100 text-zinc-600 border border-zinc-200 px-2 py-0.5 rounded-full"></span>
                         </h2>
                         <button id="btn-close-dc-report" class="text-zinc-400 hover:text-zinc-700 transition-colors text-xl leading-none px-1">&times;</button>
                     </div>
-                    <div id="dc-report-content" class="flex-1 overflow-y-auto p-6 markdown-body text-sm"></div>
-                    <div class="px-6 py-3 border-t border-zinc-100 flex justify-end bg-zinc-50/50">
+                    <div id="dc-report-content" class="flex-1 overflow-y-auto p-4 sm:p-6 markdown-body text-sm"></div>
+                    <div class="px-4 sm:px-6 py-3 border-t border-zinc-100 flex justify-end bg-zinc-50/50">
                         <button id="btn-close-dc-report2" class="px-4 py-1.5 text-xs font-medium border border-zinc-200 bg-white rounded-lg text-zinc-700 hover:bg-zinc-50 transition-colors">
                             Đóng
                         </button>
@@ -755,14 +873,14 @@
 
             <!-- Follow-up Q&A -->
             <div id="followup-section" class="hidden emr-card p-0 flex-col overflow-hidden">
-                <div class="bg-zinc-50/80 px-5 py-3 border-b border-zinc-200/80 flex items-center justify-between">
+                <div class="bg-zinc-50/80 px-4 sm:px-5 py-3 border-b border-zinc-200/80 flex items-center justify-between">
                     <h3 class="font-editorial font-semibold text-zinc-900 text-base tracking-tight">Hỏi thêm Giáo sư</h3>
                     <span id="questions-counter" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-zinc-200/70 text-zinc-700"></span>
                 </div>
                 <div id="followup-history" class="bg-white"></div>
-                <div id="followup-input-area" class="p-4 bg-zinc-50/70 border-t border-zinc-100">
+                <div id="followup-input-area" class="p-3.5 sm:p-4 bg-zinc-50/70 border-t border-zinc-100">
                     <p class="text-[11px] text-zinc-400 mb-2">
-                        Tối đa 3 câu hỏi mỗi ca. Nhấn Ctrl+Enter để gửi nhanh.
+                        Tối đa 3 câu hỏi mỗi ca.<span class="hidden sm:inline"> Nhấn Ctrl+Enter để gửi nhanh.</span>
                     </p>
                     <div class="flex gap-2 items-end">
                         <textarea id="followup-input"
@@ -784,19 +902,19 @@
     </main>
 
     <!-- ===== SETTINGS MODAL ===== -->
-    <div id="modal-settings" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-md flex flex-col max-h-[90vh] overflow-y-auto">
-            <div class="px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between sticky top-0 bg-white z-10">
+    <div id="modal-settings" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-2.5 sm:p-4">
+        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-md flex flex-col max-h-[92dvh] overflow-y-auto">
+            <div class="px-4 sm:px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between sticky top-0 bg-white z-10">
                 <h2 class="font-semibold text-zinc-900 text-sm tracking-tight">Cài đặt</h2>
                 <button id="btn-close-settings" class="text-zinc-400 hover:text-zinc-700 transition-colors text-xl leading-none px-1">&times;</button>
             </div>
-            <div class="px-6 py-5 space-y-5">
+            <div class="px-4 sm:px-6 py-5 space-y-5">
 
                 <!-- === GIAO DIỆN (luôn hiện với mọi user) === -->
                 <div class="pb-5 border-b border-zinc-100">
                     <h3 class="text-xs font-semibold text-zinc-500 uppercase tracking-wider mb-3">Giao diện</h3>
-                    <div id="settings-theme-grid" class="grid grid-cols-3 gap-2">
-                        <button type="button" data-set-theme="claude" class="settings-theme-btn rounded-xl border border-zinc-200 bg-white p-2.5 text-left transition-all">
+                    <div id="settings-theme-grid" class="grid grid-cols-3 gap-1.5 sm:gap-2">
+                        <button type="button" data-set-theme="claude" class="settings-theme-btn rounded-xl border border-zinc-200 bg-white p-2 sm:p-2.5 text-left transition-all">
                             <div class="flex items-center gap-1.5 mb-1.5">
                                 <span class="w-4 h-4 rounded-full border border-black/10" style="background:#faf9f5;"></span>
                                 <span class="w-4 h-4 rounded-full border border-black/10" style="background:#c96442;"></span>
@@ -804,7 +922,7 @@
                             <div class="text-xs font-semibold text-zinc-900">Vàng cam</div>
                             <div class="text-[10px] text-zinc-500">Ấm áp, serif</div>
                         </button>
-                        <button type="button" data-set-theme="monochrome" class="settings-theme-btn rounded-xl border border-zinc-200 bg-white p-2.5 text-left transition-all">
+                        <button type="button" data-set-theme="monochrome" class="settings-theme-btn rounded-xl border border-zinc-200 bg-white p-2 sm:p-2.5 text-left transition-all">
                             <div class="flex items-center gap-1.5 mb-1.5">
                                 <span class="w-4 h-4 rounded-full border border-black/10" style="background:#f7f7f8;"></span>
                                 <span class="w-4 h-4 rounded-full border border-black/10" style="background:#18181b;"></span>
@@ -812,7 +930,7 @@
                             <div class="text-xs font-semibold text-zinc-900">Tối giản</div>
                             <div class="text-[10px] text-zinc-500">Trắng - đen</div>
                         </button>
-                        <button type="button" data-set-theme="dark" class="settings-theme-btn rounded-xl border border-zinc-200 bg-white p-2.5 text-left transition-all">
+                        <button type="button" data-set-theme="dark" class="settings-theme-btn rounded-xl border border-zinc-200 bg-white p-2 sm:p-2.5 text-left transition-all">
                             <div class="flex items-center gap-1.5 mb-1.5">
                                 <span class="w-4 h-4 rounded-full border border-white/20" style="background:#1e1d1b;"></span>
                                 <span class="w-4 h-4 rounded-full border border-white/20" style="background:#d97757;"></span>
@@ -886,24 +1004,24 @@
                 <div id="settings-ai-status" class="border-t border-zinc-100 pt-5">
                     <h3 class="text-xs font-semibold text-zinc-500 uppercase tracking-wider mb-3">Trạng thái AI</h3>
                     <div class="space-y-2">
-                        <div class="flex items-center justify-between bg-zinc-50 border border-zinc-200/70 rounded-xl px-4 py-3">
+                        <div class="flex items-center justify-between flex-wrap gap-2 bg-zinc-50 border border-zinc-200/70 rounded-xl px-4 py-3">
                             <div>
                                 <p class="text-xs font-semibold text-zinc-800">Model Chính</p>
                                 <p class="text-[11px] text-zinc-400 mt-0.5">Tạo ca bệnh · Chấm điểm · Trả lời</p>
                             </div>
-                            <div class="text-right">
+                            <div class="text-left sm:text-right">
                                 <span class="text-[10px] bg-zinc-900 text-white font-semibold px-2 py-0.5 rounded-full">Đang hoạt động</span>
-                                <p id="status-main-model" class="text-[11px] text-zinc-500 mt-1 font-mono"></p>
+                                <p id="status-main-model" class="text-[11px] text-zinc-500 mt-1 font-mono break-all"></p>
                             </div>
                         </div>
-                        <div class="flex items-center justify-between bg-zinc-50 border border-zinc-200/70 rounded-xl px-4 py-3">
+                        <div class="flex items-center justify-between flex-wrap gap-2 bg-zinc-50 border border-zinc-200/70 rounded-xl px-4 py-3">
                             <div>
                                 <p class="text-xs font-semibold text-zinc-800">Double Check (Judge AI)</p>
                                 <p class="text-[11px] text-zinc-400 mt-0.5">Kiểm tra lại nhận xét của AI chính</p>
                             </div>
-                            <div class="text-right">
+                            <div class="text-left sm:text-right">
                                 <span class="text-[10px] bg-zinc-200 text-zinc-800 font-semibold px-2 py-0.5 rounded-full">Luôn bật</span>
-                                <p id="status-judge-model" class="text-[11px] text-zinc-500 mt-1 font-mono"></p>
+                                <p id="status-judge-model" class="text-[11px] text-zinc-500 mt-1 font-mono break-all"></p>
                             </div>
                         </div>
                     </div>
@@ -911,8 +1029,40 @@
                         Models được cấu hình và quản lý bởi Admin
                     </p>
                 </div>
+
+                <!-- === ỦNG HỘ TÁC GIẢ (luôn hiện với mọi user) === -->
+                <div id="settings-donate-section" class="border-t border-zinc-100 pt-5">
+                    <h3 class="text-xs font-semibold text-zinc-500 uppercase tracking-wider mb-3">Ủng hộ duy trì MedSim</h3>
+                    <div id="donate-card" class="bg-zinc-50 border border-zinc-200/80 rounded-xl p-4 flex flex-col items-center text-center space-y-3 transition-shadow">
+                        <div class="space-y-1">
+                            <p class="text-xs font-semibold text-zinc-800 flex items-center justify-center gap-1.5">
+                                <i class="fas fa-mug-hot text-[11px] text-zinc-500"></i>
+                                <span>Mời tác giả một ly cà phê</span>
+                            </p>
+                            <p class="text-[11px] text-zinc-500 leading-relaxed max-w-xs">
+                                Nếu MedSim giúp ích cho những buổi ôn thi hay đêm trực của bạn, góp nhẹ một chút kinh phí duy trì server &amp; API AI nhé. Hoàn toàn tùy tâm — cảm ơn bạn rất nhiều!
+                            </p>
+                        </div>
+                        <div class="qr-frame p-2 rounded-xl border shadow-sm inline-block">
+                            <button id="btn-zoom-donate-qr" type="button" class="block focus:outline-none" title="Bấm để phóng to mã QR">
+                                <img src="assets/donate-qr.jpg" alt="Mã QR MoMo / VietQR ủng hộ Nguyễn Khánh Trường" loading="lazy" class="w-48 sm:w-52 max-w-full h-auto rounded-lg cursor-zoom-in block">
+                            </button>
+                        </div>
+                        <p class="text-[11px] font-medium text-zinc-600">MoMo / VietQR · NGUYEN KHANH TRUONG</p>
+                        <div class="flex items-center justify-center gap-2 pt-0.5 flex-wrap">
+                            <button id="btn-zoom-donate-qr-text" type="button" class="px-3 py-1.5 text-[11px] font-medium border border-zinc-200 bg-white hover:bg-zinc-100 text-zinc-700 rounded-lg transition-colors inline-flex items-center gap-1.5">
+                                <i class="fas fa-search-plus text-[10px]"></i>
+                                <span>Phóng to QR</span>
+                            </button>
+                            <a href="assets/donate-qr.jpg" download="MedSim-Donate-QR.jpg" class="px-3 py-1.5 text-[11px] font-medium border border-zinc-200 bg-white hover:bg-zinc-100 text-zinc-700 rounded-lg transition-colors inline-flex items-center gap-1.5">
+                                <i class="fas fa-download text-[10px]"></i>
+                                <span>Lưu ảnh QR</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="px-6 py-3.5 border-t border-zinc-100 flex justify-end gap-2 sticky bottom-0 bg-zinc-50/50">
+            <div class="px-4 sm:px-6 py-3.5 border-t border-zinc-100 flex justify-end gap-2 sticky bottom-0 bg-zinc-50/50">
                 <button id="btn-cancel-settings"
                     class="px-4 py-1.5 text-xs font-medium border border-zinc-200 bg-white rounded-lg text-zinc-700 hover:bg-zinc-50 transition-colors">
                     Đóng
@@ -943,15 +1093,15 @@
     </div>
 
     <!-- ===== ADMIN PANEL MODAL ===== -->
-    <div id="modal-admin" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-2xl flex flex-col max-h-[90vh] overflow-hidden">
+    <div id="modal-admin" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-2.5 sm:p-4">
+        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-2xl flex flex-col max-h-[92dvh] overflow-hidden">
             <!-- Header -->
-            <div class="px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between bg-white">
+            <div class="px-4 sm:px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between bg-white">
                 <h2 class="font-semibold text-zinc-900 text-sm tracking-tight">Quản lý tài khoản</h2>
                 <button id="btn-close-admin" class="text-zinc-400 hover:text-zinc-700 transition-colors text-xl leading-none px-1">&times;</button>
             </div>
             <!-- Tabs -->
-            <div class="flex border-b border-zinc-200 px-6 gap-6 bg-white">
+            <div class="flex border-b border-zinc-200 px-4 sm:px-6 gap-4 sm:gap-6 bg-white overflow-x-auto whitespace-nowrap">
                 <button class="admin-tab-btn py-3 text-xs font-semibold text-zinc-900 border-b-2 border-zinc-900 transition-colors" data-tab="tab-users">
                     Danh sách
                 </button>
@@ -963,7 +1113,7 @@
                 </button>
             </div>
             <!-- Body -->
-            <div class="flex-1 overflow-y-auto p-6">
+            <div class="flex-1 overflow-y-auto p-4 sm:p-6">
 
                 <!-- Tab: Danh sách user -->
                 <div id="tab-users" class="admin-tab">
@@ -1029,16 +1179,16 @@
     </div>
 
     <!-- ===== CASE BANK ADMIN MODAL ===== -->
-    <div id="modal-case-bank" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-4xl flex flex-col max-h-[90vh] overflow-hidden">
-            <div class="px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between bg-white">
+    <div id="modal-case-bank" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-2.5 sm:p-4">
+        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-4xl flex flex-col max-h-[92dvh] overflow-hidden">
+            <div class="px-4 sm:px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between gap-2 bg-white">
                 <div>
                     <h2 class="font-semibold text-zinc-900 text-sm tracking-tight">Quản lý Kho Case &amp; Đóng góp</h2>
                     <p class="text-xs text-zinc-500 mt-0.5">Quản trị cơ sở dữ liệu case chính thức và duyệt đóng góp từ người dùng.</p>
                 </div>
                 <button id="btn-close-case-bank" type="button" class="text-zinc-400 hover:text-zinc-700 text-xl leading-none px-1" title="Đóng">&times;</button>
             </div>
-            <div class="flex border-b border-zinc-200 px-6 gap-6 bg-white">
+            <div class="flex border-b border-zinc-200 px-4 sm:px-6 gap-4 sm:gap-6 bg-white overflow-x-auto whitespace-nowrap">
                 <button type="button" class="cb-tab-btn py-3 text-xs font-semibold text-zinc-900 border-b-2 border-zinc-900 transition-colors" data-tab="cb-tab-list">
                     Kho case chính thức
                 </button>
@@ -1047,7 +1197,7 @@
                     <span id="cb-contrib-count" class="text-[11px] font-semibold px-1.5 py-0.5 rounded-full bg-zinc-100 text-zinc-700 border border-zinc-200">0</span>
                 </button>
             </div>
-            <div class="flex-1 overflow-y-auto p-6 space-y-5">
+            <div class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-5">
                 <!-- Tab 1: Kho case chính thức -->
                 <div id="cb-tab-list" class="cb-tab space-y-4">
                     <div class="flex flex-wrap items-center gap-2">
@@ -1136,16 +1286,16 @@
     </div>
 
     <!-- ===== CONTRIBUTE CASE MODAL (ALL USERS) ===== -->
-    <div id="modal-contribute" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-2xl flex flex-col max-h-[90vh] overflow-hidden">
-            <div class="px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between bg-white">
+    <div id="modal-contribute" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-2.5 sm:p-4">
+        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-2xl flex flex-col max-h-[92dvh] overflow-hidden">
+            <div class="px-4 sm:px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between gap-2 bg-white">
                 <div>
                     <h2 class="font-semibold text-zinc-900 text-sm tracking-tight">Đóng góp case mới</h2>
                     <p class="text-xs text-zinc-500 mt-0.5">Gửi ca bệnh lâm sàng (kèm ảnh nếu có) để Admin kiểm duyệt và thêm vào kho.</p>
                 </div>
                 <button id="btn-close-contribute" type="button" class="text-zinc-400 hover:text-zinc-700 text-xl leading-none px-1" title="Đóng">&times;</button>
             </div>
-            <div class="flex-1 overflow-y-auto p-6 space-y-5">
+            <div class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-5">
                 <div class="space-y-3.5">
                     <div>
                         <label class="block text-xs font-medium text-zinc-700 mb-1">Tiêu đề ca bệnh <span class="text-rose-500">*</span></label>
@@ -1209,7 +1359,7 @@
 
     <!-- Toast -->
 
-    <div id="toast" class="fixed bottom-5 right-5 bg-zinc-900 text-white border border-zinc-800 px-4 py-2.5 rounded-xl shadow-xl transform translate-y-20 opacity-0 transition-all duration-300 z-50 flex items-center gap-2.5 text-xs font-medium">
+    <div id="toast" class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-5 sm:max-w-sm bg-zinc-900 text-white border border-zinc-800 px-4 py-2.5 rounded-xl shadow-xl transform translate-y-20 opacity-0 transition-all duration-300 z-50 flex items-center gap-2.5 text-xs font-medium">
         <span id="toast-message">Đã có lỗi xảy ra!</span>
     </div>
 
@@ -2140,10 +2290,16 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
         // Cập nhật usage counter trên navbar sau mỗi lần gọi AI
         function updateUsageDisplay(usageData) {
             if (!usageData) return;
+            const txt = `${usageData.used}/${usageData.limit} lượt hôm nay`;
             const el = $('nav-usage');
             if (el) {
-                el.textContent = `${usageData.used}/${usageData.limit} lượt hôm nay`;
+                el.textContent = txt;
                 el.classList.remove('hidden');
+            }
+            const mob = $('mobile-usage');
+            if (mob) {
+                mob.textContent = txt;
+                mob.classList.remove('hidden');
             }
         }
 
@@ -2880,7 +3036,7 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 const isOn = m.id === learningMode;
-                btn.className = `mode-btn text-center rounded-lg px-3 py-2.5 font-semibold transition-all text-xs leading-tight
+                btn.className = `mode-btn text-center rounded-lg px-1.5 sm:px-3 py-2 sm:py-2.5 font-semibold transition-all text-[11px] sm:text-xs leading-tight flex items-center justify-center
                     ${isOn ? m.active + ' is-active' : m.idle}`;
                 btn.textContent = m.label;
                 btn.addEventListener('click', () => {
@@ -2914,9 +3070,9 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
                 const isSelected = d.id === selectedDiffId;
                 const btn = document.createElement('button');
                 btn.type = 'button';
-                btn.className = `diff-btn text-center rounded-xl border px-2 py-2.5 font-medium transition-all
+                btn.className = `diff-btn text-center rounded-xl border px-1.5 sm:px-2 py-2.5 font-medium transition-all
                     ${isSelected ? d.active : d.idle}`;
-                btn.innerHTML = `<div class="text-sm font-semibold flex items-center justify-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full ${isSelected ? 'bg-white/90' : d.dot}"></span>${d.label}</div><div class="diff-sub text-[11px] ${isSelected ? 'text-zinc-200' : 'text-zinc-400'} mt-0.5">${d.sub}</div>`;
+                btn.innerHTML = `<div class="text-xs sm:text-sm font-semibold flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full shrink-0 ${isSelected ? 'bg-white/90' : d.dot}"></span><span>${d.label}</span></div><div class="diff-sub text-[10px] sm:text-[11px] ${isSelected ? 'text-zinc-200' : 'text-zinc-400'} mt-0.5">${d.sub}</div>`;
                 btn.addEventListener('click', () => {
                     selectedDiffId = d.id;
                     renderDifficulties();
@@ -3401,9 +3557,11 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             $('exam-findings').innerHTML = exam.map(f => {
                 const isAb = f.bat_thuong === true;
                 return `<div class="flex items-start gap-2 text-[13px]">
-                    <i class="fas ${isAb ? 'fa-circle-exclamation text-rose-400' : 'fa-circle-check text-emerald-400'} text-[11px] mt-1"></i>
-                    <span class="font-semibold text-slate-700 w-24 shrink-0">${f.he}</span>
-                    <span class="flex-1 min-w-0 ${isAb ? 'text-slate-700 font-medium' : 'text-slate-500'}">${f.phat_hien}</span>
+                    <i class="fas ${isAb ? 'fa-circle-exclamation text-rose-400' : 'fa-circle-check text-emerald-400'} text-[11px] mt-1 shrink-0"></i>
+                    <div class="flex-1 min-w-0 flex flex-col sm:flex-row sm:gap-2">
+                        <span class="font-semibold text-slate-700 sm:w-28 shrink-0">${f.he}</span>
+                        <span class="flex-1 min-w-0 ${isAb ? 'text-slate-700 font-medium' : 'text-slate-500'}">${f.phat_hien}</span>
+                    </div>
                 </div>`;
             }).join('');
 
@@ -3986,7 +4144,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 const row = document.createElement('div');
                 row.className = 'border border-zinc-200 rounded-xl p-3.5 bg-white hover:border-zinc-300 transition-colors';
                 row.innerHTML = `
-                    <div class="flex items-start justify-between gap-3">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 sm:gap-3">
                         <div class="min-w-0 flex-1">
                             <div class="font-semibold text-sm text-zinc-900">${escapeHtml(c.title)}</div>
                             <div class="flex flex-wrap items-center gap-1.5 mt-1.5">
@@ -4258,7 +4416,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                                     <span class="text-[11px] text-zinc-500">· Người gửi: <strong>${escapeHtml(c.username || 'Ẩn danh')}</strong> · ${dateStr}</span>
                                 </div>
                             </div>
-                            <div class="flex items-center gap-2">
+                            <div class="flex items-center gap-2 flex-wrap">
                                 <button type="button" data-contrib-use="${escapeHtml(c.id)}" class="px-3 py-1.5 bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-medium rounded-lg transition-colors">Đưa vào form Kho Case</button>
                                 <button type="button" data-contrib-del="${escapeHtml(c.id)}" class="px-3 py-1.5 bg-white hover:bg-rose-50 text-rose-600 border border-zinc-200 hover:border-rose-200 text-xs font-medium rounded-lg transition-colors">Xóa (giải phóng dữ liệu)</button>
                             </div>
@@ -4594,7 +4752,53 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) submitFollowUp();
         });
 
-        // Settings
+        // Settings & Donate
+        function openSettingsDonate() {
+            openSettings();
+            setTimeout(() => {
+                const sec = $('settings-donate-section');
+                const card = $('donate-card');
+                if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                if (card) {
+                    card.classList.remove('donate-highlight');
+                    void card.offsetWidth;
+                    card.classList.add('donate-highlight');
+                    setTimeout(() => card.classList.remove('donate-highlight'), 1200);
+                }
+            }, 60);
+        }
+
+        function openMobileNav() {
+            $('mobile-nav-drawer')?.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeMobileNav() {
+            $('mobile-nav-drawer')?.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        $('btn-mobile-menu')?.addEventListener('click', openMobileNav);
+        $('btn-close-mobile-menu')?.addEventListener('click', closeMobileNav);
+        $('mobile-nav-backdrop')?.addEventListener('click', closeMobileNav);
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && $('mobile-nav-drawer') && !$('mobile-nav-drawer').classList.contains('hidden')) {
+                closeMobileNav();
+            }
+        });
+        $('mobile-btn-new-case')?.addEventListener('click', () => { closeMobileNav(); resetToWelcome(); });
+        $('mobile-btn-history')?.addEventListener('click', () => { closeMobileNav(); openHistory(); });
+        $('mobile-btn-contribute')?.addEventListener('click', () => { closeMobileNav(); openContributeModal(); });
+        $('mobile-btn-case-bank')?.addEventListener('click', () => { closeMobileNav(); openCaseBankModal('cb-tab-list'); });
+        $('mobile-btn-admin')?.addEventListener('click', () => { closeMobileNav(); openAdminPanel(); });
+        $('mobile-btn-settings')?.addEventListener('click', () => { closeMobileNav(); openSettings(); });
+        $('mobile-btn-donate')?.addEventListener('click', () => { closeMobileNav(); openSettingsDonate(); });
+        $('mobile-btn-logout')?.addEventListener('click', () => { closeMobileNav(); handleLogout(); });
+
+        $('btn-welcome-donate')?.addEventListener('click', openSettingsDonate);
+        $('btn-eval-donate')?.addEventListener('click', openSettingsDonate);
+        $('btn-zoom-donate-qr')?.addEventListener('click', () => openLightbox('assets/donate-qr.jpg'));
+        $('btn-zoom-donate-qr-text')?.addEventListener('click', () => openLightbox('assets/donate-qr.jpg'));
+
         $('btn-open-settings').addEventListener('click', openSettings);
         $('btn-close-settings').addEventListener('click', closeSettings);
         $('btn-cancel-settings').addEventListener('click', closeSettings);
@@ -4671,6 +4875,13 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             $('btn-open-case-bank').classList.add('hidden');
             $('btn-open-case-bank').classList.remove('flex');
             $('btn-welcome-manage-bank').classList.add('hidden');
+            closeMobileNav();
+            $('mobile-user-card')?.classList.add('hidden');
+            $('mobile-usage')?.classList.add('hidden');
+            if ($('mobile-usage')) $('mobile-usage').textContent = '';
+            ['mobile-btn-contribute', 'mobile-btn-case-bank', 'mobile-btn-admin', 'mobile-btn-logout'].forEach(id => {
+                $(id)?.classList.add('hidden');
+            });
             dbCasesCache = [];
             dbCasesLoaded = false;
             dbCasesError = '';
@@ -4731,6 +4942,17 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 $('btn-open-contribute').classList.remove('hidden');
                 $('btn-open-contribute').classList.add('flex');
 
+                // Sync mobile drawer user info & buttons
+                $('mobile-user-card')?.classList.remove('hidden');
+                if ($('mobile-username')) $('mobile-username').textContent = profile.username;
+                const mobRole = $('mobile-role-badge');
+                if (mobRole) {
+                    mobRole.textContent = profile.role.toUpperCase();
+                    mobRole.className   = `text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-md shrink-0 ${roleColors[profile.role] || 'bg-zinc-100 text-zinc-600'}`;
+                }
+                $('mobile-btn-contribute')?.classList.remove('hidden');
+                $('mobile-btn-logout')?.classList.remove('hidden');
+
                 // Admin buttons
                 if (profile.role === 'admin') {
                     $('btn-open-admin').classList.remove('hidden');
@@ -4738,6 +4960,8 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                     $('btn-open-case-bank').classList.remove('hidden');
                     $('btn-open-case-bank').classList.add('flex');
                     $('btn-welcome-manage-bank').classList.remove('hidden');
+                    $('mobile-btn-admin')?.classList.remove('hidden');
+                    $('mobile-btn-case-bank')?.classList.remove('hidden');
                 }
 
                 // Tải trước kho case nếu đang ở chế độ CSDL
@@ -4823,7 +5047,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                     const div = document.createElement('div');
                     div.className = 'border border-slate-200 rounded-lg bg-white overflow-hidden';
                     div.innerHTML = `
-                        <div class="flex items-center justify-between p-3 gap-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between p-3 gap-2.5 sm:gap-3">
                             <div class="flex items-center gap-3 min-w-0">
                                 <div class="w-9 h-9 rounded-full flex-shrink-0 flex items-center justify-center text-sm font-bold ${ROLE_COLORS[u.role] || 'bg-slate-100 text-slate-600'}">
                                     ${(u.username || '?')[0].toUpperCase()}
@@ -4840,7 +5064,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                                     </div>
                                 </div>
                             </div>
-                            <div class="flex items-center gap-1.5 flex-shrink-0">
+                            <div class="flex items-center gap-1.5 flex-shrink-0 self-end sm:self-auto">
                                 ${!isAdmin ? `
                                 <button onclick="openEditUser('${u.id}','${u.username}','${u.role}',${u.daily_limit})"
                                     class="text-xs px-2 py-1.5 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-600 font-medium transition-colors" title="Sửa thông tin">
@@ -5127,6 +5351,14 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 btn.classList.toggle('border-zinc-900', on);
                 btn.classList.toggle('ring-1', on);
                 btn.classList.toggle('ring-zinc-900/20', on);
+                btn.classList.toggle('border-zinc-200', !on);
+            });
+            document.querySelectorAll('.mobile-theme-btn').forEach(btn => {
+                const on = btn.dataset.setTheme === id;
+                btn.classList.toggle('border-zinc-900', on);
+                btn.classList.toggle('ring-1', on);
+                btn.classList.toggle('ring-zinc-900/20', on);
+                btn.classList.toggle('font-semibold', on);
                 btn.classList.toggle('border-zinc-200', !on);
             });
         }
