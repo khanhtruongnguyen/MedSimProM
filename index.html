@@ -338,7 +338,7 @@
             color: var(--text-primary) !important;
             border-color: var(--accent) !important;
         }
-        html, body { max-width: 100%; overflow-x: hidden; }
+        html, body { max-width: 100%; overflow-x: clip; }
         .markdown-body { overflow-wrap: anywhere; }
         .markdown-body table { display: block; overflow-x: auto; max-width: 100%; border-collapse: collapse; margin: 0.75rem 0; }
         .markdown-body th, .markdown-body td { border: 1px solid var(--border-color); padding: 0.4rem 0.6rem; font-size: 0.8rem; }
@@ -349,6 +349,17 @@
             40% { box-shadow: 0 0 0 4px var(--accent-ring); }
         }
         .donate-highlight { animation: donatePulse 1.1s ease-in-out 1; }
+        .unread-badge {
+            background-color: #ef4444 !important;
+            color: #ffffff !important;
+            box-shadow: 0 1px 4px rgba(239, 68, 68, 0.45);
+        }
+        @keyframes badgePop {
+            0% { transform: scale(0.7); }
+            60% { transform: scale(1.18); }
+            100% { transform: scale(1); }
+        }
+        .unread-badge-pop { animation: badgePop 0.28s ease-out; }
         @media (max-width: 639px) {
             input:not([type="checkbox"]):not([type="file"]),
             textarea,
@@ -358,7 +369,7 @@
         }
     </style>
 </head>
-<body class="text-zinc-900 antialiased min-h-[100dvh] lg:h-[100dvh] flex flex-col lg:overflow-hidden">
+<body class="text-zinc-900 antialiased min-h-[100dvh] flex flex-col">
 
     <!-- ===== LOGIN OVERLAY ===== -->
     <div id="login-overlay" class="fixed inset-0 bg-zinc-950/95 z-[100] flex items-center justify-center p-4">
@@ -417,6 +428,11 @@
                 <button id="btn-open-history" class="text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors flex items-center text-[13px] whitespace-nowrap" title="Lịch sử ca bệnh">
                     Lịch sử
                 </button>
+                <button id="btn-open-community" class="hidden relative text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center gap-1.5 text-[13px] whitespace-nowrap" title="Cộng đồng ẩn danh">
+                    <i class="fas fa-comments text-xs"></i>
+                    <span>Cộng đồng</span>
+                    <span id="badge-community-desktop" class="unread-badge hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full text-[10px] font-bold flex items-center justify-center leading-none"></span>
+                </button>
                 <button id="btn-open-contribute" class="hidden text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center text-[13px] whitespace-nowrap" title="Đóng góp case mới cho hệ thống">
                     Đóng góp case
                 </button>
@@ -466,6 +482,12 @@
             <button id="btn-new-case-nav" class="bg-zinc-900 hover:bg-zinc-800 text-white px-2.5 sm:px-3 py-1.5 rounded-lg font-medium transition-colors flex items-center text-xs sm:text-[13px] whitespace-nowrap shrink-0">
                 Ca mới
             </button>
+            <div id="nav-mobile-community-wrap" class="lg:hidden shrink-0">
+                <button id="btn-open-community-mobile" type="button" class="hidden relative text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 w-8 h-8 rounded-lg items-center justify-center transition-colors" title="Cộng đồng ẩn danh" aria-label="Cộng đồng ẩn danh">
+                    <i class="fas fa-comments text-sm"></i>
+                    <span id="badge-community-mobile" class="unread-badge hidden absolute -top-1 -right-1 min-w-[17px] h-[17px] px-1 rounded-full text-[10px] font-bold flex items-center justify-center leading-none"></span>
+                </button>
+            </div>
             <button id="btn-open-settings" class="text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0" title="Cài đặt">
                 <i class="fas fa-cog text-sm"></i>
             </button>
@@ -501,6 +523,11 @@
                 <button id="mobile-btn-history" type="button" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
                     <i class="fas fa-history w-4 text-center text-zinc-500"></i>
                     <span>Lịch sử ca bệnh</span>
+                </button>
+                <button id="mobile-btn-community" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                    <i class="fas fa-comments w-4 text-center text-zinc-500"></i>
+                    <span class="flex-1">Cộng đồng ẩn danh</span>
+                    <span id="badge-community-drawer" class="unread-badge hidden min-w-[20px] h-[20px] px-1.5 rounded-full text-[10px] font-bold flex items-center justify-center leading-none"></span>
                 </button>
                 <button id="mobile-btn-contribute" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
                     <i class="fas fa-file-medical w-4 text-center text-zinc-500"></i>
@@ -554,13 +581,13 @@
     </div>
 
     <!-- Main -->
-    <main class="flex-1 lg:overflow-y-auto px-3 py-3.5 sm:p-5 md:p-6 lg:p-8 pb-10 lg:pb-8 flex flex-col lg:flex-row gap-4 sm:gap-6 max-w-[1440px] w-full mx-auto min-w-0">
+    <main class="flex-1 px-3 py-3.5 sm:p-5 md:p-6 lg:p-8 pb-12 flex flex-col lg:flex-row lg:items-start gap-4 sm:gap-6 max-w-[1440px] w-full mx-auto min-w-0">
 
         <!-- LEFT COLUMN -->
         <div class="w-full lg:w-1/2 flex flex-col gap-4 sm:gap-6 min-w-0">
 
             <!-- Welcome / Config State (Clinical Monochrome, Zero Icons/Emojis) -->
-            <div id="welcome-state" class="emr-card p-4 sm:p-6 md:p-7 flex flex-col gap-4 sm:gap-5">
+            <div id="welcome-state" class="emr-card p-4 sm:p-6 md:p-7 flex flex-col gap-4 sm:gap-5 shrink-0">
                 <div class="pb-4 border-b border-zinc-100">
                     <h2 class="font-editorial text-2xl font-semibold text-zinc-900 tracking-tight">Clinical Simulator</h2>
                     <p class="text-zinc-500 text-xs mt-1">Chọn chế độ học, chuyên khoa và độ khó để bắt đầu.</p>
@@ -659,7 +686,7 @@
             </div>
 
             <!-- Patient Record -->
-            <div id="patient-record" class="hidden flex flex-col gap-4">
+            <div id="patient-record" class="hidden flex flex-col gap-4 shrink-0">
                 <div class="flex items-center justify-between flex-wrap gap-2 pb-1">
                     <h2 class="font-editorial text-lg font-semibold text-zinc-900 tracking-tight">Hồ sơ bệnh án</h2>
                     <div class="flex items-center gap-1.5 flex-wrap justify-end">
@@ -777,7 +804,7 @@
         <!-- RIGHT COLUMN -->
         <div class="w-full lg:w-1/2 flex flex-col gap-4 sm:gap-6 min-w-0">
 
-            <section id="f-study" class="hidden emr-card p-4 sm:p-5 md:p-7 space-y-4 text-sm leading-relaxed text-zinc-800" style="overflow-wrap:anywhere">
+            <section id="f-study" class="hidden emr-card p-4 sm:p-5 md:p-7 space-y-4 text-sm leading-relaxed text-zinc-800 shrink-0" style="overflow-wrap:anywhere">
                 <div class="flex items-center justify-between gap-2">
                     <span id="f-progress" class="text-xs font-semibold text-zinc-500 uppercase tracking-wider"></span>
                     <button id="f-reset" class="underline text-xs">Học lại</button>
@@ -795,7 +822,7 @@
                 </div>
             </section>
             <!-- Doctor Workspace -->
-            <div id="doctor-workspace" class="emr-card p-4 sm:p-6 flex flex-col opacity-50 pointer-events-none transition-opacity duration-300">
+            <div id="doctor-workspace" class="emr-card p-4 sm:p-6 flex flex-col opacity-50 pointer-events-none transition-opacity duration-300 shrink-0">
                 <h3 class="font-editorial text-lg font-semibold text-zinc-900 tracking-tight mb-1">Phân tích &amp; Hướng xử lý</h3>
                 <p class="text-xs text-zinc-500 mb-3.5">Nhập chẩn đoán sơ bộ, xét nghiệm cần chỉ định, và phác đồ điều trị dự kiến.</p>
                 <textarea id="doctor-input"
@@ -824,7 +851,7 @@
             </div>
 
             <!-- Evaluation Result -->
-            <div id="evaluation-result" class="emr-card p-0 hidden flex-col overflow-hidden">
+            <div id="evaluation-result" class="emr-card p-0 hidden flex-col overflow-hidden shrink-0 scroll-mt-20">
                 <div class="bg-zinc-50/80 px-4 sm:px-5 py-3.5 border-b border-zinc-200/80 flex items-center justify-between flex-wrap gap-2">
                     <h3 class="font-editorial font-semibold text-zinc-900 text-base tracking-tight">Đánh giá lâm sàng</h3>
                     <div class="flex items-center gap-2 flex-wrap">
@@ -872,7 +899,7 @@
             </div>
 
             <!-- Follow-up Q&A -->
-            <div id="followup-section" class="hidden emr-card p-0 flex-col overflow-hidden">
+            <div id="followup-section" class="hidden emr-card p-0 flex-col overflow-hidden shrink-0">
                 <div class="bg-zinc-50/80 px-4 sm:px-5 py-3 border-b border-zinc-200/80 flex items-center justify-between">
                     <h3 class="font-editorial font-semibold text-zinc-900 text-base tracking-tight">Hỏi thêm Giáo sư</h3>
                     <span id="questions-counter" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-zinc-200/70 text-zinc-700"></span>
@@ -1090,6 +1117,81 @@
         </div>
         <!-- Click outside to close -->
         <div id="history-backdrop" class="flex-1"></div>
+    </div>
+
+    <!-- ===== COMMUNITY ANONYMOUS CHAT PANEL ===== -->
+    <div id="panel-community" class="fixed inset-0 overlay z-50 hidden flex justify-end">
+        <div id="community-backdrop" class="flex-1"></div>
+        <aside class="bg-white w-full sm:max-w-md h-[100dvh] flex flex-col shadow-2xl border-l border-zinc-200">
+            <!-- Header -->
+            <div class="px-4 py-3.5 border-b border-zinc-200/80 flex items-center justify-between gap-2 bg-white shrink-0">
+                <div class="flex items-center gap-2 min-w-0">
+                    <span id="community-live-dot" class="w-2 h-2 rounded-full bg-zinc-300 shrink-0" title="Trạng thái kết nối Realtime"></span>
+                    <h2 class="font-semibold text-zinc-900 text-sm tracking-tight truncate">Cộng đồng ẩn danh</h2>
+                </div>
+                <div class="flex items-center gap-1 shrink-0">
+                    <button id="btn-community-reset" type="button" class="hidden text-[11px] font-medium text-rose-600 hover:bg-rose-50 px-2 py-1 rounded-lg transition-colors items-center gap-1" title="Xóa toàn bộ tin nhắn và bắt đầu chu kỳ 2 ngày mới">
+                        <i class="fas fa-rotate-left text-[10px]"></i>
+                        <span>Reset</span>
+                    </button>
+                    <button id="btn-community-refresh" type="button" class="text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 w-8 h-8 rounded-lg flex items-center justify-center transition-colors" title="Tải lại tin nhắn" aria-label="Tải lại tin nhắn">
+                        <i class="fas fa-sync-alt text-xs"></i>
+                    </button>
+                    <button id="btn-close-community" type="button" class="text-zinc-400 hover:text-zinc-700 transition-colors text-xl leading-none px-1.5" aria-label="Đóng">&times;</button>
+                </div>
+            </div>
+
+            <!-- Auto-delete countdown bar -->
+            <div class="bg-zinc-50 border-b border-zinc-200/80 px-4 py-2 text-[11px] text-zinc-500 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 shrink-0">
+                <span id="community-inactivity-label" class="inline-flex items-center gap-1.5">
+                    <i class="fas fa-hourglass-half text-[10px]"></i>
+                    <span>Im ắng 5h tự xóa</span>
+                </span>
+                <span id="community-cycle-label" class="inline-flex items-center gap-1.5 font-mono">
+                    <i class="fas fa-rotate text-[10px]"></i>
+                    <span>Reset 2 ngày</span>
+                </span>
+            </div>
+
+            <!-- Nickname bar -->
+            <div class="px-4 py-2 border-b border-zinc-100 bg-white shrink-0">
+                <div id="community-nick-display" class="flex items-center justify-between gap-2 text-xs">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                        <span class="text-zinc-400">Biệt danh:</span>
+                        <span id="community-nick-label" class="font-semibold text-zinc-800 truncate"></span>
+                    </div>
+                    <button id="btn-edit-nick" type="button" class="text-[11px] font-medium text-zinc-600 hover:text-zinc-900 hover:underline underline-offset-2 shrink-0">Đổi tên</button>
+                </div>
+                <div id="community-nick-editor" class="hidden flex items-center gap-1.5">
+                    <input id="community-nick-input" type="text" maxlength="24"
+                        class="flex-1 min-w-0 px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-zinc-50/50 focus:bg-white focus:border-zinc-900 focus:outline-none"
+                        placeholder="Nhập biệt danh (2–24 ký tự)">
+                    <button id="btn-save-nick" type="button" class="px-2.5 py-1.5 bg-zinc-900 hover:bg-zinc-800 text-white rounded-lg text-xs font-medium shrink-0">Lưu</button>
+                    <button id="btn-cancel-nick" type="button" class="px-2 py-1.5 border border-zinc-200 bg-white hover:bg-zinc-50 text-zinc-600 rounded-lg text-xs font-medium shrink-0">Hủy</button>
+                </div>
+            </div>
+
+            <!-- Messages list -->
+            <div id="community-messages" class="flex-1 overflow-y-auto px-3.5 sm:px-4 py-3 space-y-2.5 bg-zinc-50/40">
+                <p class="text-center text-zinc-400 text-xs py-10">Đang tải phòng chat...</p>
+            </div>
+
+            <!-- Composer footer -->
+            <div class="p-3 border-t border-zinc-200/80 bg-white shrink-0">
+                <div class="flex items-end gap-2">
+                    <textarea id="community-input" rows="1" maxlength="500"
+                        class="flex-1 min-w-0 max-h-28 px-3 py-2.5 border border-zinc-200 rounded-xl text-sm bg-zinc-50/60 focus:bg-white focus:border-zinc-900 focus:outline-none resize-none leading-snug"
+                        placeholder="Nhắn ẩn danh..."></textarea>
+                    <button id="btn-community-send" type="button" class="bg-zinc-900 hover:bg-zinc-800 active:scale-[0.98] disabled:opacity-50 text-white rounded-xl px-3.5 py-2.5 text-sm font-medium transition-all shrink-0 flex items-center justify-center min-w-[44px] h-[42px]" aria-label="Gửi tin nhắn">
+                        <i class="fas fa-paper-plane text-xs"></i>
+                    </button>
+                </div>
+                <div class="flex items-center justify-between mt-1.5 px-0.5 text-[10px] text-zinc-400">
+                    <span>Chỉ văn bản · Ẩn danh hoàn toàn</span>
+                    <span id="community-char-count" class="font-mono">0/500</span>
+                </div>
+            </div>
+        </aside>
     </div>
 
     <!-- ===== ADMIN PANEL MODAL ===== -->
@@ -4886,6 +4988,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             dbCasesLoaded = false;
             dbCasesError = '';
             selectedDbCaseId = null;
+            teardownCommunityChat();
             $('login-email').value = '';
             $('login-password').value = '';
         }
@@ -4968,6 +5071,9 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 if (learningMode === 'database') {
                     loadDbCasesForPicker(true);
                 }
+
+                // Khởi tạo Cộng đồng ẩn danh + Realtime + huy hiệu đỏ 9+
+                initCommunityChat();
 
                 // Model settings — hiển thị cho mọi role (không cần ẩn tên model)
                 // Tên model sẽ được load vào Settings khi mở
@@ -5384,6 +5490,572 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             });
             applyTheme(document.documentElement.dataset.theme || 'claude');
         }
+
+        // =========================================================
+        // COMMUNITY ANONYMOUS CHAT (Realtime + Auto-clear 5h / 2d)
+        // =========================================================
+        const COMMUNITY_NICK_KEY = 'medsim_community_nick';
+        const COMMUNITY_SEEN_KEY = 'medsim_community_last_seen';
+        const COMMUNITY_AVATAR_COLORS = [
+            'bg-rose-100 text-rose-700',
+            'bg-amber-100 text-amber-800',
+            'bg-emerald-100 text-emerald-700',
+            'bg-sky-100 text-sky-700',
+            'bg-indigo-100 text-indigo-700',
+            'bg-violet-100 text-violet-700',
+            'bg-teal-100 text-teal-700',
+            'bg-orange-100 text-orange-700'
+        ];
+
+        let communityMessages      = [];
+        let communityMeta          = null;
+        let communitySenderHash    = '';
+        let communityUnreadCount   = 0;
+        let communityChannel       = null;
+        let communityTickInterval  = null;
+        let communityPanelOpen     = false;
+        let communitySetupError    = '';
+        let communitySending       = false;
+        let communityClearedNotice = '';
+        let communityRefreshing    = false;
+
+        function getCommunityNickname() {
+            try {
+                const saved = (localStorage.getItem(COMMUNITY_NICK_KEY) || '').trim();
+                if (saved.length >= 2 && saved.length <= 24) return saved;
+            } catch {}
+            const rand = Math.floor(100 + Math.random() * 900);
+            const fallback = `Ẩn danh #${rand}`;
+            try { localStorage.setItem(COMMUNITY_NICK_KEY, fallback); } catch {}
+            return fallback;
+        }
+
+        function setCommunityNickname(nick) {
+            const clean = String(nick || '').trim();
+            if (clean.length < 2 || clean.length > 24) return false;
+            try { localStorage.setItem(COMMUNITY_NICK_KEY, clean); } catch {}
+            const lbl = $('community-nick-label');
+            if (lbl) lbl.textContent = clean;
+            return true;
+        }
+
+        function getCommunityAvatarColor(seed) {
+            const s = String(seed || '');
+            let hash = 0;
+            for (let i = 0; i < s.length; i++) hash = ((hash << 5) - hash) + s.charCodeAt(i);
+            return COMMUNITY_AVATAR_COLORS[Math.abs(hash) % COMMUNITY_AVATAR_COLORS.length];
+        }
+
+        function formatUnreadCount(n) {
+            return n > 9 ? '9+' : String(Math.max(0, n));
+        }
+
+        function updateCommunityBadges(animate = false) {
+            const txt = formatUnreadCount(communityUnreadCount);
+            const show = communityUnreadCount > 0;
+            ['badge-community-desktop', 'badge-community-mobile', 'badge-community-drawer'].forEach(id => {
+                const el = $(id);
+                if (!el) return;
+                el.textContent = show ? txt : '';
+                el.classList.toggle('hidden', !show);
+                if (show && animate) {
+                    el.classList.remove('unread-badge-pop');
+                    void el.offsetWidth;
+                    el.classList.add('unread-badge-pop');
+                }
+            });
+        }
+
+        function getCommunityLastSeen() {
+            try { return localStorage.getItem(COMMUNITY_SEEN_KEY) || ''; } catch { return ''; }
+        }
+
+        function markCommunityRead() {
+            communityUnreadCount = 0;
+            const latest = communityMessages.length
+                ? communityMessages[communityMessages.length - 1].created_at
+                : new Date().toISOString();
+            const nowIso = new Date().toISOString();
+            const seen = (latest && latest > nowIso) ? latest : nowIso;
+            try { localStorage.setItem(COMMUNITY_SEEN_KEY, seen); } catch {}
+            updateCommunityBadges(false);
+        }
+
+        function recomputeCommunityUnread() {
+            if (communityPanelOpen) {
+                communityUnreadCount = 0;
+                updateCommunityBadges(false);
+                return;
+            }
+            const lastSeen = getCommunityLastSeen();
+            const lastSeenMs = lastSeen ? new Date(lastSeen).getTime() : 0;
+            communityUnreadCount = communityMessages.filter(m => {
+                const t = new Date(m.created_at).getTime();
+                return t > lastSeenMs && m.sender_hash !== communitySenderHash;
+            }).length;
+            updateCommunityBadges(false);
+        }
+
+        function formatDurationRemaining(targetIso) {
+            if (!targetIso) return '';
+            const diff = new Date(targetIso).getTime() - Date.now();
+            if (diff <= 0) return 'Sắp dọn...';
+            const mins = Math.ceil(diff / 60000);
+            if (mins < 1) return '< 1p';
+            const days = Math.floor(mins / 1440);
+            const hours = Math.floor((mins % 1440) / 60);
+            const remMins = mins % 60;
+            if (days > 0) return `${days}n ${hours}h`;
+            if (hours > 0) return `${hours}h ${remMins}p`;
+            return `${remMins}p`;
+        }
+
+        function updateCommunityCountdowns() {
+            const inactEl = $('community-inactivity-label');
+            const cycleEl = $('community-cycle-label');
+            if (!communityMeta) {
+                if (inactEl) inactEl.innerHTML = '<i class="fas fa-hourglass-half text-[10px]"></i><span>Im ắng 5h tự xóa</span>';
+                if (cycleEl) cycleEl.innerHTML = '<i class="fas fa-rotate text-[10px]"></i><span>Reset 2 ngày</span>';
+                return;
+            }
+
+            const now = Date.now();
+            const inactExpired = communityMeta.inactivity_reset_at && new Date(communityMeta.inactivity_reset_at).getTime() <= now;
+            const cycleExpired = communityMeta.next_cycle_reset_at && new Date(communityMeta.next_cycle_reset_at).getTime() <= now;
+
+            if (inactEl) {
+                inactEl.innerHTML = communityMeta.inactivity_reset_at
+                    ? `<i class="fas fa-hourglass-half text-[10px]"></i><span>Tự xóa sau: <strong>${formatDurationRemaining(communityMeta.inactivity_reset_at)}</strong></span>`
+                    : '<i class="fas fa-hourglass-half text-[10px]"></i><span>Im ắng 5h tự xóa</span>';
+            }
+            if (cycleEl) {
+                cycleEl.innerHTML = communityMeta.next_cycle_reset_at
+                    ? `<i class="fas fa-rotate text-[10px]"></i><span>Reset 2 ngày: còn <strong>${formatDurationRemaining(communityMeta.next_cycle_reset_at)}</strong></span>`
+                    : '<i class="fas fa-rotate text-[10px]"></i><span>Reset 2 ngày</span>';
+            }
+
+            if ((inactExpired || cycleExpired) && communityPanelOpen && !communityRefreshing && currentSession) {
+                loadCommunityMessages(true);
+            }
+        }
+
+        function formatCommunityTime(iso) {
+            try {
+                const d = new Date(iso);
+                const now = new Date();
+                const sameDay = d.toDateString() === now.toDateString();
+                return sameDay
+                    ? d.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })
+                    : d.toLocaleString('vi-VN', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+            } catch {
+                return '';
+            }
+        }
+
+        function setCommunityLiveDot(connected) {
+            const dot = $('community-live-dot');
+            if (!dot) return;
+            dot.classList.toggle('bg-emerald-500', connected);
+            dot.classList.toggle('bg-zinc-300', !connected);
+            dot.title = connected ? 'Đang kết nối Realtime' : 'Đang chờ kết nối Realtime';
+        }
+
+        function isMissingCommunityError(err) {
+            const code = err?.code || '';
+            const msg = String(err?.message || '').toLowerCase();
+            return code === '42883' || code === 'PGRST202' ||
+                isMissingTableError(err, 'community_messages') ||
+                isMissingTableError(err, 'community_meta') ||
+                msg.includes('community_cleanup_and_status') ||
+                msg.includes('community_send_message');
+        }
+
+        function renderCommunityMessages(scrollToBottom = false) {
+            const container = $('community-messages');
+            if (!container) return;
+
+            if (communitySetupError) {
+                container.innerHTML = `<div class="p-3.5 rounded-xl border border-amber-200 bg-amber-50 text-xs text-amber-800 leading-relaxed space-y-1.5">
+                    <p class="font-semibold">Chưa khởi tạo Cộng đồng trên Supabase</p>
+                    <p>${escapeHtml(communitySetupError)}</p>
+                </div>`;
+                return;
+            }
+
+            const noticeHtml = communityClearedNotice
+                ? `<div class="text-center py-1"><span class="inline-block text-[11px] px-2.5 py-1 rounded-full bg-zinc-100 text-zinc-500 border border-zinc-200/80">${escapeHtml(communityClearedNotice)}</span></div>`
+                : '';
+
+            if (!communityMessages.length) {
+                container.innerHTML = `${noticeHtml}<div class="text-center py-12 px-4 space-y-2">
+                    <i class="fas fa-comments text-2xl text-zinc-300"></i>
+                    <p class="text-xs font-medium text-zinc-500">Chưa có tin nhắn nào trong phòng.</p>
+                    <p class="text-[11px] text-zinc-400">Hãy mở lời ẩn danh! Tin nhắn tự xóa sau 5h im ắng hoặc reset mỗi 2 ngày.</p>
+                </div>`;
+                return;
+            }
+
+            const isAdmin = currentProfile?.role === 'admin';
+            const wasNearBottom = (container.scrollHeight - container.scrollTop - container.clientHeight) < 80;
+
+            container.innerHTML = noticeHtml + communityMessages.map(m => {
+                const isMine = communitySenderHash && m.sender_hash === communitySenderHash;
+                const canDelete = isMine || isAdmin;
+                const initial = escapeHtml((m.nickname || '?').trim().charAt(0).toUpperCase() || '?');
+                const avatarCls = getCommunityAvatarColor(m.sender_hash || m.nickname);
+                const delBtn = canDelete
+                    ? `<button type="button" data-comm-del="${escapeHtml(m.id)}" class="text-[10px] text-zinc-400 hover:text-rose-600 px-1 py-0.5 rounded transition-colors" title="Xóa tin nhắn"><i class="fas fa-trash-alt"></i></button>`
+                    : '';
+
+                if (isMine) {
+                    return `<div class="flex flex-col items-end gap-0.5">
+                        <div class="flex items-center gap-1.5 px-1">
+                            ${delBtn}
+                            <span class="text-[10px] text-zinc-400 font-mono">${escapeHtml(formatCommunityTime(m.created_at))}</span>
+                            <span class="text-[10px] font-semibold text-zinc-500">Bạn · ${escapeHtml(m.nickname)}</span>
+                        </div>
+                        <div class="max-w-[85%] bg-zinc-900 text-white rounded-2xl rounded-tr-sm px-3.5 py-2 text-[13px] leading-relaxed whitespace-pre-wrap break-words shadow-sm">${escapeHtml(m.content)}</div>
+                    </div>`;
+                }
+
+                return `<div class="flex items-start gap-2">
+                    <div class="w-7 h-7 rounded-full shrink-0 flex items-center justify-center text-[11px] font-bold mt-0.5 ${avatarCls}">${initial}</div>
+                    <div class="flex flex-col items-start gap-0.5 min-w-0 flex-1">
+                        <div class="flex items-center gap-1.5 flex-wrap px-0.5">
+                            <span class="text-[11px] font-semibold text-zinc-700">${escapeHtml(m.nickname)}</span>
+                            <span class="text-[10px] text-zinc-400 font-mono">${escapeHtml(formatCommunityTime(m.created_at))}</span>
+                            ${delBtn}
+                        </div>
+                        <div class="max-w-[92%] bg-white border border-zinc-200/80 text-zinc-800 rounded-2xl rounded-tl-sm px-3.5 py-2 text-[13px] leading-relaxed whitespace-pre-wrap break-words shadow-sm">${escapeHtml(m.content)}</div>
+                    </div>
+                </div>`;
+            }).join('');
+
+            container.querySelectorAll('[data-comm-del]').forEach(btn => {
+                btn.addEventListener('click', () => deleteCommunityMessage(btn.dataset.commDel));
+            });
+
+            if (scrollToBottom || wasNearBottom) {
+                container.scrollTop = container.scrollHeight;
+            }
+        }
+
+        async function loadCommunityMessages(isRefresh = false) {
+            if (!currentSession || communityRefreshing) return;
+            communityRefreshing = true;
+            try {
+                const { data: meta, error: metaErr } = await sbClient.rpc('community_cleanup_and_status');
+                if (metaErr) throw metaErr;
+
+                communitySetupError = '';
+                communityMeta = meta || null;
+                communitySenderHash = meta?.my_sender_hash || '';
+
+                if (meta?.cleared_reason === 'cycle_2d') {
+                    communityClearedNotice = 'Phòng chat vừa được reset định kỳ sau 2 ngày.';
+                } else if (meta?.cleared_reason === 'inactivity_5h') {
+                    communityClearedNotice = 'Tin nhắn cũ đã tự xóa sau 5 giờ không hoạt động.';
+                } else if (isRefresh && meta?.last_message_at) {
+                    communityClearedNotice = '';
+                }
+
+                const { data: rows, error: listErr } = await sbClient
+                    .from('community_messages')
+                    .select('id, nickname, content, sender_hash, created_at')
+                    .order('created_at', { ascending: true })
+                    .limit(200);
+                if (listErr) throw listErr;
+
+                communityMessages = Array.isArray(rows) ? rows : [];
+                updateCommunityCountdowns();
+
+                if (communityPanelOpen) {
+                    renderCommunityMessages(true);
+                    markCommunityRead();
+                } else {
+                    recomputeCommunityUnread();
+                }
+            } catch (e) {
+                console.warn('Community load error:', e);
+                communitySetupError = isMissingCommunityError(e)
+                    ? 'Admin vui lòng chạy file supabase-community-chat.sql trong Supabase SQL Editor để kích hoạt phòng chat ẩn danh.'
+                    : `Không tải được phòng chat: ${e.message || e}`;
+                if (communityPanelOpen) renderCommunityMessages(false);
+            } finally {
+                communityRefreshing = false;
+            }
+        }
+
+        async function sendCommunityMessage() {
+            if (communitySending || !currentSession) return;
+            const input = $('community-input');
+            const btn = $('btn-community-send');
+            if (!input) return;
+
+            const content = input.value.trim();
+            if (!content) { input.focus(); return; }
+            if (content.length > 500) {
+                showToast('Tin nhắn tối đa 500 ký tự.', 'bg-amber-600');
+                return;
+            }
+
+            const nickname = getCommunityNickname();
+            communitySending = true;
+            if (btn) btn.disabled = true;
+
+            try {
+                const { data: msg, error } = await sbClient.rpc('community_send_message', {
+                    p_nickname: nickname,
+                    p_content: content
+                });
+                if (error) throw error;
+
+                input.value = '';
+                input.style.height = 'auto';
+                const counter = $('community-char-count');
+                if (counter) counter.textContent = '0/500';
+                communityClearedNotice = '';
+
+                if (msg && !communityMessages.some(m => m.id === msg.id)) {
+                    communityMessages.push(msg);
+                }
+                if (msg && communityMeta) {
+                    communityMeta.last_message_at = msg.created_at;
+                    communityMeta.inactivity_reset_at = new Date(new Date(msg.created_at).getTime() + 5 * 3600 * 1000).toISOString();
+                }
+                updateCommunityCountdowns();
+                renderCommunityMessages(true);
+                markCommunityRead();
+            } catch (e) {
+                showToast(e.message || 'Không gửi được tin nhắn.', 'bg-rose-600');
+            } finally {
+                communitySending = false;
+                if (btn) btn.disabled = false;
+                input.focus();
+            }
+        }
+
+        async function deleteCommunityMessage(id) {
+            if (!id || !confirm('Xóa tin nhắn này?')) return;
+            try {
+                const { error } = await sbClient.rpc('community_delete_message', { p_message_id: id });
+                if (error) throw error;
+                communityMessages = communityMessages.filter(m => m.id !== id);
+                renderCommunityMessages(false);
+            } catch (e) {
+                showToast(e.message || 'Xóa tin nhắn thất bại.', 'bg-rose-600');
+            }
+        }
+
+        async function resetCommunityRoom() {
+            if (currentProfile?.role !== 'admin') return;
+            if (!confirm('Reset toàn bộ phòng chat? Tất cả tin nhắn hiện tại sẽ bị xóa vĩnh viễn và bắt đầu chu kỳ 2 ngày mới.')) return;
+            try {
+                const { data: meta, error } = await sbClient.rpc('community_reset_room');
+                if (error) throw error;
+                communityMessages = [];
+                communityMeta = meta || null;
+                communitySenderHash = meta?.my_sender_hash || communitySenderHash;
+                communityClearedNotice = 'Admin vừa làm mới phòng chat.';
+                updateCommunityCountdowns();
+                renderCommunityMessages(false);
+                markCommunityRead();
+                showToast('Đã reset phòng chat cộng đồng.', 'bg-emerald-600');
+            } catch (e) {
+                showToast(e.message || 'Reset phòng thất bại.', 'bg-rose-600');
+            }
+        }
+
+        function openCommunityPanel() {
+            communityPanelOpen = true;
+            $('panel-community')?.classList.remove('hidden');
+            const lbl = $('community-nick-label');
+            if (lbl) lbl.textContent = getCommunityNickname();
+            renderCommunityMessages(true);
+            markCommunityRead();
+            loadCommunityMessages(true);
+        }
+
+        function closeCommunityPanel() {
+            communityPanelOpen = false;
+            $('panel-community')?.classList.add('hidden');
+            $('community-nick-editor')?.classList.add('hidden');
+            $('community-nick-display')?.classList.remove('hidden');
+        }
+
+        function initCommunityChat() {
+            if (!currentSession) return;
+
+            $('btn-open-community')?.classList.remove('hidden');
+            $('btn-open-community')?.classList.add('flex');
+            $('btn-open-community-mobile')?.classList.remove('hidden');
+            $('btn-open-community-mobile')?.classList.add('flex');
+            $('mobile-btn-community')?.classList.remove('hidden');
+
+            const resetBtn = $('btn-community-reset');
+            if (resetBtn) {
+                const isAdmin = currentProfile?.role === 'admin';
+                resetBtn.classList.toggle('hidden', !isAdmin);
+                resetBtn.classList.toggle('inline-flex', isAdmin);
+            }
+
+            const lbl = $('community-nick-label');
+            if (lbl) lbl.textContent = getCommunityNickname();
+
+            if (communityChannel) {
+                sbClient.removeChannel(communityChannel);
+                communityChannel = null;
+            }
+            if (communityTickInterval) {
+                clearInterval(communityTickInterval);
+                communityTickInterval = null;
+            }
+
+            loadCommunityMessages(false);
+
+            communityChannel = sbClient
+                .channel('medsim-community-chat')
+                .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'community_messages' }, payload => {
+                    const msg = payload?.new;
+                    if (!msg || !msg.id) return;
+                    if (communityMessages.some(m => m.id === msg.id)) return;
+                    communityMessages.push(msg);
+                    communityClearedNotice = '';
+                    if (communityMeta) {
+                        communityMeta.last_message_at = msg.created_at;
+                        communityMeta.inactivity_reset_at = new Date(new Date(msg.created_at).getTime() + 5 * 3600 * 1000).toISOString();
+                    }
+                    updateCommunityCountdowns();
+                    if (communityPanelOpen) {
+                        renderCommunityMessages(true);
+                        markCommunityRead();
+                    } else if (msg.sender_hash !== communitySenderHash) {
+                        communityUnreadCount++;
+                        updateCommunityBadges(true);
+                    }
+                })
+                .on('postgres_changes', { event: 'DELETE', schema: 'public', table: 'community_messages' }, payload => {
+                    const id = payload?.old?.id;
+                    if (!id) return;
+                    communityMessages = communityMessages.filter(m => m.id !== id);
+                    if (communityPanelOpen) renderCommunityMessages(false);
+                    else recomputeCommunityUnread();
+                })
+                .on('postgres_changes', { event: 'UPDATE', schema: 'public', table: 'community_meta' }, payload => {
+                    const nextMeta = payload?.new;
+                    if (!nextMeta) return;
+                    const cycleChanged = communityMeta && nextMeta.cycle_started_at !== communityMeta.cycle_started_at;
+                    const autoCleared = nextMeta.last_message_at === null && communityMeta?.last_message_at;
+                    if (cycleChanged || autoCleared) {
+                        communityMessages = [];
+                        communityClearedNotice = cycleChanged
+                            ? 'Phòng chat vừa được reset chu kỳ mới.'
+                            : 'Tin nhắn cũ đã tự xóa sau 5 giờ không hoạt động.';
+                        if (!communityPanelOpen) {
+                            communityUnreadCount = 0;
+                            updateCommunityBadges(false);
+                        }
+                        loadCommunityMessages(false);
+                    } else {
+                        communityMeta = {
+                            ...(communityMeta || {}),
+                            last_message_at: nextMeta.last_message_at,
+                            inactivity_reset_at: nextMeta.last_message_at
+                                ? new Date(new Date(nextMeta.last_message_at).getTime() + 5 * 3600 * 1000).toISOString()
+                                : null
+                        };
+                        updateCommunityCountdowns();
+                    }
+                })
+                .subscribe(status => {
+                    setCommunityLiveDot(status === 'SUBSCRIBED');
+                });
+
+            communityTickInterval = setInterval(updateCommunityCountdowns, 30000);
+        }
+
+        function teardownCommunityChat() {
+            closeCommunityPanel();
+            if (communityChannel) {
+                try { sbClient.removeChannel(communityChannel); } catch {}
+                communityChannel = null;
+            }
+            if (communityTickInterval) {
+                clearInterval(communityTickInterval);
+                communityTickInterval = null;
+            }
+            setCommunityLiveDot(false);
+            communityMessages = [];
+            communityMeta = null;
+            communitySenderHash = '';
+            communityUnreadCount = 0;
+            communitySetupError = '';
+            communityClearedNotice = '';
+            updateCommunityBadges(false);
+
+            $('btn-open-community')?.classList.add('hidden');
+            $('btn-open-community')?.classList.remove('flex');
+            $('btn-open-community-mobile')?.classList.add('hidden');
+            $('btn-open-community-mobile')?.classList.remove('flex');
+            $('mobile-btn-community')?.classList.add('hidden');
+            $('btn-community-reset')?.classList.add('hidden');
+            $('btn-community-reset')?.classList.remove('inline-flex');
+        }
+
+        // Community UI events
+        $('btn-open-community')?.addEventListener('click', openCommunityPanel);
+        $('btn-open-community-mobile')?.addEventListener('click', openCommunityPanel);
+        $('mobile-btn-community')?.addEventListener('click', () => { closeMobileNav(); openCommunityPanel(); });
+        $('btn-close-community')?.addEventListener('click', closeCommunityPanel);
+        $('community-backdrop')?.addEventListener('click', closeCommunityPanel);
+        $('btn-community-refresh')?.addEventListener('click', () => loadCommunityMessages(true));
+        $('btn-community-reset')?.addEventListener('click', resetCommunityRoom);
+        $('btn-community-send')?.addEventListener('click', sendCommunityMessage);
+
+        $('community-input')?.addEventListener('input', e => {
+            const ta = e.target;
+            ta.style.height = 'auto';
+            ta.style.height = Math.min(ta.scrollHeight, 112) + 'px';
+            const counter = $('community-char-count');
+            if (counter) counter.textContent = `${ta.value.length}/500`;
+        });
+        $('community-input')?.addEventListener('keydown', e => {
+            if (e.key === 'Enter' && !e.shiftKey && window.innerWidth >= 640) {
+                e.preventDefault();
+                sendCommunityMessage();
+            }
+        });
+
+        $('btn-edit-nick')?.addEventListener('click', () => {
+            const inp = $('community-nick-input');
+            if (inp) inp.value = getCommunityNickname();
+            $('community-nick-display')?.classList.add('hidden');
+            $('community-nick-editor')?.classList.remove('hidden');
+            inp?.focus();
+            inp?.select();
+        });
+        $('btn-cancel-nick')?.addEventListener('click', () => {
+            $('community-nick-editor')?.classList.add('hidden');
+            $('community-nick-display')?.classList.remove('hidden');
+        });
+        $('btn-save-nick')?.addEventListener('click', () => {
+            const inp = $('community-nick-input');
+            if (!setCommunityNickname(inp?.value || '')) {
+                showToast('Biệt danh phải từ 2 đến 24 ký tự.', 'bg-amber-600');
+                return;
+            }
+            $('community-nick-editor')?.classList.add('hidden');
+            $('community-nick-display')?.classList.remove('hidden');
+            showToast('Đã đổi biệt danh ẩn danh.', 'bg-emerald-600');
+        });
+        $('community-nick-input')?.addEventListener('keydown', e => {
+            if (e.key === 'Enter') { e.preventDefault(); $('btn-save-nick')?.click(); }
+            if (e.key === 'Escape') { e.stopPropagation(); $('btn-cancel-nick')?.click(); }
+        });
+
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && communityPanelOpen) closeCommunityPanel();
+        });
 
         // =========================================================
         // INIT
