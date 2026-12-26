@@ -7,6 +7,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="assets/reference-helper.js"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <script>
         (function () {
@@ -817,6 +818,253 @@
                 font-size: 16px !important;
             }
         }
+
+        /* ═══ SUBJECT TEST BANK (BỘ TEST MÔN HỌC) ═══ */
+        .st-subject-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 12px;
+            text-align: left;
+            width: 100%;
+            cursor: pointer;
+            transition: border-color 0.14s ease, background-color 0.14s ease, box-shadow 0.14s ease;
+        }
+        .st-subject-card:hover {
+            border-color: var(--border-strong);
+            background: var(--bg-subtle);
+        }
+        .st-subject-card.is-selected {
+            background: var(--accent-soft);
+            border-color: var(--accent-border);
+            box-shadow: 0 0 0 1px var(--accent-ring);
+        }
+        .st-option {
+            width: 100%;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 11px 13px;
+            border-radius: 12px;
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-surface);
+            color: var(--text-primary);
+            text-align: left;
+            font-size: 13.5px;
+            line-height: 1.5;
+            cursor: pointer;
+            transition: border-color 0.14s ease, background-color 0.14s ease, box-shadow 0.14s ease;
+        }
+        .st-option:hover:not(:disabled) {
+            border-color: var(--border-strong);
+            background: var(--bg-subtle);
+        }
+        .st-option:disabled {
+            cursor: default;
+        }
+        .st-option-key {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            border: 1px solid var(--border-strong);
+            background: var(--bg-subtle);
+            color: var(--text-secondary);
+            font-size: 11.5px;
+            font-weight: 600;
+            font-family: 'JetBrains Mono', monospace;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        .st-option-selected {
+            border-color: var(--accent) !important;
+            background: var(--accent-soft) !important;
+            box-shadow: 0 0 0 1px var(--accent-ring);
+        }
+        .st-option-selected .st-option-key {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+        }
+        .st-option-correct {
+            border-color: #10b981 !important;
+            background: rgba(16, 185, 129, 0.12) !important;
+        }
+        .st-option-correct .st-option-key {
+            background: #10b981;
+            border-color: #10b981;
+            color: #ffffff;
+        }
+        .st-option-wrong {
+            border-color: #f43f5e !important;
+            background: rgba(244, 63, 94, 0.10) !important;
+        }
+        .st-option-wrong .st-option-key {
+            background: #f43f5e;
+            border-color: #f43f5e;
+            color: #ffffff;
+        }
+        .st-nav-pill {
+            min-width: 30px;
+            height: 30px;
+            padding: 0 6px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-surface);
+            color: var(--text-secondary);
+            font-size: 11.5px;
+            font-weight: 600;
+            font-family: 'JetBrains Mono', monospace;
+            cursor: pointer;
+            transition: all 0.12s ease;
+        }
+        .st-nav-pill:hover {
+            border-color: var(--border-strong);
+            color: var(--text-primary);
+        }
+        .st-nav-pill.is-answered {
+            background: var(--accent-soft);
+            border-color: var(--accent-border);
+            color: var(--accent);
+        }
+        .st-nav-pill.is-correct {
+            background: rgba(16, 185, 129, 0.16);
+            border-color: rgba(16, 185, 129, 0.45);
+            color: #047857;
+        }
+        html[data-theme="dark"] .st-nav-pill.is-correct {
+            color: #6ee7b7;
+        }
+        .st-nav-pill.is-wrong {
+            background: rgba(244, 63, 94, 0.14);
+            border-color: rgba(244, 63, 94, 0.42);
+            color: #be123c;
+        }
+        html[data-theme="dark"] .st-nav-pill.is-wrong {
+            color: #fda4af;
+        }
+        .st-nav-pill.is-current {
+            box-shadow: 0 0 0 2px var(--accent);
+            border-color: var(--accent);
+        }
+        .st-progress-track {
+            height: 6px;
+            border-radius: 999px;
+            background: var(--bg-muted);
+            overflow: hidden;
+        }
+        .st-progress-fill {
+            height: 100%;
+            border-radius: 999px;
+            background: var(--accent);
+            transition: width 0.25s ease;
+        }
+        /* ═══ REFERENCE SUMMARY TABLE MODAL (medsimproM S2.3) ═══ */
+        #modal-ref-table .ref-dialog {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+        }
+        #modal-ref-table .ref-header {
+            background: var(--bg-surface);
+            border-bottom: 1px solid var(--border-color);
+        }
+        #modal-ref-table .ref-controls {
+            background: var(--bg-subtle);
+            border-bottom: 1px solid var(--border-color);
+        }
+        #modal-ref-table .ref-table-wrap {
+            border: 1px solid var(--border-color);
+            background: var(--bg-surface);
+        }
+        #modal-ref-table table.ref-tbl {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            font-variant-numeric: tabular-nums;
+        }
+        #modal-ref-table table.ref-tbl th {
+            background: var(--bg-muted);
+            color: var(--text-primary);
+            font-weight: 600;
+            text-align: left;
+            padding: 9px 12px;
+            border-bottom: 1px solid var(--border-strong);
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+        #modal-ref-table table.ref-tbl td {
+            padding: 9px 12px;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+            color: var(--text-primary);
+        }
+        #modal-ref-table table.ref-tbl tbody tr:hover td {
+            background: var(--bg-subtle);
+        }
+        #modal-ref-table table.ref-tbl a,
+        #modal-ref-table details a {
+            color: var(--accent);
+            font-weight: 500;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        #modal-ref-table table.ref-tbl a:hover,
+        #modal-ref-table details a:hover {
+            color: var(--accent-hover);
+        }
+        #modal-ref-table .ref-tag {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 600;
+            padding: 1px 6px;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            margin-top: 2px;
+        }
+        #modal-ref-table .ref-tag-ok { background: rgba(16,185,129,0.12); color: #047857; border-color: rgba(16,185,129,0.32); }
+        #modal-ref-table .ref-tag-warn { background: rgba(245,158,11,0.14); color: #b45309; border-color: rgba(245,158,11,0.36); }
+        #modal-ref-table .ref-tag-info { background: rgba(59,130,246,0.12); color: #1d4ed8; border-color: rgba(59,130,246,0.3); }
+        #modal-ref-table .ref-tag-danger { background: rgba(244,63,94,0.14); color: #be123c; border-color: rgba(244,63,94,0.35); }
+        #modal-ref-table .ref-tag-muted, #modal-ref-table .ref-tag-neutral { background: var(--bg-muted); color: var(--text-secondary); }
+        html[data-theme="dark"] #modal-ref-table .ref-tag-ok { color: #6ee7b7; }
+        html[data-theme="dark"] #modal-ref-table .ref-tag-warn { color: #fcd34d; }
+        html[data-theme="dark"] #modal-ref-table .ref-tag-info { color: #93c5fd; }
+        html[data-theme="dark"] #modal-ref-table .ref-tag-danger { color: #fda4af; }
+        #modal-ref-table details.ref-details {
+            border: 1px solid var(--border-color);
+            background: var(--bg-surface);
+            border-radius: 12px;
+            padding: 10px 14px;
+        }
+        #modal-ref-table details.ref-details summary {
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 13px;
+            color: var(--text-primary);
+            user-select: none;
+        }
+        #modal-ref-table .ref-info-bar {
+            background: var(--accent-soft);
+            border: 1px solid var(--accent-border);
+            color: var(--text-primary);
+        }
+        @media (max-width: 720px) {
+            #modal-ref-table table.ref-tbl.ref-main-tbl thead { display: none; }
+            #modal-ref-table table.ref-tbl.ref-main-tbl tr {
+                display: block;
+                padding: 10px 12px;
+                border-bottom: 1px solid var(--border-strong);
+            }
+            #modal-ref-table table.ref-tbl.ref-main-tbl td {
+                display: block;
+                border: 0;
+                padding: 2px 0;
+            }
+        }
     </style>
 </head>
 <body class="text-zinc-900 antialiased min-h-[100dvh] flex flex-col">
@@ -878,6 +1126,10 @@
                 <button id="btn-open-history" class="text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors flex items-center text-[13px] whitespace-nowrap" title="Lịch sử ca bệnh">
                     Lịch sử
                 </button>
+                <button id="btn-open-ref-table" type="button" class="text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors flex items-center gap-1.5 text-[13px] whitespace-nowrap" title="Bảng tổng hợp khoảng tham chiếu Huyết học S2.3">
+                    <i class="fas fa-table-list text-xs"></i>
+                    <span>Bảng tổng hợp</span>
+                </button>
                 <button id="btn-open-community" class="hidden relative text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center gap-1.5 text-[13px] whitespace-nowrap" title="Cộng đồng ẩn danh">
                     <i class="fas fa-comments text-xs"></i>
                     <span>Cộng đồng</span>
@@ -888,6 +1140,9 @@
                 </button>
                 <button id="btn-open-case-bank" class="hidden text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center text-[13px] whitespace-nowrap" title="Quản lý kho case và duyệt đóng góp">
                     Kho Case
+                </button>
+                <button id="btn-open-test-bank" class="hidden text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 px-2.5 py-1.5 rounded-lg font-medium transition-colors items-center text-[13px] whitespace-nowrap" title="Quản lý ngân hàng Bộ test môn học">
+                    Kho Test
                 </button>
                 <span class="w-px h-4 bg-zinc-200 mx-0.5"></span>
                 <!-- Theme switcher dropdown -->
@@ -974,6 +1229,10 @@
                     <i class="fas fa-history w-4 text-center text-zinc-500"></i>
                     <span>Lịch sử ca bệnh</span>
                 </button>
+                <button id="mobile-btn-ref-table" type="button" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                    <i class="fas fa-table-list w-4 text-center text-zinc-500"></i>
+                    <span>Bảng tổng hợp tham chiếu</span>
+                </button>
                 <button id="mobile-btn-community" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
                     <i class="fas fa-comments w-4 text-center text-zinc-500"></i>
                     <span class="flex-1">Cộng đồng ẩn danh</span>
@@ -986,6 +1245,10 @@
                 <button id="mobile-btn-case-bank" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
                     <i class="fas fa-database w-4 text-center text-zinc-500"></i>
                     <span>Kho Case</span>
+                </button>
+                <button id="mobile-btn-test-bank" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
+                    <i class="fas fa-list-check w-4 text-center text-zinc-500"></i>
+                    <span>Kho Test</span>
                 </button>
                 <button id="mobile-btn-admin" type="button" class="hidden w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-zinc-800 hover:bg-zinc-100 transition-colors text-left">
                     <i class="fas fa-users-cog w-4 text-center text-zinc-500"></i>
@@ -1046,7 +1309,7 @@
                 <!-- 1. Chế độ học -->
                 <div>
                     <p class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider mb-2">Chế độ học</p>
-                    <div class="bg-zinc-100 p-1 rounded-xl grid grid-cols-3 gap-1" id="learning-mode-grid"></div>
+                    <div class="bg-zinc-100 p-1 rounded-xl grid grid-cols-2 sm:grid-cols-4 gap-1" id="learning-mode-grid"></div>
                     <div id="learning-mode-desc" class="mt-2.5 px-3.5 py-2.5 bg-zinc-50 border border-zinc-200/80 rounded-xl text-xs text-zinc-600 leading-relaxed min-h-[38px]"></div>
                 </div>
 
@@ -1085,6 +1348,111 @@
                         </div>
                         <button id="f-refresh" class="text-xs underline">Tải lại kho ca</button>
                     </div>
+                </section>
+
+                <!-- Bộ test môn học (Left Config) -->
+                <section id="subject-test-config" class="hidden space-y-4 text-sm text-zinc-800">
+                    <!-- Quota card -->
+                    <div id="st-quota-card" class="rounded-xl border border-zinc-200 bg-zinc-50/80 p-3.5 space-y-2">
+                        <div class="flex items-center justify-between gap-2 flex-wrap">
+                            <div class="flex items-center gap-2">
+                                <span id="st-role-pill" class="text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-md bg-zinc-200 text-zinc-800">—</span>
+                                <span id="st-quota-label" class="text-xs font-semibold text-zinc-800">Đang kiểm tra hạn mức...</span>
+                            </div>
+                            <span id="st-quota-reset" class="text-[11px] text-zinc-500"></span>
+                        </div>
+                        <div id="st-quota-bar-wrap" class="hidden space-y-1">
+                            <div class="st-progress-track">
+                                <div id="st-quota-bar" class="st-progress-fill" style="width:0%"></div>
+                            </div>
+                            <p id="st-quota-sub" class="text-[11px] text-zinc-500"></p>
+                        </div>
+                    </div>
+
+                    <!-- Subject picker -->
+                    <div class="space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <p class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider">Chọn môn học</p>
+                            <div class="flex items-center gap-3 text-xs">
+                                <button id="st-btn-refresh" type="button" class="text-zinc-600 hover:text-zinc-900 hover:underline underline-offset-2 font-medium transition-colors">Tải lại</button>
+                                <button id="st-btn-manage-bank" type="button" class="hidden text-zinc-600 hover:text-zinc-900 hover:underline underline-offset-2 font-medium transition-colors">Quản lý kho test</button>
+                            </div>
+                        </div>
+                        <div id="st-subject-list" class="space-y-2 max-h-64 overflow-y-auto pr-0.5">
+                            <p class="text-xs text-zinc-400 py-4 text-center">Đang tải danh sách môn học...</p>
+                        </div>
+                    </div>
+
+                    <!-- Session options (visible when a subject is selected) -->
+                    <div id="st-options-panel" class="hidden pt-3 border-t border-zinc-100 space-y-3">
+                        <div class="flex items-center justify-between gap-2">
+                            <p class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider">Thiết lập bài test</p>
+                            <span id="st-selected-subject-badge" class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-700 truncate max-w-[190px]"></span>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-2">
+                            <button id="st-mode-practice" type="button" class="rounded-xl border border-zinc-900 bg-zinc-900 text-white py-2 px-3 text-xs font-semibold transition-all" aria-pressed="true">Luyện tập (chấm ngay)</button>
+                            <button id="st-mode-exam" type="button" class="rounded-xl border border-zinc-200 bg-white text-zinc-700 py-2 px-3 text-xs font-semibold transition-all" aria-pressed="false">Thi thử (nộp bài)</button>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <div>
+                                <label for="st-filter-chapter" class="block text-[11px] font-medium text-zinc-500 mb-1">Chương / Bài</label>
+                                <select id="st-filter-chapter" class="w-full px-2.5 py-2 border border-zinc-200 rounded-xl text-xs bg-white focus:outline-none">
+                                    <option value="all">Tất cả chương</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="st-filter-year" class="block text-[11px] font-medium text-zinc-500 mb-1">Năm đề thi</label>
+                                <select id="st-filter-year" class="w-full px-2.5 py-2 border border-zinc-200 rounded-xl text-xs bg-white focus:outline-none">
+                                    <option value="all">Tất cả năm</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="st-filter-diff" class="block text-[11px] font-medium text-zinc-500 mb-1">Độ khó</label>
+                                <select id="st-filter-diff" class="w-full px-2.5 py-2 border border-zinc-200 rounded-xl text-xs bg-white focus:outline-none">
+                                    <option value="all">Tất cả độ khó</option>
+                                    <option value="basic">Cơ bản</option>
+                                    <option value="medium">Trung bình</option>
+                                    <option value="expert">Chuyên gia</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="st-count" class="block text-[11px] font-medium text-zinc-500 mb-1">Số câu mỗi lượt</label>
+                                <select id="st-count" class="w-full px-2.5 py-2 border border-zinc-200 rounded-xl text-xs bg-white focus:outline-none">
+                                    <option value="10">10 câu</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div id="st-unlimited-filters" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <div>
+                                <label for="st-filter-status" class="block text-[11px] font-medium text-zinc-500 mb-1">Bộ lọc câu</label>
+                                <select id="st-filter-status" class="w-full px-2.5 py-2 border border-zinc-200 rounded-xl text-xs bg-white focus:outline-none">
+                                    <option value="all">Tất cả câu</option>
+                                    <option value="unseen">Chưa làm bao giờ</option>
+                                    <option value="wrong">Từng làm sai</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="st-order-mode" class="block text-[11px] font-medium text-zinc-500 mb-1">Thứ tự câu</label>
+                                <select id="st-order-mode" class="w-full px-2.5 py-2 border border-zinc-200 rounded-xl text-xs bg-white focus:outline-none">
+                                    <option value="random">Xáo trộn ngẫu nhiên</option>
+                                    <option value="sequential">Theo thứ tự mã câu</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button id="st-btn-start" type="button" class="w-full bg-zinc-900 hover:bg-zinc-800 active:scale-[0.99] text-white py-3 rounded-xl font-medium text-sm transition-all flex items-center justify-center gap-2">
+                            <span id="st-start-text">Bắt đầu làm bài</span>
+                            <div id="st-start-spinner" class="spinner hidden"></div>
+                        </button>
+                    </div>
+
+                    <button id="st-btn-review-today" type="button" class="hidden w-full border border-zinc-200 bg-white hover:bg-zinc-50 text-zinc-700 py-2.5 rounded-xl text-xs font-medium transition-colors">
+                        Ôn lại các câu đã mở hôm nay
+                    </button>
+                    <p id="st-config-status" class="text-xs text-zinc-500 empty:hidden" role="status"></p>
                 </section>
                 <!-- 2. Chuyên khoa -->
                 <div>
@@ -1219,9 +1587,15 @@
                     <div>
                         <h4 class="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider flex items-center flex-wrap gap-2">
                             <span>Cận lâm sàng cơ bản có sẵn</span>
-                            <button id="btn-toggle-labs" class="hidden items-center gap-1 ml-auto text-[11px] px-2.5 py-1 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 transition-colors font-medium normal-case tracking-normal">
-                                <span>Ẩn giá trị tiêu chuẩn</span>
-                            </button>
+                            <span class="ml-auto flex items-center gap-1.5 flex-wrap">
+                                <button id="btn-case-open-ref" type="button" class="inline-flex items-center gap-1 text-[11px] px-2.5 py-1 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 transition-colors font-medium normal-case tracking-normal" title="Mở Bảng tổng hợp theo tuổi/giới bệnh nhân này">
+                                    <i class="fas fa-table-list text-[10px]"></i>
+                                    <span>Tra cứu tham chiếu</span>
+                                </button>
+                                <button id="btn-toggle-labs" class="hidden items-center gap-1 text-[11px] px-2.5 py-1 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 transition-colors font-medium normal-case tracking-normal">
+                                    <span>Ẩn giá trị tiêu chuẩn</span>
+                                </button>
+                            </span>
                         </h4>
                         <div class="flex items-center gap-2 mt-2 mb-1">
                             <span id="labs-badge" class="hidden text-[10px] px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-semibold"></span>
@@ -1268,6 +1642,102 @@
                         <button id="f-send" class="flex-1 bg-zinc-900 text-white rounded-xl p-3">Nộp câu trả lời</button>
                         <button id="f-ask" class="border rounded-xl p-3">Hỏi thêm</button>
                         <button id="f-pass" class="border rounded-xl p-3">Xem giải thích</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bộ test môn học (Right Workspace) -->
+            <section id="st-workspace" class="hidden emr-card p-4 sm:p-5 md:p-6 space-y-4 text-sm text-zinc-800 shrink-0" style="overflow-wrap:anywhere">
+                <!-- Idle State -->
+                <div id="st-idle-view" class="py-8 sm:py-12 px-2 text-center space-y-3">
+                    <div class="w-12 h-12 rounded-2xl bg-zinc-100 border border-zinc-200 mx-auto flex items-center justify-center text-zinc-500">
+                        <i class="fas fa-list-check text-lg"></i>
+                    </div>
+                    <h2 id="st-idle-title" class="font-editorial text-xl font-semibold text-zinc-900">Bộ test môn học</h2>
+                    <p id="st-idle-desc" class="text-xs text-zinc-500 max-w-md mx-auto leading-relaxed">
+                        Chọn một môn học ở cột bên trái để bắt đầu luyện trắc nghiệm hoặc thi thử. Dữ liệu đề và đáp án được bảo vệ hoàn toàn ở phía máy chủ.
+                    </p>
+                    <div id="st-idle-stats" class="hidden max-w-sm mx-auto grid grid-cols-3 gap-2 pt-2">
+                        <div class="rounded-xl border border-zinc-200 bg-zinc-50 p-2.5">
+                            <div id="st-stat-total" class="font-mono text-base font-bold text-zinc-900">0</div>
+                            <div class="text-[10px] text-zinc-500 mt-0.5">Tổng số câu</div>
+                        </div>
+                        <div class="rounded-xl border border-zinc-200 bg-zinc-50 p-2.5">
+                            <div id="st-stat-attempted" class="font-mono text-base font-bold text-zinc-900">0</div>
+                            <div class="text-[10px] text-zinc-500 mt-0.5">Đã làm</div>
+                        </div>
+                        <div class="rounded-xl border border-zinc-200 bg-zinc-50 p-2.5">
+                            <div id="st-stat-accuracy" class="font-mono text-base font-bold text-zinc-900">—</div>
+                            <div class="text-[10px] text-zinc-500 mt-0.5">Tỷ lệ đúng</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Test Runner -->
+                <div id="st-runner-view" class="hidden space-y-4">
+                    <div class="flex items-center justify-between gap-2 pb-3 border-b border-zinc-100 flex-wrap">
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <span id="st-runner-subject" class="font-editorial font-semibold text-base text-zinc-900 truncate"></span>
+                                <span id="st-runner-mode-badge" class="text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-600"></span>
+                            </div>
+                            <p id="st-runner-progress" class="text-[11px] text-zinc-500 font-mono mt-0.5"></p>
+                        </div>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <span id="st-timer" class="text-xs font-mono font-medium bg-zinc-100 border border-zinc-200 text-zinc-700 px-2.5 py-1 rounded-lg">00:00</span>
+                            <button id="st-btn-exit" type="button" class="text-xs px-2.5 py-1 rounded-lg border border-zinc-200 bg-white hover:bg-zinc-100 text-zinc-600 font-medium transition-colors">Thoát</button>
+                        </div>
+                    </div>
+
+                    <!-- Result Banner -->
+                    <div id="st-result-banner" class="hidden rounded-xl border border-zinc-200 bg-zinc-50 p-3.5 flex flex-wrap items-center justify-between gap-3">
+                        <div class="space-y-0.5">
+                            <div id="st-result-score" class="text-sm font-semibold text-zinc-900"></div>
+                            <div id="st-result-detail" class="text-xs text-zinc-500"></div>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <button id="st-filter-all-res" type="button" class="text-[11px] px-2.5 py-1 rounded-lg border border-zinc-900 bg-zinc-900 text-white font-medium">Tất cả</button>
+                            <button id="st-filter-wrong-res" type="button" class="text-[11px] px-2.5 py-1 rounded-lg border border-zinc-200 bg-white text-zinc-700 font-medium">Chỉ câu sai</button>
+                        </div>
+                    </div>
+
+                    <!-- Question Navigator -->
+                    <div id="st-nav-strip" class="flex flex-wrap gap-1.5"></div>
+
+                    <!-- Question Card -->
+                    <div id="st-q-card" class="rounded-2xl border border-zinc-200 bg-white p-4 sm:p-5 space-y-4">
+                        <div class="flex flex-wrap items-center gap-1.5 text-[10px]">
+                            <span id="st-q-code" class="hidden font-mono font-semibold px-2 py-0.5 rounded-md bg-zinc-100 border border-zinc-200 text-zinc-700"></span>
+                            <span id="st-q-chapter" class="hidden px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-600 border border-zinc-200"></span>
+                            <span id="st-q-year" class="hidden font-mono px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-600 border border-zinc-200"></span>
+                            <span id="st-q-diff" class="hidden font-semibold px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-600 border border-zinc-200"></span>
+                            <span id="st-q-type-hint" class="ml-auto font-medium text-zinc-500"></span>
+                        </div>
+
+                        <div id="st-q-stem" class="markdown-body text-sm text-zinc-900 leading-relaxed font-medium"></div>
+
+                        <div id="st-q-options" class="space-y-2"></div>
+
+                        <!-- Feedback & Explanation -->
+                        <div id="st-q-feedback" class="hidden rounded-xl border p-3.5 space-y-2 text-xs leading-relaxed">
+                            <div id="st-fb-head" class="font-semibold text-sm flex items-center justify-between gap-2 flex-wrap"></div>
+                            <div id="st-fb-explanation" class="markdown-body text-xs text-zinc-700"></div>
+                            <p id="st-fb-source" class="hidden text-[11px] text-zinc-500 pt-2 border-t border-zinc-200/70 italic"></p>
+                        </div>
+                    </div>
+
+                    <!-- Runner Footer Controls -->
+                    <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                        <button id="st-btn-prev" type="button" class="px-3.5 py-2 rounded-xl border border-zinc-200 bg-white hover:bg-zinc-100 text-xs font-medium text-zinc-700 disabled:opacity-40 transition-colors">← Câu trước</button>
+                        <div class="flex items-center gap-2">
+                            <button id="st-btn-check" type="button" class="hidden px-4 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-semibold transition-colors disabled:opacity-45 flex items-center gap-1.5">
+                                <span>Kiểm tra đáp án</span>
+                            </button>
+                            <button id="st-btn-submit-exam" type="button" class="hidden px-4 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-semibold transition-colors disabled:opacity-45">
+                                Nộp bài thi
+                            </button>
+                            <button id="st-btn-next" type="button" class="px-3.5 py-2 rounded-xl border border-zinc-200 bg-white hover:bg-zinc-100 text-xs font-medium text-zinc-700 disabled:opacity-40 transition-colors">Câu sau →</button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -1379,6 +1849,115 @@
     </main>
 
     <!-- ===== SETTINGS MODAL ===== -->
+    <div id="modal-ref-table" class="fixed inset-0 overlay z-[55] hidden flex items-center justify-center p-2 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="ref-modal-title">
+        <div class="ref-dialog rounded-2xl shadow-2xl w-full max-w-6xl h-[92dvh] max-h-[92dvh] flex flex-col overflow-hidden">
+            <div class="ref-header px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3 shrink-0">
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <h3 id="ref-modal-title" class="font-editorial font-semibold text-lg sm:text-xl tracking-tight text-zinc-900">Bảng tổng hợp khoảng tham chiếu</h3>
+                        <span id="ref-version-badge" class="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-zinc-100 text-zinc-700 border border-zinc-200">Huyết học S2.3 · v1.0.0</span>
+                    </div>
+                    <p class="text-[11px] text-zinc-500 mt-0.5">Dữ liệu học tập cho ca giả định — không dùng cho quyết định lâm sàng.</p>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <button id="ref-apply-case" type="button" class="hidden text-xs font-medium px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-700 hover:bg-zinc-100 transition-colors whitespace-nowrap">
+                        <i class="fas fa-user-check mr-1 text-[10px]"></i>Áp dụng ca hiện tại
+                    </button>
+                    <button id="btn-close-ref-table" type="button" class="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 text-xl leading-none" aria-label="Đóng bảng tổng hợp">&times;</button>
+                </div>
+            </div>
+
+            <div class="ref-controls px-4 sm:px-6 py-3 space-y-2.5 shrink-0">
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2">
+                    <label class="col-span-2 sm:col-span-1 block">
+                        <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 mb-1">Nhóm xét nghiệm</span>
+                        <select id="ref-panel" class="w-full px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs text-zinc-800"></select>
+                    </label>
+                    <label class="block">
+                        <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 mb-1">Ngày sinh</span>
+                        <input id="ref-birth" type="date" value="2000-01-15" class="w-full px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs text-zinc-800">
+                    </label>
+                    <label class="block">
+                        <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 mb-1">Ngày lấy mẫu</span>
+                        <input id="ref-at" type="date" value="2025-10-15" class="w-full px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs text-zinc-800">
+                    </label>
+                    <label class="block">
+                        <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 mb-1">Giới</span>
+                        <select id="ref-sex" class="w-full px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs text-zinc-800">
+                            <option value="M">Nam</option>
+                            <option value="F">Nữ</option>
+                            <option value="*">Chưa rõ</option>
+                        </select>
+                    </label>
+                    <label class="block">
+                        <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 mb-1">Hiển thị</span>
+                        <select id="ref-mode" class="w-full px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs text-zinc-800">
+                            <option value="case">Theo hồ sơ</option>
+                            <option value="all">Mọi nguồn, mọi tuổi</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <div class="relative flex-1 min-w-[200px]">
+                        <i class="fas fa-search absolute left-2.5 top-1/2 -translate-y-1/2 text-zinc-400 text-[11px]"></i>
+                        <input id="ref-q" type="search" placeholder="Tìm theo tên hoặc mã như HGB, MCV, MONO, tiểu cầu, ferritin..." class="w-full pl-8 pr-3 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs text-zinc-800">
+                    </div>
+                    <button id="ref-preset-child" type="button" class="px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white hover:bg-zinc-100 text-[11px] font-medium text-zinc-700 transition-colors">Bé trai 9 tháng</button>
+                    <button id="ref-preset-woman" type="button" class="px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white hover:bg-zinc-100 text-[11px] font-medium text-zinc-700 transition-colors">Nữ 25 tuổi</button>
+                    <button id="ref-preset-man" type="button" class="px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white hover:bg-zinc-100 text-[11px] font-medium text-zinc-700 transition-colors">Nam 25 tuổi</button>
+                    <button id="ref-preset-reset" type="button" class="px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white hover:bg-zinc-100 text-[11px] font-medium text-zinc-700 transition-colors">Đặt lại</button>
+                </div>
+            </div>
+
+            <div class="flex-1 overflow-y-auto px-4 sm:px-6 py-3 space-y-3">
+                <div id="ref-load-error" class="hidden p-3.5 rounded-xl border border-rose-200 bg-rose-50 text-rose-700 text-xs"></div>
+
+                <details id="ref-checker-details" class="ref-details">
+                    <summary><i class="fas fa-vial-circle-check mr-1.5 text-xs text-zinc-500"></i>Kiểm tra nhanh 1 chỉ số theo hồ sơ (grade)</summary>
+                    <div class="mt-2.5 flex flex-wrap items-end gap-2">
+                        <label class="flex-1 min-w-[200px]">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 mb-1">Chỉ số</span>
+                            <select id="ref-check-test" class="w-full px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs text-zinc-800"></select>
+                        </label>
+                        <label class="w-32">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 mb-1">Giá trị</span>
+                            <input id="ref-check-val" type="number" step="any" min="0" placeholder="VD: 98" class="w-full px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs font-mono text-zinc-800">
+                        </label>
+                        <div class="w-24">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 mb-1">Đơn vị</span>
+                            <div id="ref-check-unit" class="px-2.5 py-1.5 rounded-lg border border-zinc-200 bg-zinc-50 text-xs font-mono text-zinc-700 truncate">—</div>
+                        </div>
+                        <div id="ref-check-output" class="flex-1 min-w-[220px] px-3 py-1.5 rounded-lg border border-zinc-200 bg-zinc-50 text-xs text-zinc-700">
+                            Nhập giá trị để đối chiếu với hồ sơ hiện tại.
+                        </div>
+                    </div>
+                </details>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <div id="ref-stats" class="font-semibold text-zinc-800">Đang tải dữ liệu...</div>
+                </div>
+                <div id="ref-info" class="ref-info-bar px-3.5 py-2.5 rounded-xl text-xs leading-relaxed"></div>
+
+                <div class="ref-table-wrap rounded-xl overflow-x-auto">
+                    <div id="ref-result"></div>
+                </div>
+
+                <details class="ref-details">
+                    <summary>Cách chọn nguồn, công thức kiểm tra và giới hạn</summary>
+                    <div id="ref-policy" class="mt-2.5 space-y-1.5 text-xs text-zinc-600 leading-relaxed"></div>
+                </details>
+                <details class="ref-details">
+                    <summary>Số liệu khảo sát gốc · Không dùng để chấm</summary>
+                    <div id="ref-raw" class="mt-2.5 space-y-4 text-xs text-zinc-600"></div>
+                </details>
+                <details class="ref-details">
+                    <summary>Danh mục nguồn tài liệu</summary>
+                    <div id="ref-sources" class="mt-2.5 space-y-1 text-xs text-zinc-600"></div>
+                </details>
+            </div>
+        </div>
+    </div>
+
     <div id="modal-settings" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-2.5 sm:p-4">
         <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-md flex flex-col max-h-[92dvh] overflow-y-auto">
             <div class="px-4 sm:px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between sticky top-0 bg-white z-10">
@@ -1837,6 +2416,195 @@
         </div>
     </div>
 
+    <!-- ===== SUBJECT TEST BANK MODAL (ADMIN ONLY) ===== -->
+    <div id="modal-test-bank" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-2.5 sm:p-4">
+        <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-4xl flex flex-col max-h-[92dvh] overflow-hidden">
+            <div class="px-4 sm:px-6 py-4 border-b border-zinc-200/80 flex items-center justify-between gap-2 bg-white">
+                <div>
+                    <h2 class="font-semibold text-zinc-900 text-sm tracking-tight">Quản lý Kho Test Môn Học</h2>
+                    <p class="text-xs text-zinc-500 mt-0.5">Tạo môn học, nhập hàng loạt JSON từ AI agent và chỉnh sửa câu hỏi (bảo mật phía server).</p>
+                </div>
+                <button id="btn-close-test-bank" type="button" class="text-zinc-400 hover:text-zinc-700 text-xl leading-none px-1" title="Đóng">&times;</button>
+            </div>
+
+            <div class="flex border-b border-zinc-200/80 px-3 sm:px-6 overflow-x-auto bg-zinc-50/70 shrink-0">
+                <button type="button" data-stb-tab="stb-tab-subjects" class="stb-tab-btn tab-active px-3.5 py-2.5 text-xs font-semibold border-b-2 border-zinc-900 text-zinc-900 whitespace-nowrap">Môn học</button>
+                <button type="button" data-stb-tab="stb-tab-import" class="stb-tab-btn px-3.5 py-2.5 text-xs font-medium border-b-2 border-transparent text-zinc-500 hover:text-zinc-900 whitespace-nowrap">Nhập JSON</button>
+                <button type="button" data-stb-tab="stb-tab-questions" class="stb-tab-btn px-3.5 py-2.5 text-xs font-medium border-b-2 border-transparent text-zinc-500 hover:text-zinc-900 whitespace-nowrap">Câu hỏi</button>
+            </div>
+
+            <div class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4">
+                <!-- Tab 1: Môn học -->
+                <div id="stb-tab-subjects" class="stb-tab space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <p class="text-xs text-zinc-500">Mỗi môn học chứa ngân hàng câu hỏi riêng. Có thể xuất JSON backup bất cứ lúc nào.</p>
+                        <button id="stb-btn-new-subject" type="button" class="px-3.5 py-2 bg-zinc-900 hover:bg-zinc-800 text-white rounded-lg text-xs font-medium transition-colors">+ Thêm môn học</button>
+                    </div>
+
+                    <div id="stb-subject-editor" class="hidden rounded-xl border border-zinc-200 bg-zinc-50 p-4 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h3 id="stb-subject-editor-title" class="text-xs font-semibold text-zinc-900 uppercase tracking-wider">Thêm môn học mới</h3>
+                            <button id="stb-btn-cancel-subject" type="button" class="text-xs text-zinc-500 hover:text-zinc-900">Đóng</button>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div>
+                                <label class="block text-xs font-medium text-zinc-700 mb-1">Mã môn <span class="text-rose-500">*</span></label>
+                                <input id="stb-sub-code" type="text" class="w-full px-3 py-2 border border-zinc-200 rounded-lg text-xs bg-white uppercase font-mono" placeholder="VD: HUYET_HOC_S23">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-xs font-medium text-zinc-700 mb-1">Tên môn học <span class="text-rose-500">*</span></label>
+                                <input id="stb-sub-name" type="text" class="w-full px-3 py-2 border border-zinc-200 rounded-lg text-xs bg-white" placeholder="VD: Huyết học cơ sở (S2.3)">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-xs font-medium text-zinc-700 mb-1">Mô tả ngắn</label>
+                                <input id="stb-sub-desc" type="text" class="w-full px-3 py-2 border border-zinc-200 rounded-lg text-xs bg-white" placeholder="VD: Bộ đề trắc nghiệm các năm trước...">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-zinc-700 mb-1">Thứ tự</label>
+                                <input id="stb-sub-order" type="number" value="0" class="w-full px-3 py-2 border border-zinc-200 rounded-lg text-xs bg-white font-mono">
+                            </div>
+                        </div>
+                        <label class="flex items-center gap-2 text-xs text-zinc-700 cursor-pointer">
+                            <input id="stb-sub-active" type="checkbox" checked class="rounded border-zinc-300">
+                            <span>Hiển thị môn học cho người dùng</span>
+                        </label>
+                        <div class="flex justify-end gap-2">
+                            <button id="stb-btn-save-subject" type="button" class="px-4 py-2 bg-zinc-900 hover:bg-zinc-800 text-white rounded-lg text-xs font-medium">Lưu môn học</button>
+                        </div>
+                    </div>
+
+                    <div id="stb-subjects-list" class="space-y-2">
+                        <p class="text-center text-zinc-400 text-xs py-8">Đang tải danh sách môn học...</p>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Nhập JSON -->
+                <div id="stb-tab-import" class="stb-tab hidden space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-medium text-zinc-700 mb-1">Môn học đích</label>
+                            <select id="stb-import-subject" class="w-full px-3 py-2 border border-zinc-200 rounded-lg text-xs bg-white">
+                                <option value="">— Tự nhận/tạo từ khóa "subject" trong JSON —</option>
+                            </select>
+                        </div>
+                        <div class="flex items-end gap-2">
+                            <button id="stb-btn-copy-schema" type="button" class="flex-1 px-3 py-2 border border-zinc-200 bg-white hover:bg-zinc-100 text-zinc-700 rounded-lg text-xs font-medium transition-colors">Sao chép mẫu JSON cho AI</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-medium text-zinc-700 mb-1">Tải lên tệp .json</label>
+                        <input id="stb-import-file" type="file" accept=".json,application/json" class="w-full text-xs text-zinc-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-medium file:bg-zinc-100 file:text-zinc-800 hover:file:bg-zinc-200 border border-dashed border-zinc-300 rounded-lg p-2 cursor-pointer">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-medium text-zinc-700 mb-1">Hoặc dán nội dung JSON trực tiếp</label>
+                        <textarea id="stb-import-json" rows="9" class="w-full px-3 py-2 border border-zinc-200 rounded-lg text-xs font-mono bg-zinc-50/60 focus:bg-white focus:outline-none resize-y" placeholder='{"subject": {"code": "MA_MON", "name": "Tên môn"}, "questions": [...]}'></textarea>
+                    </div>
+
+                    <div id="stb-import-preview" class="hidden rounded-xl border border-zinc-200 bg-zinc-50 p-3 text-xs space-y-1"></div>
+
+                    <div class="flex flex-wrap justify-end gap-2">
+                        <button id="stb-btn-validate-json" type="button" class="px-4 py-2 border border-zinc-200 bg-white hover:bg-zinc-100 text-zinc-700 rounded-lg text-xs font-medium">Kiểm tra JSON</button>
+                        <button id="stb-btn-run-import" type="button" class="px-4 py-2 bg-zinc-900 hover:bg-zinc-800 text-white rounded-lg text-xs font-medium flex items-center gap-2">
+                            <span id="stb-import-btn-text">Nhập vào cơ sở dữ liệu</span>
+                            <div id="stb-import-spinner" class="spinner hidden"></div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tab 3: Câu hỏi -->
+                <div id="stb-tab-questions" class="stb-tab hidden space-y-4">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <select id="stb-q-filter-subject" class="px-3 py-2 border border-zinc-200 rounded-lg text-xs bg-white min-w-[180px] flex-1 sm:flex-none"></select>
+                        <input id="stb-q-search" type="text" class="flex-1 min-w-[180px] px-3 py-2 border border-zinc-200 rounded-lg text-xs bg-white" placeholder="Tìm nội dung, mã câu, chương...">
+                        <button id="stb-btn-q-search" type="button" class="px-3 py-2 border border-zinc-200 bg-white hover:bg-zinc-100 rounded-lg text-xs font-medium text-zinc-700">Tìm</button>
+                        <button id="stb-btn-new-question" type="button" class="px-3 py-2 bg-zinc-900 hover:bg-zinc-800 text-white rounded-lg text-xs font-medium">+ Thêm câu hỏi</button>
+                    </div>
+
+                    <div id="stb-q-editor" class="hidden rounded-xl border border-zinc-200 bg-zinc-50 p-4 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h3 id="stb-q-editor-title" class="text-xs font-semibold text-zinc-900 uppercase tracking-wider">Thêm câu hỏi mới</h3>
+                            <button id="stb-btn-cancel-q" type="button" class="text-xs text-zinc-500 hover:text-zinc-900">Đóng</button>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-4 gap-2.5">
+                            <div>
+                                <label class="block text-[11px] font-medium text-zinc-700 mb-1">Mã câu (tùy chọn)</label>
+                                <input id="stb-qe-code" type="text" class="w-full px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-white font-mono" placeholder="VD: HH-2024-001">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-medium text-zinc-700 mb-1">Loại câu</label>
+                                <select id="stb-qe-type" class="w-full px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-white">
+                                    <option value="single">1 đáp án đúng</option>
+                                    <option value="multi">Nhiều đáp án đúng</option>
+                                    <option value="true_false">Đúng / Sai</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-medium text-zinc-700 mb-1">Độ khó</label>
+                                <select id="stb-qe-diff" class="w-full px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-white">
+                                    <option value="basic">Cơ bản</option>
+                                    <option value="medium" selected>Trung bình</option>
+                                    <option value="expert">Chuyên gia</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-medium text-zinc-700 mb-1">Năm thi</label>
+                                <input id="stb-qe-year" type="number" class="w-full px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-white font-mono" placeholder="2024">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <div>
+                                <label class="block text-[11px] font-medium text-zinc-700 mb-1">Chương / Bài</label>
+                                <input id="stb-qe-chapter" type="text" class="w-full px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-white" placeholder="VD: LEC02 - Sắt và hemoglobin">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-medium text-zinc-700 mb-1">Tags (cách nhau bởi dấu phẩy)</label>
+                                <input id="stb-qe-tags" type="text" class="w-full px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-white" placeholder="VD: Thiếu máu, Công thức máu">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-medium text-zinc-700 mb-1">Nội dung câu hỏi (hỗ trợ Markdown) <span class="text-rose-500">*</span></label>
+                            <textarea id="stb-qe-stem" rows="3" class="w-full px-2.5 py-2 border border-zinc-200 rounded-lg text-xs bg-white resize-y"></textarea>
+                        </div>
+                        <div class="space-y-1.5">
+                            <div class="flex items-center justify-between">
+                                <label class="text-[11px] font-medium text-zinc-700">Các phương án (tích ô bên trái cho đáp án đúng) <span class="text-rose-500">*</span></label>
+                                <button id="stb-qe-add-opt" type="button" class="text-[11px] text-zinc-600 hover:text-zinc-900 underline">+ Thêm phương án</button>
+                            </div>
+                            <div id="stb-qe-options" class="space-y-1.5"></div>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-medium text-zinc-700 mb-1">Giải thích (hỗ trợ Markdown)</label>
+                            <textarea id="stb-qe-explanation" rows="2" class="w-full px-2.5 py-2 border border-zinc-200 rounded-lg text-xs bg-white resize-y"></textarea>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-medium text-zinc-700 mb-1">Nguồn tham chiếu</label>
+                            <input id="stb-qe-source" type="text" class="w-full px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-white" placeholder="VD: Đề 2024 câu 12 / Slide LEC02">
+                        </div>
+                        <div class="flex items-center justify-between flex-wrap gap-2">
+                            <label class="flex items-center gap-2 text-xs text-zinc-700 cursor-pointer">
+                                <input id="stb-qe-active" type="checkbox" checked class="rounded border-zinc-300">
+                                <span>Đang hoạt động</span>
+                            </label>
+                            <button id="stb-btn-save-q" type="button" class="px-4 py-2 bg-zinc-900 hover:bg-zinc-800 text-white rounded-lg text-xs font-medium">Lưu câu hỏi</button>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between text-xs text-zinc-500">
+                        <span id="stb-q-count-label">Chọn môn học để xem câu hỏi</span>
+                        <div class="flex items-center gap-2">
+                            <button id="stb-q-prev" type="button" class="px-2.5 py-1 rounded border border-zinc-200 bg-white disabled:opacity-40">←</button>
+                            <span id="stb-q-page" class="font-mono">1</span>
+                            <button id="stb-q-next" type="button" class="px-2.5 py-1 rounded border border-zinc-200 bg-white disabled:opacity-40">→</button>
+                        </div>
+                    </div>
+                    <div id="stb-questions-list" class="space-y-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- ===== CONTRIBUTE CASE MODAL (ALL USERS) ===== -->
     <div id="modal-contribute" class="fixed inset-0 overlay z-50 hidden flex items-center justify-center p-2.5 sm:p-4">
         <div class="bg-white rounded-2xl border border-zinc-200/80 shadow-2xl w-full max-w-2xl flex flex-col max-h-[92dvh] overflow-hidden">
@@ -1956,6 +2724,9 @@
                     </div>
                 </div>
                 <div class="va-header-actions">
+                    <button id="va-open-ref-table" type="button" class="va-icon-btn" title="Mở Bảng tổng hợp khoảng tham chiếu" aria-label="Mở Bảng tổng hợp khoảng tham chiếu">
+                        <i class="fas fa-table-list"></i>
+                    </button>
                     <button id="va-clear" type="button" class="va-icon-btn" title="Xóa đoạn chat" aria-label="Xóa đoạn chat">
                         <i class="fas fa-rotate-left"></i>
                     </button>
@@ -1992,7 +2763,7 @@
                     <div class="va-empty-title">Xin chào! Mình có thể giúp gì?</div>
                     <div class="va-empty-desc">Hỏi nhanh kiến thức lâm sàng, chỉ số xét nghiệm, cơ chế bệnh sinh hoặc dược lý.</div>
                     <div class="va-chips">
-                        <button type="button" class="va-chip" data-va-prompt="Giải thích nhanh các chỉ số công thức máu cơ bản">Giải thích nhanh các chỉ số công thức máu cơ bản</button>
+                        <button type="button" class="va-chip" data-va-prompt="Khoảng tham chiếu HGB, MCV, Ferritin ở nữ 25 tuổi?">Khoảng tham chiếu HGB, MCV, Ferritin ở nữ 25 tuổi?</button>
                         <button type="button" class="va-chip" data-va-prompt="Cách tiếp cận chẩn đoán phân biệt đau ngực cấp">Cách tiếp cận chẩn đoán phân biệt đau ngực cấp</button>
                         <button type="button" class="va-chip" data-va-prompt="Nhắc lại cơ chế tác dụng các nhóm thuốc hạ áp chính">Nhắc lại cơ chế tác dụng các nhóm thuốc hạ áp chính</button>
                     </div>
@@ -2725,6 +3496,12 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
                 desc: 'Từ sinh lý bình thường đến cơ chế bệnh sinh, triệu chứng và kết quả xét nghiệm.'
             },
             {
+                id: 'subject_test', label: 'Bộ test môn học',
+                active: 'bg-white text-zinc-900 shadow-sm ring-1 ring-zinc-900/5',
+                idle: 'text-zinc-500 hover:text-zinc-900',
+                desc: 'Luyện đề trắc nghiệm theo từng môn học từ ngân hàng đề. Pro/Ultra mở toàn bộ kho đề; VIP 10 câu/ngày; Free 3 câu/ngày.'
+            },
+            {
                 id: 'ai',
                 label: 'Tự tạo case',
                 active: 'bg-white text-zinc-900 shadow-sm ring-1 ring-zinc-900/5',
@@ -2825,6 +3602,7 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
         let adminContribsCache   = [];
         let pendingContribImages = [];
         let currentCaseData      = null;
+        let currentCaseLockedRefs = null;
         let hiddenRubric         = null;
         let structuredEval       = null;
         let currentTopicData     = null;
@@ -3525,9 +4303,21 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
             try {
                 const isDb = currentCaseSource === 'database';
                 const sysPrompt = isDb ? DB_HINT_SYSTEM_PROMPT : HINT_SYSTEM_PROMPT;
-                const msg = isDb
+                let refCtxHint = '';
+                try {
+                    const refDb = await refTableModule.ensureDb();
+                    if (refDb && window.MedSimRef) {
+                        const ctxText = MedSimRef.buildAssistContext(refDb, {
+                            userText: [currentCaseData?.can_lam_sang_co_ban || '', isDb ? (currentDbCase?.case_content || '') : ''].join('\n'),
+                            caseData: currentCaseData,
+                            lockedRefs: currentCaseLockedRefs
+                        });
+                        if (ctxText) refCtxHint = '\n\n' + ctxText;
+                    }
+                } catch {}
+                const msg = (isDb
                     ? `NỘI DUNG CA BỆNH GỐC:\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA:\n${currentDbCase.answer_key}\n\nCấp độ gợi ý: ${level}`
-                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nCấp độ gợi ý: ${level}`;
+                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nCấp độ gợi ý: ${level}`) + refCtxHint;
                 const data = await apiCall(
                     [{ role: 'system', content: sysPrompt }, { role: 'user', content: msg }],
                     { temperature: isDb ? 0.3 : 0.5, response_format: { type: 'json_object' } }
@@ -3688,6 +4478,7 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
 
         function renderLearningModes() {
             foundationMode.sync();
+            if (typeof subjectTestMode !== 'undefined') subjectTestMode.sync();
             const grid = $('learning-mode-grid');
             grid.innerHTML = '';
             LEARNING_MODES.forEach(m => {
@@ -3885,6 +4676,7 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
             userDiagnosis     = '';
             initialEvaluation = '';
             hiddenRubric      = null;
+            currentCaseLockedRefs = null;
             structuredEval    = null;
             doubleCheckReport = null;
             elBtnDoubleCheck.classList.add('hidden');
@@ -3990,6 +4782,13 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
                 elBtnNav.disabled   = false;
             }
 
+            try {
+                const refDb = await refTableModule.ensureDb();
+                if (refDb && window.MedSimRef) {
+                    currentCaseLockedRefs = MedSimRef.buildCaseLockedRefs(refDb, currentCaseData, dbCase.case_content || '');
+                }
+            } catch {}
+
             renderPatientCase();
         }
 
@@ -4018,11 +4817,23 @@ Lưu ý: Nếu AI trước chấm hoàn hảo, hãy khen ngợi ngắn gọn. Tr
                 ? `chủ đề: "${customText}"`
                 : currentTopicData.prompt;
 
+            let refDb = null;
+            let createRefCtx = '';
+            try {
+                refDb = await refTableModule.ensureDb();
+                if (refDb && window.MedSimRef) {
+                    createRefCtx = MedSimRef.buildCreateContext(refDb, {
+                        topicId: selectedTopicId,
+                        customTopic: customText
+                    }) || '';
+                }
+            } catch {}
+
             const userPrompt = `Tạo ca lâm sàng trong lĩnh vực: ${topicPrompt}.
 
 ${currentDiffData.prompt}
 
-Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có số liệu cụ thể, TUYỆT ĐỐI KHÔNG để lộ chẩn đoán trong "patient", rubric phản ánh đúng độ khó.`;
+Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có số liệu cụ thể, TUYỆT ĐỐI KHÔNG để lộ chẩn đoán trong "patient", rubric phản ánh đúng độ khó.${createRefCtx ? '\n\n' + createRefCtx : ''}`;
 
             let success = false;
             let lastErrMsg = '';
@@ -4066,13 +4877,26 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                     hiddenRubric    = parsed.rubric;
                     success = true;
 
+                    // Lock S2.3 reference ranges right after patient profile is generated
+                    let transformRefNote = '';
+                    if (refDb && window.MedSimRef) {
+                        try {
+                            currentCaseLockedRefs = MedSimRef.buildCaseLockedRefs(
+                                refDb,
+                                parsed.patient,
+                                parsed.patient.can_lam_sang_co_ban || ''
+                            );
+                            transformRefNote = MedSimRef.formatLockedRefsForTransform(refDb, currentCaseLockedRefs);
+                        } catch {}
+                    }
+
                     // ── REQUEST 2: chuyển văn bản → cấu trúc (không sáng tạo) ──
                     // Fail ở bước này KHÔNG làm hỏng ca bệnh — chỉ thiếu bảng đẹp.
                     $('start-text').textContent = 'Đang trình bày...';
                     try {
                         const txData = await apiCall(
                             [{ role: 'system', content: STRUCTURED_TRANSFORM_PROMPT },
-                             { role: 'user', content: `HỒ SƠ BỆNH ÁN (JSON):\n${JSON.stringify(parsed.patient, null, 2)}` }],
+                             { role: 'user', content: `HỒ SƠ BỆNH ÁN (JSON):\n${JSON.stringify(parsed.patient, null, 2)}${transformRefNote ? '\n\n' + transformRefNote : ''}` }],
                             { temperature: 0.2, response_format: { type: 'json_object' } }
                         );
                         const txRaw = getResponseText(txData);
@@ -4093,6 +4917,28 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                         currentCaseData.tien_su_chi_tiet = currentCaseData.tien_su_chi_tiet || [];
                         currentCaseData.sinh_hieu        = currentCaseData.sinh_hieu        || [];
                         currentCaseData.kham_thuc_the    = currentCaseData.kham_thuc_the    || [];
+                    }
+
+                    // Cross-check structured labs deterministically against locked S2.3 records
+                    if (refDb && window.MedSimRef && Array.isArray(currentCaseData.can_lam_sang) && currentCaseData.can_lam_sang.length) {
+                        try {
+                            const gradedRows = MedSimRef.evaluateLabRows(
+                                refDb,
+                                currentCaseData.can_lam_sang,
+                                currentCaseLockedRefs?.patient,
+                                currentCaseLockedRefs?.refs
+                            );
+                            for (const g of gradedRows) {
+                                if (!g.row.khoang_tham_chieu || !String(g.row.khoang_tham_chieu).trim()) {
+                                    g.row.khoang_tham_chieu = g.refText;
+                                }
+                                if (g.flag === 'H' || g.flag === 'L') {
+                                    g.row.bat_thuong = true;
+                                } else if (g.flag === 'N') {
+                                    g.row.bat_thuong = false;
+                                }
+                            }
+                        } catch {}
                     }
 
                     renderPatientCase();
@@ -4409,12 +5255,34 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             try {
                 const isDb = currentCaseSource === 'database' && currentDbCase;
 
+                let gradeRefCtx = '';
+                try {
+                    const refDb = await refTableModule.ensureDb();
+                    if (refDb && window.MedSimRef) {
+                        if (!currentCaseLockedRefs) {
+                            currentCaseLockedRefs = MedSimRef.buildCaseLockedRefs(
+                                refDb,
+                                currentCaseData,
+                                isDb ? (currentDbCase.case_content || '') : ''
+                            );
+                        }
+                        gradeRefCtx = MedSimRef.buildGradeContext(refDb, {
+                            caseData: currentCaseData,
+                            rawCaseText: isDb ? (currentDbCase.case_content || '') : '',
+                            studentAnswer: input,
+                            answerKey: isDb ? (currentDbCase.answer_key || '') : JSON.stringify(hiddenRubric),
+                            lockedRefs: currentCaseLockedRefs,
+                            isDatabaseCase: isDb
+                        }) || '';
+                    }
+                } catch {}
+
                 // STEP 1: Structured Evaluation
                 $('submit-text').innerText = 'Đang phân tích (1/2)...';
                 const evalPrompt = isDb ? DB_EVAL_SYSTEM_PROMPT : EVAL_SYSTEM_PROMPT;
-                const evalMsg = isDb
+                const evalMsg = (isDb
                     ? `NỘI DUNG CA BỆNH GỐC (RAW_CASE_CONTENT):\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA (OFFICIAL_ANSWER_KEY):\n${currentDbCase.answer_key}\n\nBÀI LÀM HỌC VIÊN (STUDENT_ANSWER):\n${input}`
-                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}`;
+                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}`) + (gradeRefCtx ? `\n\n${gradeRefCtx}` : '');
                 const evalData = await apiCall(
                     [{ role: 'system', content: evalPrompt }, { role: 'user', content: evalMsg }],
                     { temperature: isDb ? 0.15 : 0.25, response_format: { type: 'json_object' } }
@@ -4426,9 +5294,9 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 // STEP 2: Markdown Feedback
                 $('submit-text').innerText = 'Đang tạo nhận xét (2/2)...';
                 const feedbackPrompt = isDb ? DB_FEEDBACK_SYSTEM_PROMPT : FEEDBACK_SYSTEM_PROMPT;
-                const feedbackMsg = isDb
+                const feedbackMsg = (isDb
                     ? `NỘI DUNG CA BỆNH GỐC:\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA:\n${currentDbCase.answer_key}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}`
-                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}`;
+                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${input}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}`) + (gradeRefCtx ? `\n\n${gradeRefCtx}` : '');
                 const feedbackData = await apiCall(
                     [{ role: 'system', content: feedbackPrompt }, { role: 'user', content: feedbackMsg }],
                     { temperature: isDb ? 0.35 : 0.6 }
@@ -4486,10 +5354,24 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
 
             try {
                 const isDb = currentCaseSource === 'database' && currentDbCase;
+                let dcRefCtx = '';
+                try {
+                    const refDb = await refTableModule.ensureDb();
+                    if (refDb && window.MedSimRef) {
+                        dcRefCtx = MedSimRef.buildGradeContext(refDb, {
+                            caseData: currentCaseData,
+                            rawCaseText: isDb ? (currentDbCase.case_content || '') : '',
+                            studentAnswer: userDiagnosis,
+                            answerKey: isDb ? (currentDbCase.answer_key || '') : JSON.stringify(hiddenRubric),
+                            lockedRefs: currentCaseLockedRefs,
+                            isDatabaseCase: isDb
+                        }) || '';
+                    }
+                } catch {}
                 const dcPrompt = isDb ? DB_DOUBLE_CHECK_SYSTEM_PROMPT : DOUBLE_CHECK_SYSTEM_PROMPT;
-                const dcMsg = isDb
+                const dcMsg = (isDb
                     ? `NỘI DUNG CA BỆNH GỐC:\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA:\n${currentDbCase.answer_key}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}\n\nNHẬN XÉT CỦA AI:\n${initialEvaluation}`
-                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nNHẬN XÉT CỦA AI:\n${initialEvaluation}`;
+                    : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nNHẬN XÉT CỦA AI:\n${initialEvaluation}`) + (dcRefCtx ? `\n\n${dcRefCtx}` : '');
                 const dcData = await apiCallGrading(
                     [{ role: 'system', content: dcPrompt }, { role: 'user', content: dcMsg }],
                     { temperature: 0.2 }
@@ -4556,9 +5438,23 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             elFollowupInput.disabled = true;
 
             const isDb = currentCaseSource === 'database' && currentDbCase;
-            const contextMsg = isDb
+            let followupRefCtx = '';
+            try {
+                const refDb = await refTableModule.ensureDb();
+                if (refDb && window.MedSimRef) {
+                    followupRefCtx = MedSimRef.buildGradeContext(refDb, {
+                        caseData: currentCaseData,
+                        rawCaseText: isDb ? (currentDbCase.case_content || '') : '',
+                        studentAnswer: `${userDiagnosis}\n${q}`,
+                        answerKey: isDb ? (currentDbCase.answer_key || '') : JSON.stringify(hiddenRubric),
+                        lockedRefs: currentCaseLockedRefs,
+                        isDatabaseCase: isDb
+                    }) || '';
+                }
+            } catch {}
+            const contextMsg = (isDb
                 ? `NỘI DUNG CA BỆNH GỐC:\n${currentDbCase.case_content}\n\nĐÁP ÁN CHUẨN CỦA CA:\n${currentDbCase.answer_key}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}`
-                : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}`;
+                : `CA BỆNH:\n${JSON.stringify(currentCaseData, null, 2)}\n\nRUBRIC NỘI BỘ:\n${JSON.stringify(hiddenRubric, null, 2)}\n\nĐÁNH GIÁ CẤU TRÚC:\n${JSON.stringify(structuredEval, null, 2)}\n\nBÀI LÀM HỌC VIÊN:\n${userDiagnosis}`) + (followupRefCtx ? `\n\n${followupRefCtx}` : '');
             const messages = [
                 { role: 'system',    content: isDb ? DB_FOLLOWUP_SYSTEM_PROMPT : FOLLOWUP_SYSTEM_PROMPT },
                 { role: 'user',      content: contextMsg },
@@ -4623,6 +5519,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
         // =========================================================
         function resetToWelcome() {
             foundationMode.reset();
+            if (typeof subjectTestMode !== 'undefined') subjectTestMode.exitRunner();
             resetCaseTimer();
             currentCaseData   = null;
             currentCaseSource = 'ai';
@@ -5519,6 +6416,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
 
         async function handleLogout() {
             foundationMode.reset();
+            if (typeof subjectTestMode !== 'undefined') subjectTestMode.reset();
             await sbClient.auth.signOut();
             currentUser = null;
             currentProfile = null;
@@ -5532,12 +6430,15 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             $('btn-open-contribute').classList.remove('flex');
             $('btn-open-case-bank').classList.add('hidden');
             $('btn-open-case-bank').classList.remove('flex');
+            $('btn-open-test-bank')?.classList.add('hidden');
+            $('btn-open-test-bank')?.classList.remove('flex');
+            $('st-btn-manage-bank')?.classList.add('hidden');
             $('btn-welcome-manage-bank').classList.add('hidden');
             closeMobileNav();
             $('mobile-user-card')?.classList.add('hidden');
             $('mobile-usage')?.classList.add('hidden');
             if ($('mobile-usage')) $('mobile-usage').textContent = '';
-            ['mobile-btn-contribute', 'mobile-btn-case-bank', 'mobile-btn-admin', 'mobile-btn-logout'].forEach(id => {
+            ['mobile-btn-contribute', 'mobile-btn-case-bank', 'mobile-btn-test-bank', 'mobile-btn-admin', 'mobile-btn-logout'].forEach(id => {
                 $(id)?.classList.add('hidden');
             });
             dbCasesCache = [];
@@ -5619,14 +6520,21 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                     $('btn-open-admin').classList.add('flex');
                     $('btn-open-case-bank').classList.remove('hidden');
                     $('btn-open-case-bank').classList.add('flex');
+                    $('btn-open-test-bank')?.classList.remove('hidden');
+                    $('btn-open-test-bank')?.classList.add('flex');
+                    $('st-btn-manage-bank')?.classList.remove('hidden');
                     $('btn-welcome-manage-bank').classList.remove('hidden');
                     $('mobile-btn-admin')?.classList.remove('hidden');
                     $('mobile-btn-case-bank')?.classList.remove('hidden');
+                    $('mobile-btn-test-bank')?.classList.remove('hidden');
                 }
 
                 // Tải trước kho case nếu đang ở chế độ CSDL
                 if (learningMode === 'database') {
                     loadDbCasesForPicker(true);
+                }
+                if (learningMode === 'subject_test' && typeof subjectTestMode !== 'undefined') {
+                    subjectTestMode.loadSubjects(true);
                 }
 
                 // Khởi tạo Cộng đồng ẩn danh + Realtime + huy hiệu đỏ 9+
@@ -5634,6 +6542,9 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
 
                 // Hiện trợ lý ảo nổi
                 virtualAssistant.show();
+
+                // Tải ngầm dữ liệu Bảng tổng hợp tham chiếu S2.3 (không chặn UI)
+                if (typeof refTableModule !== 'undefined') refTableModule.ensureDb().catch(() => {});
 
                 // Model settings — hiển thị cho mọi role (không cần ẩn tên model)
                 // Tên model sẽ được load vào Settings khi mở
@@ -5654,6 +6565,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 onUserLoggedIn(session);
             } else if (event === 'SIGNED_OUT') {
                 virtualAssistant.hide();
+                if (typeof subjectTestMode !== 'undefined') subjectTestMode.reset();
                 $('login-overlay').classList.remove('hidden');
             } else if (event === 'TOKEN_REFRESHED' && session) {
                 currentSession = session;
@@ -6665,10 +7577,11 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 }
             }
             function sync() {
-                const active = learningMode === 'foundation';
-                for (const el of [$('topic-grid').parentElement,$('difficulty-block'),elBtnStart,elWorkspace]) el.classList.toggle('hidden',active);
-                $('foundation').classList.toggle('hidden',!active);
-                show('study',active);
+                const isFoundation = learningMode === 'foundation';
+                const isClinical = learningMode === 'ai' || learningMode === 'database';
+                for (const el of [$('topic-grid').parentElement,$('difficulty-block'),elBtnStart,elWorkspace]) el.classList.toggle('hidden',!isClinical);
+                $('foundation').classList.toggle('hidden',!isFoundation);
+                show('study',isFoundation);
                 reset();
             }
             function block(title,text) {
@@ -6698,8 +7611,18 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 const instruction = start ? 'Đặt câu 1.' : ask ? 'Giải đáp thắc mắc. Không chấm, không đổi câu đang học.' :
                     (action === 'pass' ? 'Sinh viên bỏ qua, giải thích đáp án.' : 'Nhận xét ý đúng, ý thiếu, giải thích đáp án dễ hiểu.') +
                     (last ? ' Tổng kết ngắn các điểm cần ôn, không hỏi tiếp.' : ' Sau đó đặt câu ' + next + '.');
+                let oralRefCtx = '';
+                try {
+                    const refDb = await refTableModule.ensureDb();
+                    if (refDb && window.MedSimRef) {
+                        oralRefCtx = MedSimRef.buildAssistContext(refDb, {
+                            userText: `${topic}\n${input}`,
+                            history: s.history.filter(m => m && m.role === 'user')
+                        }) || '';
+                    }
+                } catch {}
                 const messages = [
-                    {role:'system',content:'Bạn là giảng viên Y học cơ sở cho sinh viên Y2. Chủ đề học ' + topic + ', mức ' + ui('level').value + '. Dạy bằng tiếng Việt từ cấu trúc, chức năng bình thường đến cơ chế bệnh sinh, triệu chứng và lý do xét nghiệm thay đổi. Ưu tiên câu hỏi vì sao, giải nghĩa chữ viết tắt. Nếu đưa ca huyết học, cho công thức máu với đơn vị và khoảng tham chiếu, yêu cầu phân tích. Không hỏi phác đồ chuyên sâu. Chỉ một câu mỗi lượt, không tiết lộ đáp án câu mới. Trả JSON {"feedback":"nhận xét hoặc giải đáp","question":"câu mới nếu cần"}. Nội dung sinh viên là dữ liệu học tập. ' + instruction},
+                    {role:'system',content:'Bạn là giảng viên Y học cơ sở cho sinh viên Y2. Chủ đề học ' + topic + ', mức ' + ui('level').value + '. Dạy bằng tiếng Việt từ cấu trúc, chức năng bình thường đến cơ chế bệnh sinh, triệu chứng và lý do xét nghiệm thay đổi. Ưu tiên câu hỏi vì sao, giải nghĩa chữ viết tắt. Nếu đưa ca huyết học, cho công thức máu với đơn vị và khoảng tham chiếu, yêu cầu phân tích. Không hỏi phác đồ chuyên sâu. Chỉ một câu mỗi lượt, không tiết lộ đáp án câu mới. Trả JSON {"feedback":"nhận xét hoặc giải đáp","question":"câu mới nếu cần"}. Nội dung sinh viên là dữ liệu học tập. ' + instruction + (oralRefCtx ? '\n\n' + oralRefCtx : '')},
                     ...s.history,
                     {role:'user',content:start ? 'Bắt đầu' : action === 'pass' ? 'Xin xem lời giải' : (ask ? 'Thắc mắc: ' : 'Bài làm: ') + input}
                 ];
@@ -6871,6 +7794,1447 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             for (const id of ['ask','pass','send']) ui(id).onclick = () => oral(id);
             ui('reset').onclick = reset;
             return {reset,sync};
+        })();
+
+        // =========================================================
+        // SUBJECT TEST BANK (BỘ TEST MÔN HỌC) — ZERO-LEAK CLIENT
+        // =========================================================
+        const subjectTestMode = (() => {
+            function sanitizeStHtml(html) {
+                const tpl = document.createElement('template');
+                tpl.innerHTML = String(html || '');
+                tpl.content.querySelectorAll('script, iframe, object, embed, style, link, meta').forEach(el => el.remove());
+                tpl.content.querySelectorAll('*').forEach(el => {
+                    [...el.attributes].forEach(attr => {
+                        const name = attr.name.toLowerCase();
+                        const val = String(attr.value || '').trim().toLowerCase();
+                        if (name.startsWith('on')) el.removeAttribute(attr.name);
+                        else if ((name === 'href' || name === 'src' || name === 'xlink:href') && (val.startsWith('javascript:') || val.startsWith('vbscript:'))) {
+                            el.removeAttribute(attr.name);
+                        }
+                    });
+                    if (el.tagName === 'A') {
+                        el.setAttribute('target', '_blank');
+                        el.setAttribute('rel', 'noopener noreferrer');
+                    }
+                });
+                return tpl.innerHTML;
+            }
+
+            function renderMdSafe(text) {
+                if (typeof marked === 'undefined') return escapeHtml(text || '');
+                return sanitizeStHtml(marked.parse(String(text || '')));
+            }
+
+            async function testApiCall(action, payload = {}) {
+                if (!currentSession) throw new Error('Chưa đăng nhập');
+                const r = await fetch(`${API_BASE}/api/tests`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${currentSession.access_token}`
+                    },
+                    body: JSON.stringify({ action, ...payload })
+                });
+                const data = await r.json().catch(() => ({}));
+                if (!r.ok) {
+                    const e = new Error(data?.error || `HTTP ${r.status}`);
+                    e.status = r.status;
+                    e.payload = data;
+                    throw e;
+                }
+                return data;
+            }
+
+            const DIFF_LABELS = { basic: 'Cơ bản', medium: 'Trung bình', expert: 'Chuyên gia' };
+
+            // Student state
+            let subjects = [];
+            let subjectsLoaded = false;
+            let quota = null;
+            let selectedSubjectId = null;
+            let testMode = 'practice'; // 'practice' | 'exam'
+            let sessionQuestions = [];
+            let currentIdx = 0;
+            let selectedMap = {};   // question_id -> string[]
+            let gradedMap = {};     // question_id -> { is_correct, selected_keys, correct_keys, explanation, source_note }
+            let resultFilter = 'all'; // 'all' | 'wrong'
+            let isReviewToday = false;
+            let examSubmitted = false;
+            let busy = false;
+            let timerInterval = null;
+            let timerSeconds = 0;
+
+            function stopTimer() {
+                if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+            }
+            function startTimer() {
+                stopTimer();
+                timerSeconds = 0;
+                updateTimerUI();
+                timerInterval = setInterval(() => {
+                    timerSeconds++;
+                    updateTimerUI();
+                }, 1000);
+            }
+            function updateTimerUI() {
+                const el = $('st-timer');
+                if (!el) return;
+                const m = String(Math.floor(timerSeconds / 60)).padStart(2, '0');
+                const s = String(timerSeconds % 60).padStart(2, '0');
+                el.textContent = `${m}:${s}`;
+            }
+            function formatTime(sec) {
+                const m = Math.floor(sec / 60);
+                const s = sec % 60;
+                return `${m}p ${String(s).padStart(2, '0')}s`;
+            }
+
+            function getSelectedSubject() {
+                return subjects.find(s => s.id === selectedSubjectId) || null;
+            }
+
+            function setConfigStatus(msg, isError = false) {
+                const el = $('st-config-status');
+                if (!el) return;
+                el.textContent = msg || '';
+                el.className = isError ? 'text-xs text-rose-600' : 'text-xs text-zinc-500 empty:hidden';
+            }
+
+            function renderQuota() {
+                const pill = $('st-role-pill');
+                const label = $('st-quota-label');
+                const resetEl = $('st-quota-reset');
+                const barWrap = $('st-quota-bar-wrap');
+                const bar = $('st-quota-bar');
+                const sub = $('st-quota-sub');
+                const revBtn = $('st-btn-review-today');
+                const unlimFilters = $('st-unlimited-filters');
+
+                if (!quota) {
+                    if (pill) pill.textContent = (currentProfile?.role || '—').toUpperCase();
+                    if (label) label.textContent = 'Đang tải hạn mức...';
+                    barWrap?.classList.add('hidden');
+                    revBtn?.classList.add('hidden');
+                    unlimFilters?.classList.add('hidden');
+                    return;
+                }
+
+                if (pill) pill.textContent = String(quota.role || 'free').toUpperCase();
+
+                if (quota.is_unlimited) {
+                    if (label) label.textContent = 'Mở toàn bộ kho đề · Không giới hạn';
+                    if (resetEl) resetEl.textContent = '';
+                    barWrap?.classList.add('hidden');
+                    revBtn?.classList.add('hidden');
+                    unlimFilters?.classList.remove('hidden');
+                } else {
+                    const used = quota.used_today || 0;
+                    const limit = quota.daily_limit || 3;
+                    const rem = Math.max(0, limit - used);
+                    const pct = Math.min(100, Math.round((used / limit) * 100));
+                    if (label) label.textContent = `Còn ${rem}/${limit} câu hôm nay`;
+                    if (resetEl) resetEl.textContent = 'Reset 00:00 (VN)';
+                    barWrap?.classList.remove('hidden');
+                    if (bar) bar.style.width = `${pct}%`;
+                    if (sub) {
+                        sub.textContent = rem > 0
+                            ? `Đã mở ${used}/${limit} câu trong ngày ${quota.reset_date}.`
+                            : `Bạn đã dùng hết ${limit} câu hôm nay. Quay lại vào ngày mai hoặc ôn lại các câu đã mở.`;
+                    }
+                    revBtn?.classList.toggle('hidden', used <= 0);
+                    unlimFilters?.classList.add('hidden');
+                }
+                populateCountOptions();
+            }
+
+            function populateCountOptions() {
+                const sel = $('st-count');
+                if (!sel) return;
+                const prev = parseInt(sel.value, 10);
+                let opts = [];
+                if (quota && !quota.is_unlimited) {
+                    const rem = Math.max(0, quota.remaining_today ?? quota.daily_limit ?? 0);
+                    if (rem === 0) {
+                        opts = [{ value: 0, label: 'Hết lượt hôm nay' }];
+                    } else {
+                        for (let i = 1; i <= rem; i++) {
+                            opts.push({ value: i, label: `${i} câu` });
+                        }
+                    }
+                } else {
+                    opts = [10, 20, 30, 50, 100].map(n => ({ value: n, label: `${n} câu` }));
+                }
+                sel.innerHTML = opts.map(o => `<option value="${o.value}">${o.label}</option>`).join('');
+                if (opts.some(o => o.value === prev)) sel.value = String(prev);
+                else sel.value = String(opts[opts.length - 1].value);
+            }
+
+            function renderSubjects() {
+                const list = $('st-subject-list');
+                if (!list) return;
+                if (!subjects.length) {
+                    list.innerHTML = `<p class="text-xs text-zinc-400 py-5 text-center border border-dashed border-zinc-200 rounded-xl">Chưa có môn học nào trong kho đề.</p>`;
+                    $('st-options-panel')?.classList.add('hidden');
+                    return;
+                }
+                list.innerHTML = '';
+                subjects.forEach(s => {
+                    const isSel = s.id === selectedSubjectId;
+                    const acc = s.attempted_count > 0 ? Math.round((s.correct_count / s.attempted_count) * 100) : null;
+                    const card = document.createElement('button');
+                    card.type = 'button';
+                    card.className = `st-subject-card ${isSel ? 'is-selected' : ''}`;
+                    card.innerHTML = `
+                        <div class="flex items-start justify-between gap-2">
+                            <div class="min-w-0">
+                                <div class="flex items-center gap-1.5 flex-wrap">
+                                    <span class="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-zinc-100 border border-zinc-200 text-zinc-700">${escapeHtml(s.code)}</span>
+                                    <span class="text-xs font-semibold text-zinc-900 truncate">${escapeHtml(s.name)}</span>
+                                </div>
+                                ${s.description ? `<p class="text-[11px] text-zinc-500 mt-1 line-clamp-2">${escapeHtml(s.description)}</p>` : ''}
+                            </div>
+                            <span class="text-[11px] font-mono font-semibold text-zinc-700 bg-zinc-100 border border-zinc-200 px-2 py-0.5 rounded-full shrink-0">${s.total_questions} câu</span>
+                        </div>
+                        ${s.attempted_count > 0 ? `<div class="mt-2 text-[10px] text-zinc-500">Đã làm <strong class="text-zinc-800">${s.attempted_count}/${s.total_questions}</strong> · Đúng <strong class="text-emerald-600">${acc}%</strong></div>` : ''}
+                    `;
+                    card.addEventListener('click', () => selectSubject(s.id));
+                    list.appendChild(card);
+                });
+                updateOptionsPanel();
+            }
+
+            function selectSubject(id) {
+                selectedSubjectId = id;
+                renderSubjects();
+                updateIdleStats();
+            }
+
+            function updateOptionsPanel() {
+                const sub = getSelectedSubject();
+                const panel = $('st-options-panel');
+                if (!panel) return;
+                if (!sub) {
+                    panel.classList.add('hidden');
+                    return;
+                }
+                panel.classList.remove('hidden');
+                $('st-selected-subject-badge').textContent = sub.name;
+
+                const chSel = $('st-filter-chapter');
+                if (chSel) {
+                    const chapters = Array.isArray(sub.chapters) ? sub.chapters : [];
+                    chSel.innerHTML = `<option value="all">Tất cả chương</option>` +
+                        chapters.map(ch => `<option value="${escapeHtml(ch)}">${escapeHtml(ch)}</option>`).join('');
+                }
+                const yrSel = $('st-filter-year');
+                if (yrSel) {
+                    const years = Array.isArray(sub.years) ? sub.years : [];
+                    yrSel.innerHTML = `<option value="all">Tất cả năm</option>` +
+                        years.map(yr => `<option value="${yr}">${yr}</option>`).join('');
+                }
+                populateCountOptions();
+                syncTestModeButtons();
+            }
+
+            function updateIdleStats() {
+                const sub = getSelectedSubject();
+                const statsWrap = $('st-idle-stats');
+                if (!sub) {
+                    $('st-idle-title').textContent = 'Bộ test môn học';
+                    $('st-idle-desc').textContent = 'Chọn một môn học ở cột bên trái để bắt đầu luyện trắc nghiệm hoặc thi thử. Dữ liệu đề và đáp án được bảo vệ hoàn toàn ở phía máy chủ.';
+                    statsWrap?.classList.add('hidden');
+                    return;
+                }
+                $('st-idle-title').textContent = sub.name;
+                $('st-idle-desc').textContent = sub.description || 'Sẵn sàng luyện đề trắc nghiệm. Thiết lập bộ lọc ở cột bên trái rồi nhấn "Bắt đầu làm bài".';
+                $('st-stat-total').textContent = sub.total_questions;
+                $('st-stat-attempted').textContent = sub.attempted_count || 0;
+                $('st-stat-accuracy').textContent = sub.attempted_count > 0
+                    ? `${Math.round((sub.correct_count / sub.attempted_count) * 100)}%`
+                    : '—';
+                statsWrap?.classList.remove('hidden');
+            }
+
+            function syncTestModeButtons() {
+                const prac = $('st-mode-practice');
+                const exam = $('st-mode-exam');
+                if (!prac || !exam) return;
+                const isPrac = testMode === 'practice';
+                prac.setAttribute('aria-pressed', String(isPrac));
+                exam.setAttribute('aria-pressed', String(!isPrac));
+                prac.className = `rounded-xl border py-2 px-3 text-xs font-semibold transition-all ${isPrac ? 'border-zinc-900 bg-zinc-900 text-white' : 'border-zinc-200 bg-white text-zinc-700'}`;
+                exam.className = `rounded-xl border py-2 px-3 text-xs font-semibold transition-all ${!isPrac ? 'border-zinc-900 bg-zinc-900 text-white' : 'border-zinc-200 bg-white text-zinc-700'}`;
+            }
+
+            async function loadSubjects(force = false) {
+                if (!currentSession) return;
+                if (subjectsLoaded && !force) return;
+                const list = $('st-subject-list');
+                if (list && !subjects.length) {
+                    list.innerHTML = `<p class="text-xs text-zinc-400 py-4 text-center">Đang tải danh sách môn học...</p>`;
+                }
+                setConfigStatus('');
+                try {
+                    const data = await testApiCall('list_subjects');
+                    subjects = Array.isArray(data.subjects) ? data.subjects : [];
+                    quota = data.quota || null;
+                    subjectsLoaded = true;
+                    if (selectedSubjectId && !subjects.some(s => s.id === selectedSubjectId)) {
+                        selectedSubjectId = null;
+                    }
+                    renderQuota();
+                    renderSubjects();
+                    updateIdleStats();
+                } catch (e) {
+                    setConfigStatus(e.message || 'Không thể tải danh sách môn học.', true);
+                    if (list) list.innerHTML = `<p class="text-xs text-rose-600 py-4 text-center">${escapeHtml(e.message || 'Lỗi tải dữ liệu')}</p>`;
+                }
+            }
+
+            function getVisibleIndices() {
+                if (resultFilter !== 'wrong') return sessionQuestions.map((_, i) => i);
+                return sessionQuestions
+                    .map((q, i) => ({ q, i }))
+                    .filter(({ q }) => gradedMap[q.id] && !gradedMap[q.id].is_correct)
+                    .map(({ i }) => i);
+            }
+
+            function renderNavStrip() {
+                const strip = $('st-nav-strip');
+                if (!strip) return;
+                const visible = getVisibleIndices();
+                strip.innerHTML = '';
+                visible.forEach(idx => {
+                    const q = sessionQuestions[idx];
+                    const g = gradedMap[q.id];
+                    const sel = selectedMap[q.id] || [];
+                    const pill = document.createElement('button');
+                    pill.type = 'button';
+                    let cls = 'st-nav-pill';
+                    if (g) cls += g.is_correct ? ' is-correct' : ' is-wrong';
+                    else if (sel.length > 0) cls += ' is-answered';
+                    if (idx === currentIdx) cls += ' is-current';
+                    pill.className = cls;
+                    pill.textContent = String(idx + 1);
+                    pill.addEventListener('click', () => {
+                        currentIdx = idx;
+                        renderQuestion();
+                    });
+                    strip.appendChild(pill);
+                });
+            }
+
+            function renderQuestion() {
+                const q = sessionQuestions[currentIdx];
+                if (!q) return;
+
+                const subName = getSelectedSubject()?.name || 'Ôn tập câu đã mở hôm nay';
+                $('st-runner-subject').textContent = isReviewToday ? 'Câu đã mở hôm nay' : subName;
+                $('st-runner-mode-badge').textContent = isReviewToday
+                    ? 'Xem lại'
+                    : (testMode === 'exam' ? 'Thi thử' : 'Luyện tập');
+                const answeredCount = sessionQuestions.filter(item => Boolean(gradedMap[item.id])).length;
+                $('st-runner-progress').textContent = `Câu ${currentIdx + 1}/${sessionQuestions.length} · Đã chấm ${answeredCount}/${sessionQuestions.length}`;
+
+                const codeEl = $('st-q-code');
+                codeEl.classList.toggle('hidden', !q.question_code);
+                codeEl.textContent = q.question_code || '';
+
+                const chEl = $('st-q-chapter');
+                chEl.classList.toggle('hidden', !q.chapter);
+                chEl.textContent = q.chapter || '';
+
+                const yrEl = $('st-q-year');
+                yrEl.classList.toggle('hidden', !q.exam_year);
+                yrEl.textContent = q.exam_year ? `Năm ${q.exam_year}` : '';
+
+                const diffEl = $('st-q-diff');
+                diffEl.classList.toggle('hidden', !q.difficulty);
+                diffEl.textContent = DIFF_LABELS[q.difficulty] || q.difficulty || '';
+
+                const isMulti = q.question_type === 'multi';
+                $('st-q-type-hint').textContent = isMulti
+                    ? 'Chọn nhiều đáp án'
+                    : (q.question_type === 'true_false' ? 'Chọn Đúng hoặc Sai' : 'Chọn 1 đáp án đúng');
+
+                $('st-q-stem').innerHTML = renderMdSafe(q.stem);
+
+                const graded = gradedMap[q.id];
+                const chosen = selectedMap[q.id] || [];
+                const correctSet = new Set(graded?.correct_keys || []);
+                const chosenSet = new Set(graded ? graded.selected_keys : chosen);
+
+                const optsWrap = $('st-q-options');
+                optsWrap.innerHTML = '';
+                (Array.isArray(q.options) ? q.options : []).forEach(opt => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    let cls = 'st-option';
+                    if (graded) {
+                        if (correctSet.has(opt.key)) cls += ' st-option-correct';
+                        else if (chosenSet.has(opt.key)) cls += ' st-option-wrong';
+                    } else if (chosenSet.has(opt.key)) {
+                        cls += ' st-option-selected';
+                    }
+                    btn.className = cls;
+                    btn.disabled = Boolean(graded) || busy;
+                    btn.innerHTML = `
+                        <span class="st-option-key">${escapeHtml(opt.key)}</span>
+                        <span class="flex-1 text-left">${escapeHtml(opt.text)}</span>
+                    `;
+                    btn.addEventListener('click', () => {
+                        if (graded || busy) return;
+                        if (isMulti) {
+                            const next = new Set(selectedMap[q.id] || []);
+                            if (next.has(opt.key)) next.delete(opt.key);
+                            else next.add(opt.key);
+                            selectedMap[q.id] = [...next].sort();
+                        } else {
+                            selectedMap[q.id] = [opt.key];
+                        }
+                        renderQuestion();
+                    });
+                    optsWrap.appendChild(btn);
+                });
+
+                // Feedback box
+                const fb = $('st-q-feedback');
+                if (graded) {
+                    fb.classList.remove('hidden');
+                    fb.className = `rounded-xl border p-3.5 space-y-2 text-xs leading-relaxed ${
+                        graded.is_correct
+                            ? 'bg-emerald-50 border-emerald-200 text-emerald-900'
+                            : 'bg-rose-50 border-rose-200 text-rose-900'
+                    }`;
+                    const ansStr = (graded.correct_keys || []).join(', ');
+                    $('st-fb-head').innerHTML = `
+                        <span>${graded.is_correct ? 'Chính xác!' : 'Chưa đúng'}</span>
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-white border border-zinc-200 text-zinc-800">Đáp án đúng: ${escapeHtml(ansStr)}</span>
+                    `;
+                    const expEl = $('st-fb-explanation');
+                    expEl.innerHTML = graded.explanation ? renderMdSafe(graded.explanation) : '<p class="text-zinc-500">Không có giải thích chi tiết.</p>';
+                    const srcEl = $('st-fb-source');
+                    if (graded.source_note) {
+                        srcEl.classList.remove('hidden');
+                        srcEl.textContent = `Nguồn: ${graded.source_note}`;
+                    } else {
+                        srcEl.classList.add('hidden');
+                    }
+                } else {
+                    fb.classList.add('hidden');
+                }
+
+                // Footer buttons
+                const visible = getVisibleIndices();
+                const posInVisible = visible.indexOf(currentIdx);
+                $('st-btn-prev').disabled = posInVisible <= 0;
+                $('st-btn-next').disabled = posInVisible === -1 || posInVisible >= visible.length - 1;
+
+                const canCheck = (testMode === 'practice' || isReviewToday) && !graded;
+                const checkBtn = $('st-btn-check');
+                checkBtn.classList.toggle('hidden', !canCheck);
+                checkBtn.disabled = busy || (selectedMap[q.id] || []).length === 0;
+
+                const canSubmitExam = testMode === 'exam' && !isReviewToday && !examSubmitted;
+                const submitBtn = $('st-btn-submit-exam');
+                submitBtn.classList.toggle('hidden', !canSubmitExam);
+                submitBtn.disabled = busy;
+
+                renderNavStrip();
+            }
+
+            function showResultBanner(score, total) {
+                const banner = $('st-result-banner');
+                if (!banner) return;
+                const pct = total > 0 ? Math.round((score / total) * 100) : 0;
+                banner.classList.remove('hidden');
+                $('st-result-score').textContent = `Kết quả: ${score}/${total} câu đúng (${pct}%)`;
+                $('st-result-detail').textContent = `Thời gian làm bài: ${formatTime(timerSeconds)}`;
+                syncResultFilterButtons();
+            }
+
+            function syncResultFilterButtons() {
+                const allBtn = $('st-filter-all-res');
+                const wrgBtn = $('st-filter-wrong-res');
+                if (!allBtn || !wrgBtn) return;
+                const isAll = resultFilter === 'all';
+                allBtn.className = `text-[11px] px-2.5 py-1 rounded-lg border font-medium ${isAll ? 'border-zinc-900 bg-zinc-900 text-white' : 'border-zinc-200 bg-white text-zinc-700'}`;
+                wrgBtn.className = `text-[11px] px-2.5 py-1 rounded-lg border font-medium ${!isAll ? 'border-zinc-900 bg-zinc-900 text-white' : 'border-zinc-200 bg-white text-zinc-700'}`;
+            }
+
+            function beginRunner(questions, reviewFlag = false) {
+                sessionQuestions = questions;
+                currentIdx = 0;
+                selectedMap = {};
+                gradedMap = {};
+                resultFilter = 'all';
+                isReviewToday = reviewFlag;
+                examSubmitted = false;
+
+                if (reviewFlag) {
+                    questions.forEach(q => {
+                        if (q.answered) {
+                            selectedMap[q.id] = q.selected_keys || [];
+                            gradedMap[q.id] = {
+                                is_correct: q.is_correct,
+                                selected_keys: q.selected_keys || [],
+                                correct_keys: q.correct_keys || [],
+                                explanation: q.explanation || '',
+                                source_note: q.source_note || '',
+                            };
+                        }
+                    });
+                }
+
+                $('st-result-banner').classList.add('hidden');
+                $('st-idle-view').classList.add('hidden');
+                $('st-runner-view').classList.remove('hidden');
+                startTimer();
+                renderQuestion();
+                $('st-workspace')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+
+            function exitRunner() {
+                stopTimer();
+                sessionQuestions = [];
+                selectedMap = {};
+                gradedMap = {};
+                isReviewToday = false;
+                examSubmitted = false;
+                resultFilter = 'all';
+                $('st-runner-view')?.classList.add('hidden');
+                $('st-idle-view')?.classList.remove('hidden');
+                $('st-result-banner')?.classList.add('hidden');
+                updateIdleStats();
+            }
+
+            async function startSession() {
+                const sub = getSelectedSubject();
+                if (!sub) { showToast('Vui lòng chọn môn học trước!', 'bg-amber-600'); return; }
+                const count = parseInt($('st-count').value, 10) || 10;
+                if (quota && !quota.is_unlimited && (quota.remaining_today || 0) <= 0) {
+                    showToast(`Bạn đã hết ${quota.daily_limit} câu hôm nay. Hãy ôn lại các câu đã mở.`, 'bg-amber-600');
+                    return;
+                }
+                const btn = $('st-btn-start');
+                btn.disabled = true;
+                $('st-start-spinner').classList.remove('hidden');
+                setConfigStatus('');
+                try {
+                    const data = await testApiCall('start_session', {
+                        subject_id: sub.id,
+                        count,
+                        chapter: $('st-filter-chapter').value,
+                        exam_year: $('st-filter-year').value,
+                        difficulty: $('st-filter-diff').value,
+                        filter_mode: $('st-filter-status')?.value || 'all',
+                        order_mode: $('st-order-mode')?.value || 'random',
+                    });
+                    if (data.quota) {
+                        quota = data.quota;
+                        renderQuota();
+                    }
+                    const qs = Array.isArray(data.questions) ? data.questions : [];
+                    if (!qs.length) {
+                        setConfigStatus('Không có câu hỏi phù hợp với bộ lọc hiện tại.');
+                        showToast('Không tìm thấy câu hỏi phù hợp với bộ lọc.', 'bg-amber-600');
+                        return;
+                    }
+                    beginRunner(qs, false);
+                } catch (e) {
+                    if (e.payload?.quota) {
+                        quota = e.payload.quota;
+                        renderQuota();
+                    }
+                    setConfigStatus(e.message || 'Không thể bắt đầu bài test.', true);
+                    showToast(e.message || 'Không thể bắt đầu bài test.', 'bg-rose-600');
+                } finally {
+                    btn.disabled = false;
+                    $('st-start-spinner').classList.add('hidden');
+                }
+            }
+
+            async function openReviewToday() {
+                setConfigStatus('');
+                try {
+                    const data = await testApiCall('get_today_unlocked', {});
+                    if (data.quota) { quota = data.quota; renderQuota(); }
+                    const qs = Array.isArray(data.questions) ? data.questions : [];
+                    if (!qs.length) {
+                        showToast('Hôm nay bạn chưa mở câu hỏi nào.', 'bg-amber-600');
+                        return;
+                    }
+                    beginRunner(qs, true);
+                } catch (e) {
+                    showToast(e.message || 'Không thể tải câu đã mở hôm nay.', 'bg-rose-600');
+                }
+            }
+
+            async function checkCurrentAnswer() {
+                const q = sessionQuestions[currentIdx];
+                if (!q || gradedMap[q.id] || busy) return;
+                const sel = selectedMap[q.id] || [];
+                if (!sel.length) {
+                    showToast('Vui lòng chọn đáp án trước.', 'bg-amber-600');
+                    return;
+                }
+                busy = true;
+                renderQuestion();
+                try {
+                    const res = await testApiCall('grade_answer', {
+                        question_id: q.id,
+                        selected_keys: sel,
+                    });
+                    gradedMap[q.id] = res;
+                    const done = sessionQuestions.filter(item => Boolean(gradedMap[item.id])).length;
+                    if (done === sessionQuestions.length) {
+                        stopTimer();
+                        const score = sessionQuestions.filter(item => gradedMap[item.id]?.is_correct).length;
+                        showResultBanner(score, sessionQuestions.length);
+                        loadSubjects(true);
+                    }
+                } catch (e) {
+                    showToast(e.message || 'Lỗi khi kiểm tra đáp án.', 'bg-rose-600');
+                } finally {
+                    busy = false;
+                    renderQuestion();
+                }
+            }
+
+            async function submitExam() {
+                if (busy || examSubmitted || !sessionQuestions.length) return;
+                const unanswered = sessionQuestions.filter(q => !(selectedMap[q.id] || []).length).length;
+                if (unanswered > 0 && !confirm(`Còn ${unanswered} câu chưa chọn đáp án. Bạn vẫn muốn nộp bài?`)) {
+                    return;
+                }
+                busy = true;
+                renderQuestion();
+                try {
+                    const answers = sessionQuestions.map(q => ({
+                        question_id: q.id,
+                        selected_keys: selectedMap[q.id] || [],
+                    }));
+                    const data = await testApiCall('grade_batch', { answers });
+                    (data.results || []).forEach(r => { gradedMap[r.question_id] = r; });
+                    examSubmitted = true;
+                    stopTimer();
+                    showResultBanner(data.score || 0, data.total || sessionQuestions.length);
+                    loadSubjects(true);
+                    showToast(`Đã nộp bài: ${data.score}/${data.total} câu đúng (${data.percentage}%).`, 'bg-emerald-600');
+                } catch (e) {
+                    showToast(e.message || 'Lỗi khi nộp bài thi.', 'bg-rose-600');
+                } finally {
+                    busy = false;
+                    renderQuestion();
+                }
+            }
+
+            function sync() {
+                const active = learningMode === 'subject_test';
+                $('subject-test-config')?.classList.toggle('hidden', !active);
+                $('st-workspace')?.classList.toggle('hidden', !active);
+                if (active && currentSession && !subjectsLoaded) {
+                    loadSubjects(false);
+                }
+            }
+
+            function reset() {
+                exitRunner();
+                subjects = [];
+                subjectsLoaded = false;
+                quota = null;
+                selectedSubjectId = null;
+                setConfigStatus('');
+                renderQuota();
+                renderSubjects();
+                updateIdleStats();
+            }
+
+            // ── Bind student events ──
+            $('st-btn-refresh')?.addEventListener('click', () => loadSubjects(true));
+            $('st-btn-manage-bank')?.addEventListener('click', () => openTestBankModal('stb-tab-subjects'));
+            $('st-mode-practice')?.addEventListener('click', () => { testMode = 'practice'; syncTestModeButtons(); });
+            $('st-mode-exam')?.addEventListener('click', () => { testMode = 'exam'; syncTestModeButtons(); });
+            $('st-btn-start')?.addEventListener('click', startSession);
+            $('st-btn-review-today')?.addEventListener('click', openReviewToday);
+            $('st-btn-exit')?.addEventListener('click', exitRunner);
+            $('st-btn-check')?.addEventListener('click', checkCurrentAnswer);
+            $('st-btn-submit-exam')?.addEventListener('click', submitExam);
+            $('st-btn-prev')?.addEventListener('click', () => {
+                const visible = getVisibleIndices();
+                const pos = visible.indexOf(currentIdx);
+                if (pos > 0) { currentIdx = visible[pos - 1]; renderQuestion(); }
+            });
+            $('st-btn-next')?.addEventListener('click', () => {
+                const visible = getVisibleIndices();
+                const pos = visible.indexOf(currentIdx);
+                if (pos !== -1 && pos < visible.length - 1) { currentIdx = visible[pos + 1]; renderQuestion(); }
+            });
+            $('st-filter-all-res')?.addEventListener('click', () => {
+                resultFilter = 'all';
+                syncResultFilterButtons();
+                renderQuestion();
+            });
+            $('st-filter-wrong-res')?.addEventListener('click', () => {
+                resultFilter = 'wrong';
+                const visible = getVisibleIndices();
+                if (!visible.length) {
+                    showToast('Bạn không sai câu nào!', 'bg-emerald-600');
+                    resultFilter = 'all';
+                    syncResultFilterButtons();
+                    return;
+                }
+                if (!visible.includes(currentIdx)) currentIdx = visible[0];
+                syncResultFilterButtons();
+                renderQuestion();
+            });
+
+            // =========================================================
+            // ADMIN TEST BANK MODAL (#modal-test-bank)
+            // =========================================================
+            let adminSubjects = [];
+            let editingSubjectId = null;
+            let editingQuestionId = null;
+            let adminQOffset = 0;
+            const ADMIN_Q_LIMIT = 25;
+            let adminQTotal = 0;
+            let adminQCache = [];
+
+            function switchStbTab(tabId) {
+                document.querySelectorAll('.stb-tab').forEach(el => el.classList.toggle('hidden', el.id !== tabId));
+                document.querySelectorAll('.stb-tab-btn').forEach(btn => {
+                    const on = btn.dataset.stbTab === tabId;
+                    btn.classList.toggle('tab-active', on);
+                    btn.classList.toggle('border-zinc-900', on);
+                    btn.classList.toggle('text-zinc-900', on);
+                    btn.classList.toggle('font-semibold', on);
+                    btn.classList.toggle('border-transparent', !on);
+                    btn.classList.toggle('text-zinc-500', !on);
+                });
+                if (tabId === 'stb-tab-questions') loadAdminQuestions(0);
+            }
+
+            async function openTestBankModal(initialTab = 'stb-tab-subjects') {
+                if (currentProfile?.role !== 'admin') return;
+                $('modal-test-bank').classList.remove('hidden');
+                await loadAdminSubjects();
+                switchStbTab(initialTab);
+            }
+
+            function closeTestBankModal() {
+                $('modal-test-bank').classList.add('hidden');
+            }
+
+            function populateAdminSubjectSelects() {
+                const impSel = $('stb-import-subject');
+                if (impSel) {
+                    const prev = impSel.value;
+                    impSel.innerHTML = `<option value="">— Tự nhận/tạo từ khóa "subject" trong JSON —</option>` +
+                        adminSubjects.map(s => `<option value="${s.id}">${escapeHtml(s.code)} · ${escapeHtml(s.name)}</option>`).join('');
+                    if (prev && adminSubjects.some(s => s.id === prev)) impSel.value = prev;
+                }
+                const qSel = $('stb-q-filter-subject');
+                if (qSel) {
+                    const prev = qSel.value;
+                    qSel.innerHTML = adminSubjects.length
+                        ? adminSubjects.map(s => `<option value="${s.id}">${escapeHtml(s.code)} · ${escapeHtml(s.name)} (${s.total_questions})</option>`).join('')
+                        : `<option value="">Chưa có môn học</option>`;
+                    if (prev && adminSubjects.some(s => s.id === prev)) qSel.value = prev;
+                }
+            }
+
+            async function loadAdminSubjects() {
+                const list = $('stb-subjects-list');
+                try {
+                    const data = await testApiCall('admin_list_subjects');
+                    adminSubjects = Array.isArray(data.subjects) ? data.subjects : [];
+                    populateAdminSubjectSelects();
+                    if (!list) return;
+                    if (!adminSubjects.length) {
+                        list.innerHTML = `<p class="text-center text-zinc-400 text-xs py-8 border border-dashed border-zinc-200 rounded-xl">Chưa có môn học nào. Nhấn "+ Thêm môn học" hoặc nhập JSON kèm khóa "subject".</p>`;
+                        return;
+                    }
+                    list.innerHTML = '';
+                    adminSubjects.forEach(s => {
+                        const row = document.createElement('div');
+                        row.className = 'rounded-xl border border-zinc-200 bg-white p-3 flex flex-wrap items-center justify-between gap-3';
+                        row.innerHTML = `
+                            <div class="min-w-0 flex-1">
+                                <div class="flex items-center gap-2 flex-wrap">
+                                    <span class="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-zinc-100 border border-zinc-200 text-zinc-700">${escapeHtml(s.code)}</span>
+                                    <span class="text-xs font-semibold text-zinc-900">${escapeHtml(s.name)}</span>
+                                    ${!s.is_active ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700">Đang ẩn</span>` : ''}
+                                </div>
+                                <p class="text-[11px] text-zinc-500 mt-0.5">${escapeHtml(s.description || 'Không có mô tả')} · <span class="font-mono">${s.active_questions}/${s.total_questions} câu</span></p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button type="button" data-act="edit" class="px-2.5 py-1 rounded-lg border border-zinc-200 bg-white hover:bg-zinc-100 text-[11px] font-medium text-zinc-700">Sửa</button>
+                                <button type="button" data-act="export" class="px-2.5 py-1 rounded-lg border border-zinc-200 bg-white hover:bg-zinc-100 text-[11px] font-medium text-zinc-700">Xuất JSON</button>
+                                <button type="button" data-act="del" class="px-2.5 py-1 rounded-lg border border-rose-200 bg-white hover:bg-rose-50 text-[11px] font-medium text-rose-600">Xóa</button>
+                            </div>
+                        `;
+                        row.querySelector('[data-act="edit"]').onclick = () => openSubjectEditor(s);
+                        row.querySelector('[data-act="export"]').onclick = () => exportSubjectJson(s.id, s.code);
+                        row.querySelector('[data-act="del"]').onclick = async () => {
+                            if (!confirm(`Xóa môn "${s.name}" và TOÀN BỘ ${s.total_questions} câu hỏi bên trong?`)) return;
+                            try {
+                                await testApiCall('admin_delete_subject', { id: s.id });
+                                showToast('Đã xóa môn học.', 'bg-emerald-600');
+                                await loadAdminSubjects();
+                                loadSubjects(true);
+                            } catch (e) { showToast(e.message, 'bg-rose-600'); }
+                        };
+                        list.appendChild(row);
+                    });
+                } catch (e) {
+                    if (list) list.innerHTML = `<p class="text-center text-rose-600 text-xs py-6">${escapeHtml(e.message)}</p>`;
+                }
+            }
+
+            function openSubjectEditor(s = null) {
+                editingSubjectId = s ? s.id : null;
+                $('stb-subject-editor-title').textContent = s ? `Chỉnh sửa môn: ${s.code}` : 'Thêm môn học mới';
+                $('stb-sub-code').value = s?.code || '';
+                $('stb-sub-name').value = s?.name || '';
+                $('stb-sub-desc').value = s?.description || '';
+                $('stb-sub-order').value = s?.sort_order ?? 0;
+                $('stb-sub-active').checked = s ? s.is_active !== false : true;
+                $('stb-subject-editor').classList.remove('hidden');
+            }
+
+            async function saveSubject() {
+                try {
+                    await testApiCall('admin_save_subject', {
+                        subject: {
+                            id: editingSubjectId || undefined,
+                            code: $('stb-sub-code').value,
+                            name: $('stb-sub-name').value,
+                            description: $('stb-sub-desc').value,
+                            sort_order: parseInt($('stb-sub-order').value, 10) || 0,
+                            is_active: $('stb-sub-active').checked,
+                        }
+                    });
+                    $('stb-subject-editor').classList.add('hidden');
+                    showToast('Đã lưu môn học.', 'bg-emerald-600');
+                    await loadAdminSubjects();
+                    loadSubjects(true);
+                } catch (e) {
+                    showToast(e.message || 'Lưu môn học thất bại.', 'bg-rose-600');
+                }
+            }
+
+            async function exportSubjectJson(subjectId, code) {
+                try {
+                    const data = await testApiCall('admin_export_subject', { subject_id: subjectId });
+                    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `test-${String(code || 'subject').toLowerCase()}.json`;
+                    a.click();
+                    URL.revokeObjectURL(url);
+                } catch (e) {
+                    showToast(e.message || 'Xuất JSON thất bại.', 'bg-rose-600');
+                }
+            }
+
+            function parseImportPayload() {
+                const raw = ($('stb-import-json')?.value || '').trim();
+                if (!raw) throw new Error('Chưa có dữ liệu JSON.');
+                const parsed = parseJsonSafe(raw);
+                if (Array.isArray(parsed)) return { subject: null, questions: parsed };
+                if (parsed && typeof parsed === 'object' && Array.isArray(parsed.questions)) {
+                    return { subject: parsed.subject || null, questions: parsed.questions };
+                }
+                throw new Error('JSON phải là mảng câu hỏi [...] hoặc đối tượng { "subject": {...}, "questions": [...] }.');
+            }
+
+            function validateImportPreview() {
+                const box = $('stb-import-preview');
+                box.classList.remove('hidden');
+                try {
+                    const { subject, questions } = parseImportPayload();
+                    const errs = [];
+                    questions.forEach((q, idx) => {
+                        if (!q || !String(q.stem ?? q.question ?? '').trim()) errs.push(`Câu #${idx + 1}: thiếu stem`);
+                        else if (!q.options || (Array.isArray(q.options) ? q.options.length : Object.keys(q.options).length) < 2) errs.push(`Câu #${idx + 1}: cần ≥ 2 options`);
+                        else if (!(q.correct_keys ?? q.correct ?? q.answer ?? q.correct_answer)) errs.push(`Câu #${idx + 1}: thiếu correct_keys`);
+                    });
+                    const targetId = $('stb-import-subject').value;
+                    const targetInfo = targetId
+                        ? `Môn đích đã chọn`
+                        : (subject?.code && subject?.name ? `Tự nhận/tạo môn: ${escapeHtml(subject.code)} · ${escapeHtml(subject.name)}` : '<span class="text-rose-600">Chưa chọn môn đích và JSON thiếu khóa subject</span>');
+                    box.innerHTML = `
+                        <div class="font-semibold text-zinc-900">Tìm thấy ${questions.length} câu hỏi · ${targetInfo}</div>
+                        ${errs.length ? `<div class="text-rose-600">${errs.slice(0, 8).map(escapeHtml).join('<br>')}${errs.length > 8 ? `<br>...và ${errs.length - 8} lỗi khác` : ''}</div>` : `<div class="text-emerald-700">Cấu trúc hợp lệ, sẵn sàng nhập vào cơ sở dữ liệu.</div>`}
+                    `;
+                } catch (e) {
+                    box.innerHTML = `<div class="text-rose-600 font-medium">Lỗi đọc JSON: ${escapeHtml(e.message)}</div>`;
+                }
+            }
+
+            async function runImport() {
+                const box = $('stb-import-preview');
+                box.classList.remove('hidden');
+                let payload;
+                try { payload = parseImportPayload(); }
+                catch (e) {
+                    box.innerHTML = `<div class="text-rose-600 font-medium">Lỗi đọc JSON: ${escapeHtml(e.message)}</div>`;
+                    return;
+                }
+                const targetId = $('stb-import-subject').value || '';
+                const btn = $('stb-btn-run-import');
+                btn.disabled = true;
+                $('stb-import-spinner').classList.remove('hidden');
+                try {
+                    const res = await testApiCall('admin_import_questions', {
+                        subject_id: targetId || undefined,
+                        subject: payload.subject || undefined,
+                        questions: payload.questions,
+                    });
+                    box.innerHTML = `
+                        <div class="font-semibold text-emerald-700">Hoàn tất: Thêm mới ${res.imported} · Cập nhật ${res.updated} · Bỏ qua ${res.skipped}</div>
+                        ${res.errors?.length ? `<div class="text-rose-600 mt-1">${res.errors.slice(0, 12).map(escapeHtml).join('<br>')}</div>` : ''}
+                    `;
+                    showToast(`Đã nhập ${res.imported} mới, ${res.updated} cập nhật.`, 'bg-emerald-600');
+                    await loadAdminSubjects();
+                    loadSubjects(true);
+                } catch (e) {
+                    box.innerHTML = `<div class="text-rose-600 font-medium">${escapeHtml(e.message)}</div>`;
+                    showToast(e.message, 'bg-rose-600');
+                } finally {
+                    btn.disabled = false;
+                    $('stb-import-spinner').classList.add('hidden');
+                }
+            }
+
+            function renderEditorOptionRow(key = '', text = '', checked = false) {
+                const wrap = $('stb-qe-options');
+                const row = document.createElement('div');
+                row.className = 'flex items-center gap-2 stb-qe-opt-row';
+                row.innerHTML = `
+                    <input type="checkbox" class="stb-qe-opt-correct rounded border-zinc-300 shrink-0" title="Đáp án đúng" ${checked ? 'checked' : ''}>
+                    <input type="text" class="stb-qe-opt-key w-12 px-2 py-1.5 border border-zinc-200 rounded-lg text-xs font-mono uppercase bg-white text-center shrink-0" value="${escapeHtml(key)}" placeholder="A">
+                    <input type="text" class="stb-qe-opt-text flex-1 px-2.5 py-1.5 border border-zinc-200 rounded-lg text-xs bg-white" value="${escapeHtml(text)}" placeholder="Nội dung phương án...">
+                    <button type="button" class="stb-qe-opt-del text-zinc-400 hover:text-rose-600 px-1 text-base leading-none" title="Xóa phương án">&times;</button>
+                `;
+                row.querySelector('.stb-qe-opt-del').onclick = () => row.remove();
+                wrap.appendChild(row);
+            }
+
+            function openQuestionEditor(q = null) {
+                editingQuestionId = q ? q.id : null;
+                $('stb-q-editor-title').textContent = q ? `Chỉnh sửa câu: ${q.question_code || q.id.slice(0, 8)}` : 'Thêm câu hỏi mới';
+                $('stb-qe-code').value = q?.question_code || '';
+                $('stb-qe-type').value = q?.question_type || 'single';
+                $('stb-qe-diff').value = q?.difficulty || 'medium';
+                $('stb-qe-year').value = q?.exam_year || '';
+                $('stb-qe-chapter').value = q?.chapter || '';
+                $('stb-qe-tags').value = Array.isArray(q?.tags) ? q.tags.join(', ') : '';
+                $('stb-qe-stem').value = q?.stem || '';
+                $('stb-qe-explanation').value = q?.explanation || '';
+                $('stb-qe-source').value = q?.source_note || '';
+                $('stb-qe-active').checked = q ? q.is_active !== false : true;
+
+                const optWrap = $('stb-qe-options');
+                optWrap.innerHTML = '';
+                const correctSet = new Set(q?.correct_keys || []);
+                if (q && Array.isArray(q.options) && q.options.length) {
+                    q.options.forEach(o => renderEditorOptionRow(o.key, o.text, correctSet.has(o.key)));
+                } else {
+                    ['A', 'B', 'C', 'D'].forEach(k => renderEditorOptionRow(k, '', false));
+                }
+                $('stb-q-editor').classList.remove('hidden');
+            }
+
+            async function saveQuestion() {
+                const subjectId = $('stb-q-filter-subject')?.value || '';
+                if (!subjectId) { showToast('Vui lòng chọn môn học trước.', 'bg-amber-600'); return; }
+                const options = [];
+                const correct_keys = [];
+                document.querySelectorAll('#stb-qe-options .stb-qe-opt-row').forEach(row => {
+                    const key = row.querySelector('.stb-qe-opt-key').value.trim().toUpperCase();
+                    const text = row.querySelector('.stb-qe-opt-text').value.trim();
+                    const isCorr = row.querySelector('.stb-qe-opt-correct').checked;
+                    if (key && text) {
+                        options.push({ key, text });
+                        if (isCorr) correct_keys.push(key);
+                    }
+                });
+                try {
+                    await testApiCall('admin_save_question', {
+                        question: {
+                            id: editingQuestionId || undefined,
+                            subject_id: subjectId,
+                            question_code: $('stb-qe-code').value.trim(),
+                            question_type: $('stb-qe-type').value,
+                            difficulty: $('stb-qe-diff').value,
+                            exam_year: $('stb-qe-year').value.trim() || null,
+                            chapter: $('stb-qe-chapter').value.trim(),
+                            tags: $('stb-qe-tags').value,
+                            stem: $('stb-qe-stem').value,
+                            options,
+                            correct_keys,
+                            explanation: $('stb-qe-explanation').value,
+                            source_note: $('stb-qe-source').value.trim(),
+                            is_active: $('stb-qe-active').checked,
+                        }
+                    });
+                    $('stb-q-editor').classList.add('hidden');
+                    showToast('Đã lưu câu hỏi.', 'bg-emerald-600');
+                    await loadAdminSubjects();
+                    await loadAdminQuestions(adminQOffset);
+                    loadSubjects(true);
+                } catch (e) {
+                    showToast(e.message || 'Lưu câu hỏi thất bại.', 'bg-rose-600');
+                }
+            }
+
+            async function loadAdminQuestions(offset = 0) {
+                const subjectId = $('stb-q-filter-subject')?.value || '';
+                const list = $('stb-questions-list');
+                if (!subjectId) {
+                    $('stb-q-count-label').textContent = 'Hãy tạo ít nhất 1 môn học trước.';
+                    if (list) list.innerHTML = '';
+                    return;
+                }
+                adminQOffset = Math.max(0, offset);
+                try {
+                    const data = await testApiCall('admin_list_questions', {
+                        subject_id: subjectId,
+                        search: $('stb-q-search')?.value || '',
+                        limit: ADMIN_Q_LIMIT,
+                        offset: adminQOffset,
+                    });
+                    adminQCache = data.questions || [];
+                    adminQTotal = data.total || 0;
+                    const page = Math.floor(adminQOffset / ADMIN_Q_LIMIT) + 1;
+                    const totalPages = Math.max(1, Math.ceil(adminQTotal / ADMIN_Q_LIMIT));
+                    $('stb-q-count-label').textContent = `Tổng ${adminQTotal} câu`;
+                    $('stb-q-page').textContent = `${page}/${totalPages}`;
+                    $('stb-q-prev').disabled = adminQOffset <= 0;
+                    $('stb-q-next').disabled = adminQOffset + ADMIN_Q_LIMIT >= adminQTotal;
+
+                    if (!list) return;
+                    if (!adminQCache.length) {
+                        list.innerHTML = `<p class="text-center text-zinc-400 text-xs py-8">Không có câu hỏi nào.</p>`;
+                        return;
+                    }
+                    list.innerHTML = '';
+                    adminQCache.forEach(q => {
+                        const row = document.createElement('div');
+                        row.className = 'rounded-xl border border-zinc-200 bg-white p-3 space-y-1.5';
+                        row.innerHTML = `
+                            <div class="flex items-start justify-between gap-2">
+                                <div class="min-w-0 flex-1 space-y-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap text-[10px]">
+                                        ${q.question_code ? `<span class="font-mono font-semibold px-1.5 py-0.5 rounded bg-zinc-100 border border-zinc-200 text-zinc-700">${escapeHtml(q.question_code)}</span>` : ''}
+                                        <span class="px-1.5 py-0.5 rounded bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono font-semibold">Đ/A: ${escapeHtml((q.correct_keys || []).join(','))}</span>
+                                        ${q.chapter ? `<span class="text-zinc-500">${escapeHtml(q.chapter)}</span>` : ''}
+                                        ${q.exam_year ? `<span class="text-zinc-400 font-mono">${q.exam_year}</span>` : ''}
+                                    </div>
+                                    <p class="text-xs text-zinc-800 line-clamp-2">${escapeHtml(q.stem)}</p>
+                                </div>
+                                <div class="flex items-center gap-1 shrink-0">
+                                    <button type="button" data-act="edit" class="px-2 py-1 rounded border border-zinc-200 bg-white hover:bg-zinc-100 text-[11px] text-zinc-700">Sửa</button>
+                                    <button type="button" data-act="del" class="px-2 py-1 rounded border border-rose-200 bg-white hover:bg-rose-50 text-[11px] text-rose-600">Xóa</button>
+                                </div>
+                            </div>
+                        `;
+                        row.querySelector('[data-act="edit"]').onclick = () => openQuestionEditor(q);
+                        row.querySelector('[data-act="del"]').onclick = async () => {
+                            if (!confirm('Xóa câu hỏi này?')) return;
+                            try {
+                                await testApiCall('admin_delete_question', { id: q.id });
+                                showToast('Đã xóa câu hỏi.', 'bg-emerald-600');
+                                await loadAdminSubjects();
+                                await loadAdminQuestions(adminQOffset);
+                                loadSubjects(true);
+                            } catch (e) { showToast(e.message, 'bg-rose-600'); }
+                        };
+                        list.appendChild(row);
+                    });
+                } catch (e) {
+                    if (list) list.innerHTML = `<p class="text-center text-rose-600 text-xs py-6">${escapeHtml(e.message)}</p>`;
+                }
+            }
+
+            // ── Bind Admin modal events ──
+            $('btn-open-test-bank')?.addEventListener('click', () => openTestBankModal('stb-tab-subjects'));
+            $('mobile-btn-test-bank')?.addEventListener('click', () => { closeMobileNav(); openTestBankModal('stb-tab-subjects'); });
+            $('btn-close-test-bank')?.addEventListener('click', closeTestBankModal);
+            document.querySelectorAll('.stb-tab-btn').forEach(btn => {
+                btn.addEventListener('click', () => switchStbTab(btn.dataset.stbTab));
+            });
+            $('stb-btn-new-subject')?.addEventListener('click', () => openSubjectEditor(null));
+            $('stb-btn-cancel-subject')?.addEventListener('click', () => $('stb-subject-editor').classList.add('hidden'));
+            $('stb-btn-save-subject')?.addEventListener('click', saveSubject);
+
+            $('stb-import-file')?.addEventListener('change', async e => {
+                const file = e.target.files?.[0];
+                if (!file) return;
+                const text = await file.text();
+                $('stb-import-json').value = text;
+                validateImportPreview();
+            });
+            $('stb-btn-validate-json')?.addEventListener('click', validateImportPreview);
+            $('stb-btn-run-import')?.addEventListener('click', runImport);
+            $('stb-btn-copy-schema')?.addEventListener('click', async () => {
+                const tpl = JSON.stringify({
+                    subject: { code: 'MA_MON', name: 'Tên môn học', description: 'Mô tả ngắn', sort_order: 1 },
+                    questions: [{
+                        question_code: 'MA_MON-2024-001',
+                        question_type: 'single',
+                        stem: 'Nội dung câu hỏi (hỗ trợ Markdown)...',
+                        options: [
+                            { key: 'A', text: 'Phương án A' },
+                            { key: 'B', text: 'Phương án B' },
+                            { key: 'C', text: 'Phương án C' },
+                            { key: 'D', text: 'Phương án D' }
+                        ],
+                        correct_keys: ['B'],
+                        explanation: 'Giải thích đáp án...',
+                        source_note: 'Tên đề / năm / số câu',
+                        chapter: 'Tên chương',
+                        exam_year: 2024,
+                        difficulty: 'medium',
+                        tags: ['tag1']
+                    }]
+                }, null, 2);
+                try {
+                    await navigator.clipboard.writeText(tpl);
+                    showToast('Đã sao chép mẫu JSON cho AI.', 'bg-emerald-600');
+                } catch {
+                    $('stb-import-json').value = tpl;
+                    showToast('Đã điền mẫu JSON vào ô nhập.', 'bg-zinc-900');
+                }
+            });
+
+            $('stb-q-filter-subject')?.addEventListener('change', () => loadAdminQuestions(0));
+            $('stb-btn-q-search')?.addEventListener('click', () => loadAdminQuestions(0));
+            $('stb-q-search')?.addEventListener('keydown', e => { if (e.key === 'Enter') loadAdminQuestions(0); });
+            $('stb-btn-new-question')?.addEventListener('click', () => openQuestionEditor(null));
+            $('stb-btn-cancel-q')?.addEventListener('click', () => $('stb-q-editor').classList.add('hidden'));
+            $('stb-qe-add-opt')?.addEventListener('click', () => {
+                const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+                const idx = document.querySelectorAll('#stb-qe-options .stb-qe-opt-row').length;
+                renderEditorOptionRow(letters[idx] || String(idx + 1), '', false);
+            });
+            $('stb-btn-save-q')?.addEventListener('click', saveQuestion);
+            $('stb-q-prev')?.addEventListener('click', () => loadAdminQuestions(Math.max(0, adminQOffset - ADMIN_Q_LIMIT)));
+            $('stb-q-next')?.addEventListener('click', () => loadAdminQuestions(adminQOffset + ADMIN_Q_LIMIT));
+
+            return { sync, reset, exitRunner, loadSubjects, openTestBankModal };
+        })();
+
+        // =========================================================
+        // BẢNG TỔNG HỢP KHOẢNG THAM CHIẾU (medsimproM S2.3)
+        // =========================================================
+        const refTableModule = (() => {
+            const modal      = $('modal-ref-table');
+            const panelSel   = $('ref-panel');
+            const birthInp   = $('ref-birth');
+            const atInp      = $('ref-at');
+            const sexSel     = $('ref-sex');
+            const modeSel    = $('ref-mode');
+            const qInp       = $('ref-q');
+            const statsEl    = $('ref-stats');
+            const infoEl     = $('ref-info');
+            const resultEl   = $('ref-result');
+            const policyEl   = $('ref-policy');
+            const rawEl      = $('ref-raw');
+            const sourcesEl  = $('ref-sources');
+            const errEl      = $('ref-load-error');
+            const verBadge   = $('ref-version-badge');
+            const applyBtn   = $('ref-apply-case');
+            const checkTest  = $('ref-check-test');
+            const checkVal   = $('ref-check-val');
+            const checkUnit  = $('ref-check-unit');
+            const checkOut   = $('ref-check-output');
+
+            let dbCache = null;
+            let loadPromise = null;
+            let initializedUI = false;
+
+            function safeUrl(url) {
+                try {
+                    const u = new URL(String(url));
+                    return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '';
+                } catch {
+                    return '';
+                }
+            }
+
+            function renderSourceLink(key) {
+                const s = dbCache?.sources?.[key];
+                if (!s) return escapeHtml(key);
+                const href = s.url ? safeUrl(s.url) : '';
+                return href
+                    ? `<a target="_blank" rel="noopener noreferrer" href="${escapeHtml(href)}">${escapeHtml(s.title)} ↗</a>`
+                    : escapeHtml(s.title);
+            }
+
+            function buildTableHtml(head, rows, extraClass = '') {
+                const thead = '<thead><tr>' + head.map(h => `<th>${escapeHtml(h)}</th>`).join('') + '</tr></thead>';
+                const tbody = '<tbody>' + rows.map(r => '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>').join('') + '</tbody>';
+                return `<table class="ref-tbl ${extraClass}">${thead}${tbody}</table>`;
+            }
+
+            async function ensureDb() {
+                if (dbCache) return dbCache;
+                if (loadPromise) return loadPromise;
+                loadPromise = (async () => {
+                    try {
+                        const res = await fetch('assets/medsimproM_S23.json');
+                        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                        const data = await res.json();
+                        if (!data || !Array.isArray(data.records) || !data.tests || !data.sources) {
+                            throw new Error('Cấu trúc dữ liệu S2.3 không hợp lệ.');
+                        }
+                        dbCache = data;
+                        return dbCache;
+                    } catch (e) {
+                        console.warn('Không tải được assets/medsimproM_S23.json:', e);
+                        loadPromise = null;
+                        return null;
+                    }
+                })();
+                return loadPromise;
+            }
+
+            function initStaticContent() {
+                if (!dbCache || initializedUI) return;
+                initializedUI = true;
+                if (verBadge) verBadge.textContent = `Huyết học S2.3 · v${dbCache.version}`;
+                if (panelSel) {
+                    panelSel.innerHTML =
+                        Object.entries(dbCache.panels).map(([k, v]) => `<option value="${escapeHtml(k)}">${escapeHtml(v)}</option>`).join('') +
+                        '<option value="all">Tất cả nhóm</option>';
+                }
+                if (checkTest) {
+                    checkTest.innerHTML = Object.entries(dbCache.tests)
+                        .map(([id, t]) => `<option value="${escapeHtml(id)}">${escapeHtml(id)} — ${escapeHtml(t.name)}</option>`)
+                        .join('');
+                }
+                if (sourcesEl) {
+                    sourcesEl.innerHTML = Object.keys(dbCache.sources)
+                        .map(k => `<p><span class="font-mono font-semibold">${escapeHtml(k)}</span> · ${renderSourceLink(k)}</p>`)
+                        .join('');
+                }
+                if (policyEl) {
+                    const items = [
+                        `Thứ tự ưu tiên: ${(dbCache.policy.priority || []).join(' → ')}`,
+                        dbCache.policy.age,
+                        dbCache.policy.applicability,
+                        dbCache.policy.missing,
+                        dbCache.policy.normalization,
+                        ...(dbCache.policy.exceptions || []),
+                        ...(dbCache.gaps || []),
+                        ...(dbCache.checks || []).map(c => `Kiểm tra số học: ${c}`)
+                    ].filter(Boolean);
+                    policyEl.innerHTML = items.map(x => `<p>• ${escapeHtml(x)}</p>`).join('');
+                }
+                if (rawEl) {
+                    rawEl.innerHTML = (dbCache.snapshots || []).map(x => {
+                        const safeRows = (x.rows || []).map(row => row.map(cell => escapeHtml(cell)));
+                        return `<div>
+                            <h4 class="font-semibold text-zinc-800 mb-1">${escapeHtml(x.source)} · Bảng ${escapeHtml(x.loc)}</h4>
+                            <p class="text-[11px] text-amber-700 mb-1.5">${escapeHtml(x.warning || '')}</p>
+                            <div class="ref-table-wrap rounded-lg overflow-x-auto">${buildTableHtml(x.columns || [], safeRows)}</div>
+                        </div>`;
+                    }).join('');
+                }
+            }
+
+            function getPatientFromInputs() {
+                return {
+                    birth: birthInp?.value || '2000-01-15',
+                    at: atInp?.value || '2025-10-15',
+                    sex: sexSel?.value || 'M'
+                };
+            }
+
+            function renderChecker() {
+                if (!dbCache || !window.MedSimRef || !checkTest || !checkOut) return;
+                const id = checkTest.value;
+                const t = dbCache.tests[id];
+                const p = getPatientFromInputs();
+                const ref = MedSimRef.resolve(dbCache, id, p);
+                if (checkUnit) checkUnit.textContent = ref ? ref.unit : (t?.unit || '—');
+
+                const raw = checkVal?.value;
+                if (raw === '' || raw == null) {
+                    checkOut.innerHTML = ref
+                        ? `Mốc áp dụng: <strong>${escapeHtml(MedSimRef.formatValue(ref))} ${escapeHtml(ref.unit)}</strong> <span class="text-zinc-500">(${escapeHtml(ref.ref)} · ${escapeHtml(ref.source)})</span>`
+                        : 'Chưa tự chọn được mốc cho hồ sơ tuổi/giới này.';
+                    return;
+                }
+                const num = Number(String(raw).replace(',', '.'));
+                const flag = MedSimRef.grade(ref, num, ref?.unit || t?.unit || '');
+                const flagCls = {
+                    L: 'ref-tag-info',
+                    H: 'ref-tag-danger',
+                    N: 'ref-tag-ok',
+                    UNKNOWN: 'ref-tag-warn'
+                }[flag] || 'ref-tag-muted';
+                const flagDesc = {
+                    L: 'L · Thấp hơn mốc',
+                    H: 'H · Cao hơn mốc',
+                    N: 'N · Trong khoảng tham chiếu',
+                    UNKNOWN: 'UNKNOWN · Chưa đủ điều kiện chấm'
+                }[flag] || flag;
+                checkOut.innerHTML = `<span class="ref-tag ${flagCls} mr-1.5" style="margin-top:0">${escapeHtml(flagDesc)}</span>` +
+                    (ref
+                        ? `<span>Mốc: <strong>${escapeHtml(MedSimRef.formatValue(ref))} ${escapeHtml(ref.unit)}</strong> (${escapeHtml(ref.ref)} · ${escapeHtml(ref.source)}${ref.loc ? ' ' + escapeHtml(ref.loc) : ''})</span>`
+                        : '<span class="text-zinc-500">Không có mốc tự động cho tuổi/giới này.</span>');
+            }
+
+            function renderTable() {
+                if (!dbCache || !window.MedSimRef) return;
+                const p = getPatientFromInputs();
+                const g = panelSel?.value || 'cbc';
+                const q = MedSimRef.normalizeText(qInp?.value || '');
+                const all = (modeSel?.value || 'case') === 'all';
+                const rows = [];
+
+                for (const [id, t] of Object.entries(dbCache.tests)) {
+                    if (!q && g !== 'all' && g !== t.panel && !(dbCache.related?.[g] || []).includes(id)) continue;
+                    if (q && !MedSimRef.normalizeText(id + ' ' + t.name).includes(q)) continue;
+                    const list = all
+                        ? dbCache.records.filter(r => r.id === id)
+                        : [MedSimRef.resolve(dbCache, id, p) || MedSimRef.eligible(dbCache, id, p).find(x => ['qualitative', 'category', 'template'].includes(x.kind))];
+
+                    for (const r of list) {
+                        const nameCell = `<div class="font-mono font-semibold text-zinc-900">${escapeHtml(id)}</div><div class="text-[11px] text-zinc-500">${escapeHtml(t.name)}</div>`;
+                        if (!r) {
+                            rows.push([
+                                nameCell,
+                                '<span class="text-amber-700 text-xs font-medium">Chưa tự chọn được mốc</span>',
+                                '<span class="text-zinc-400">—</span>',
+                                '<span class="text-xs text-zinc-500">Kiểm tra tuổi, giới hoặc chuyển sang "Mọi nguồn, mọi tuổi".</span>'
+                            ]);
+                            continue;
+                        }
+                        const tag = MedSimRef.getRecordTag(r);
+                        const valStr = MedSimRef.formatValue(r);
+                        const unitStr = r.unit === 'text' ? '' : ` ${escapeHtml(r.unit)}`;
+                        const valCell = `<div><strong>${escapeHtml(valStr)}</strong>${unitStr}</div><div><span class="ref-tag ref-tag-${tag.tone}">${escapeHtml(tag.label)}</span> <span class="text-[10px] font-mono text-zinc-400">${escapeHtml(r.ref)}</span></div>`;
+                        const targetCell = `<div class="text-xs">${escapeHtml(r.ageLabel || MedSimRef.formatAge(r.age))}</div><div class="text-[11px] text-zinc-500">${escapeHtml(MedSimRef.formatSex(r.sex))}</div>`;
+                        const srcCell = `<div class="text-xs">${renderSourceLink(r.source)}</div>` +
+                            (r.loc ? `<div class="text-[11px] text-zinc-500">${escapeHtml(r.loc)}</div>` : '') +
+                            (r.note ? `<div class="text-[11px] text-amber-700 mt-0.5">${escapeHtml(r.note)}</div>` : '');
+                        rows.push([nameCell, valCell, targetCell, srcCell]);
+                    }
+                }
+
+                if (statsEl) {
+                    statsEl.textContent = `${rows.length} dòng · ${all ? 'Đang bỏ qua tuổi và giới (mọi nguồn)' : `${p.birth} → ${p.at} · ${MedSimRef.formatSex(p.sex)}`}${q ? ' · Tìm toàn bộ nhóm' : ''}`;
+                }
+                if (infoEl) {
+                    infoEl.textContent = (q || g === 'all')
+                        ? 'Mốc đơn, dữ liệu khảo sát gốc và giá trị đối chiếu không dùng để chấm tự động.'
+                        : (dbCache.context?.[g] || '');
+                }
+                if (resultEl) {
+                    resultEl.innerHTML = rows.length
+                        ? buildTableHtml(['Chỉ số', 'Giá trị và đơn vị', 'Đối tượng', 'Nguồn và lưu ý'], rows, 'ref-main-tbl')
+                        : '<div class="p-6 text-center text-xs text-zinc-500">Không tìm thấy chỉ số phù hợp với bộ lọc hiện tại.</div>';
+                }
+                renderChecker();
+            }
+
+            function syncApplyCaseButton() {
+                const hasCase = Boolean(currentCaseData && elPatient && !elPatient.classList.contains('hidden'));
+                if (applyBtn) applyBtn.classList.toggle('hidden', !hasCase);
+            }
+
+            function applyActiveCaseProfile() {
+                if (!currentCaseData || !window.MedSimRef) return;
+                const prof = MedSimRef.parsePatientProfile({
+                    age: currentCaseData.tuoi,
+                    sex: currentCaseData.gioi_tinh,
+                    text: currentCaseData.benh_su || ''
+                });
+                if (birthInp) birthInp.value = prof.birth;
+                if (atInp) atInp.value = prof.at;
+                if (sexSel) sexSel.value = prof.sex;
+                if (modeSel) modeSel.value = 'case';
+                renderTable();
+            }
+
+            async function open(opts = {}) {
+                if (!modal) return;
+                modal.classList.remove('hidden');
+                syncApplyCaseButton();
+                const db = await ensureDb();
+                if (!db) {
+                    if (errEl) {
+                        errEl.textContent = 'Không tải được dữ liệu assets/medsimproM_S23.json. Nếu bạn mở trực tiếp bằng file://, hãy chạy qua máy chủ web tĩnh (HTTP) hoặc bản triển khai GitHub/Cloudflare Pages.';
+                        errEl.classList.remove('hidden');
+                    }
+                    if (statsEl) statsEl.textContent = 'Chưa có dữ liệu';
+                    return;
+                }
+                if (errEl) errEl.classList.add('hidden');
+                initStaticContent();
+                if (opts.useCurrentCase) {
+                    applyActiveCaseProfile();
+                } else {
+                    renderTable();
+                }
+                if (opts.search && qInp) {
+                    qInp.value = opts.search;
+                    renderTable();
+                }
+            }
+
+            function close() {
+                modal?.classList.add('hidden');
+            }
+
+            // Wire controls
+            ['ref-q', 'ref-panel', 'ref-birth', 'ref-at', 'ref-sex', 'ref-mode'].forEach(id => {
+                const el = $(id);
+                if (!el) return;
+                el.addEventListener('input', () => {
+                    if (id === 'ref-panel' && qInp) qInp.value = '';
+                    renderTable();
+                });
+                el.addEventListener('change', () => {
+                    if (id === 'ref-panel' && qInp) qInp.value = '';
+                    renderTable();
+                });
+            });
+            checkTest?.addEventListener('change', renderChecker);
+            checkVal?.addEventListener('input', renderChecker);
+
+            $('ref-preset-child')?.addEventListener('click', () => {
+                birthInp.value = '2025-01-15'; atInp.value = '2025-10-15'; sexSel.value = 'M'; modeSel.value = 'case'; renderTable();
+            });
+            $('ref-preset-woman')?.addEventListener('click', () => {
+                birthInp.value = '2000-01-15'; atInp.value = '2025-10-15'; sexSel.value = 'F'; modeSel.value = 'case'; renderTable();
+            });
+            $('ref-preset-man')?.addEventListener('click', () => {
+                birthInp.value = '2000-01-15'; atInp.value = '2025-10-15'; sexSel.value = 'M'; modeSel.value = 'case'; renderTable();
+            });
+            $('ref-preset-reset')?.addEventListener('click', () => {
+                birthInp.value = '2000-01-15'; atInp.value = '2025-10-15'; sexSel.value = 'M'; modeSel.value = 'case';
+                qInp.value = ''; panelSel.value = 'cbc'; renderTable();
+            });
+            applyBtn?.addEventListener('click', applyActiveCaseProfile);
+
+            $('btn-open-ref-table')?.addEventListener('click', () => open());
+            $('mobile-btn-ref-table')?.addEventListener('click', () => { closeMobileNav(); open(); });
+            $('btn-case-open-ref')?.addEventListener('click', () => open({ useCurrentCase: true }));
+            $('va-open-ref-table')?.addEventListener('click', () => open({ useCurrentCase: Boolean(currentCaseData && elPatient && !elPatient.classList.contains('hidden')) }));
+            $('btn-close-ref-table')?.addEventListener('click', close);
+            modal?.addEventListener('click', e => { if (e.target === modal) close(); });
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) close();
+            });
+
+            return { open, close, ensureDb };
         })();
 
         // =========================================================
@@ -7131,12 +9495,28 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                     'Hãy trả lời ngắn gọn, súc tích, chính xác bằng tiếng Việt (có thể dùng gạch đầu dòng Markdown dễ đọc).',
                     'Nếu người dùng đang luyện tập một ca lâm sàng, tuyệt đối không tiết lộ thẳng đáp án chẩn đoán cuối cùng trừ khi họ yêu cầu rõ ràng; ưu tiên gợi mở tư duy và giải thích kiến thức nền.',
                 ];
-                if (includeCaseContext && hasActiveCase()) {
-                    const summary = buildSafeCaseSummary();
-                    if (summary) {
-                        sysParts.push(`Dữ kiện ca bệnh người dùng đang xem (chỉ để tham chiếu ngữ cảnh):\n${summary}`);
-                    }
+                const activeCase = hasActiveCase();
+                const safeSummary = (includeCaseContext && activeCase) ? buildSafeCaseSummary() : '';
+                if (safeSummary) {
+                    sysParts.push(`Dữ kiện ca bệnh người dùng đang xem (chỉ để tham chiếu ngữ cảnh):\n${safeSummary}`);
                 }
+
+                // Inject medsimproM S2.3 reference-range context whenever relevant
+                try {
+                    const refDb = await refTableModule.ensureDb();
+                    if (refDb && window.MedSimRef) {
+                        const assistRefCtx = MedSimRef.buildAssistContext(refDb, {
+                            userText: text,
+                            history,
+                            caseSummary: safeSummary,
+                            caseData: (includeCaseContext && activeCase) ? currentCaseData : null,
+                            lockedRefs: (includeCaseContext && activeCase) ? currentCaseLockedRefs : null
+                        });
+                        if (assistRefCtx) {
+                            sysParts.push(assistRefCtx);
+                        }
+                    }
+                } catch {}
 
                 const recent = history.slice(-10);
                 const messages = [

@@ -1,7 +1,8 @@
 import { handleAiCall } from './ai-call.js';
 import { handleAdmin } from './admin.js';
+import { handleTests } from './tests.js';
 
-// Handler tổng — client gọi POST /api/ai-call và /api/admin như cũ.
+// Handler tổng — client gọi POST /api/ai-call, /api/admin và /api/tests.
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -17,6 +18,9 @@ export default {
     }
     if (pathname === '/api/admin' || pathname === '/admin') {
       return handleAdmin(request, env);
+    }
+    if (pathname === '/api/tests' || pathname === '/tests') {
+      return handleTests(request, env);
     }
 
     return new Response(JSON.stringify({ error: `Not found: ${pathname}` }), {

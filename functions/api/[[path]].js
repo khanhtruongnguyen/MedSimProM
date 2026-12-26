@@ -3,6 +3,7 @@
 // Logic y hệt worker/ai-call.js và worker/admin.js (Worker độc lập).
 import { handleAiCall } from './worker/ai-call.js';
 import { handleAdmin } from './worker/admin.js';
+import { handleTests } from './worker/tests.js';
 
 export async function onRequest(context) {
   const { request } = context;
@@ -25,6 +26,9 @@ export async function onRequest(context) {
   }
   if (pathname === '/api/admin') {
     return handleAdmin(request, context.env);
+  }
+  if (pathname === '/api/tests') {
+    return handleTests(request, context.env);
   }
 
   return new Response(JSON.stringify({ error: `Not found: ${pathname}` }), {
