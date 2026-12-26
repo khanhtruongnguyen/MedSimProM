@@ -1,6 +1,7 @@
 import { handleAiCall } from './ai-call.js';
 import { handleAdmin } from './admin.js';
 import { handleTests } from './tests.js';
+import { progressive } from './progressive.js';
 
 // Handler tổng — client gọi POST /api/ai-call, /api/admin và /api/tests.
 export default {
@@ -19,6 +20,7 @@ export default {
     if (pathname === '/api/admin' || pathname === '/admin') {
       return handleAdmin(request, env);
     }
+    if (pathname === '/api/progressive') return progressive(request,env);
     if (pathname === '/api/tests' || pathname === '/tests') {
       return handleTests(request, env);
     }

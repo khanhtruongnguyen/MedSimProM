@@ -1314,6 +1314,11 @@
                 </div>
 
                 <section id="foundation" class="hidden space-y-4 text-sm text-zinc-800">
+                    <button id="virtual-open" class="w-full text-left rounded-xl bg-zinc-900 text-white p-4">
+                        <span class="block text-xs tracking-wider">HUYẾT HỌC · S2.3</span>
+                        <strong class="block mt-1 text-lg">Bệnh nhân ảo →</strong>
+                        <span>Hỏi bệnh, khám và đọc phiếu xét nghiệm</span>
+                    </button>
                     <div class="grid grid-cols-2 gap-2">
                         <button id="f-oral" class="rounded-xl border p-3 font-semibold" aria-pressed="true">Vấn đáp AI</button>
                         <button id="f-bank" class="rounded-xl border p-3 font-semibold" aria-pressed="false">Ca có sẵn</button>
@@ -9709,6 +9714,21 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             }
             // Nếu không có session, login overlay đã hiển thị mặc định
         });
+    </script>
+    <script type="module">
+        import {mount} from './assets/progressive.mjs';
+        mount(document.getElementById('virtual-open'), async body => {
+            if (!currentSession) throw Error('Vui lòng đăng nhập lại.');
+            const res = await fetch(API_BASE + '/api/progressive', {
+                method:'POST', headers:{'Content-Type':'application/json',Authorization:'Bearer '+currentSession.access_token},
+                body: JSON.stringify(body)
+            });
+            if(res.status===404) throw Error('Máy chủ chưa cập nhật chế độ bệnh nhân ảo.');
+            const data = await res.json();
+            if (!res.ok) throw Error(data.error || 'Chưa thể tải ca.');
+            if (data._usage) updateUsageDisplay(data._usage);
+            return data;
+        }, () => currentSession?.user.id);
     </script>
 </body>
 </html>

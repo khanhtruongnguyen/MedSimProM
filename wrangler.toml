@@ -2,6 +2,9 @@ name = "medsim-api"
 main = "worker/index.js"
 compatibility_date = "2026-10-01"
 
+[build]
+command = "node scripts/prepare-progressive.mjs"
+
 # KHÔNG khai báo routes → dùng subdomain .workers.dev mặc định
 #   URL: https://medsim-api.khanhtruongnguyen.workers.dev
 # Sau này nếu có custom domain (vd: api.tenmien.com) → uncomment routes bên dưới:
