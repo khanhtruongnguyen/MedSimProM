@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L02-001 · Phân biệt cấu trúc các loại hemoglobin ở người",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng sau tóm tắt ba loại hemoglobin (Hb) sinh lý ở người trưởng thành theo bài giảng:\n| Loại Hb | Cấu trúc chuỗi globin | Tỷ lệ ở người trưởng thành | Đặc điểm ghi nhận |\n|---|---|---|---|\n| HbA₁ | α₂β₂ | 98% | α: 141 acid amin; β: 146 acid amin |\n| HbA₂ | α₂δ₂ | 2% | Điện di chạy chậm hơn HbA₁ |\n| HbF | α₂γ₂ | < 0,5% (mới sinh: 80%; 2–3 tháng: 50%) | Ái lực với O₂ cao hơn HbA₁ |\nCâu 1. Một phân tử HbA₁ hoàn chỉnh gồm bao nhiêu chuỗi globin và bao nhiêu nhóm hem?\nCâu 2. Nêu hai thành phần cấu tạo trực tiếp của một nhóm hem và hóa trị của ion sắt bắt buộc để vận chuyển O₂.\nCâu 3. So sánh thành phần chuỗi globin giữa HbA₁, HbA₂ và HbF (điểm giống và điểm khác).",
+    "answer_key": "Câu 1. Một phân tử HbA₁ hoàn chỉnh gồm 4 chuỗi globin (2 chuỗi α và 2 chuỗi β) và 4 nhóm hem (mỗi tiểu đơn vị = 1 hem + 1 chuỗi polypeptid), ngoài ra còn có 1 phân tử 2,3-DPG gắn giữa 2 chuỗi β.\nCâu 2. Hem = protoporphyrin IX + ion sắt hóa trị II (Fe²⁺). Để vận chuyển thuận nghịch phân tử O₂, sắt bắt buộc phải ở trạng thái Fe²⁺ (nếu bị oxy hóa thành Fe³⁺ sẽ tạo methemoglobin không vận chuyển được O₂).\nCâu 3. Giống nhau: cả ba loại đều có 2 chuỗi α (141 acid amin). Khác nhau: cặp chuỗi còn lại là β₂ ở HbA₁, δ₂ ở HbA₂ và γ₂ ở HbF.\nDễ nhầm – Nghĩ HbA₁ có 4 chuỗi α và β giống hệt nhau hoặc nhầm HbA₂ là α₂γ₂.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 4–6, 8, 12 (lưu ý sửa lỗi in hoa 'Α2δ2' ở slide 8 thành α₂δ₂)."
+  },
+  {
+    "title": "S23-L02-002 · Đọc đường cong bão hòa oxy của HbF và HbA",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Đọc số liệu"
+    ],
+    "case_content": "Trên đồ thị đường cong bão hòa oxy (O₂) trích từ bài giảng (trục hoành là phân áp oxy pO₂ tính bằng mmHg, trục tung là độ bão hòa oxy sO₂ tính bằng %), người ta ghi nhận hai giá trị P₅₀ (phân áp O₂ tại mức bão hòa 50%):\n- Đường cong HbF (hemoglobin bào thai) nằm lệch về bên trái: P₅₀ = 19 mmHg.\n- Đường cong HbA (hemoglobin người lớn) nằm lệch về bên phải: P₅₀ = 26,8 mmHg.\n- Tại pO₂ = 80 mmHg, cả hai đường đều tiệm cận khoảng 95,8%.\nCâu 1. Loại hemoglobin nào có ái lực với O₂ cao hơn? Dựa vào dữ kiện nào?\nCâu 2. Tại bánh nhau (nơi pO₂ thấp hơn phổi), chênh lệch vị trí giữa hai đường cong có ý nghĩa gì đối với thai nhi?\nCâu 3. Kể tên bốn yếu tố sinh lý ảnh hưởng tới sự kết hợp thuận nghịch giữa Hb và O₂ theo bài giảng.",
+    "answer_key": "Câu 1. HbF có ái lực với O₂ cao hơn HbA. Dữ kiện là P₅₀ của HbF thấp hơn (19 mmHg < 26,8 mmHg), nghĩa là HbF chỉ cần phân áp oxy thấp hơn để đạt mức bão hòa 50% (đường cong lệch trái).\nCâu 2. Ở pO₂ thấp tại bánh nhau, với cùng một mức phân áp oxy, HbF đạt độ bão hòa O₂ cao hơn HbA. Điều này giúp HbF của thai nhi dễ dàng tiếp nhận O₂ từ máu mẹ (chứa HbA) qua nhau thai.\nCâu 3. Theo bài giảng LEC 2, sự kết hợp thuận nghịch của Hb với O₂ phụ thuộc vào H⁺ (pH), 2,3-DPG, CO₂ và nhiệt độ.\nDễ nhầm – Cho rằng P₅₀ càng cao thì ái lực càng mạnh; thực tế P₅₀ thấp mới thể hiện ái lực cao hơn.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 7–10 (đồ thị trang 9). Giá trị P₅₀ 19 và 26,8 mmHg đọc trực tiếp từ hình trang 9."
+  },
+  {
+    "title": "S23-L02-003 · Khí CO và các chất oxy hóa tác động lên hemoglobin",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Bảng sau tóm tắt hai phản ứng bất thường giữa hemoglobin và tác nhân ngoại lai:\n| Phản ứng | Sản phẩm tạo thành | Hệ quả chính |\n|---|---|---|\n| HbO₂ + CO ⇌ HbCO + O₂ | Carboxyhemoglobin (HbCO) | CO đẩy O₂ khỏi vị trí gắn |\n| HbFe²⁺ → MetHbFe³⁺ + e⁻ | Methemoglobin (MetHb) | Mất khả năng vận chuyển O₂ |\nCâu 1. Vì sao chỉ một lượng nhỏ khí CO (carbon monoxide) trong không khí đã có thể gây thiếu oxy nặng?\nCâu 2. Kể tên ba chất oxy hóa có thể biến HbFe²⁺ thành MetHb theo bài giảng LEC 2.\nCâu 3. So sánh phản ứng tạo dẫn xuất carbamin (HbNHCOOH) với CO₂ và phản ứng tạo HbCO với CO.",
+    "answer_key": "Câu 1. Theo bài giảng, CO có ái lực gắn với Hb mạnh gấp hơn 210 lần so với O₂. Do đó CO dễ dàng cạnh tranh và đẩy O₂ ra khỏi phân tử HbO₂ tạo HbCO, làm giảm nhanh lượng Hb còn khả năng vận chuyển O₂ đến mô.\nCâu 2. Ba chất oxy hóa nêu trên slide là nitrit, clorat và cyanua (cyanid).\nCâu 3. Khi kết hợp với CO₂ (HbNH₂ + CO₂ ⇌ HbNHCOOH), CO₂ gắn vào nhóm amin tự do trên chuỗi globin theo phản ứng thuận nghịch sinh lý. Ngược lại, CO cạnh tranh trực tiếp với O₂ ở sắt của nhân hem với ái lực vượt trội (>210 lần O₂), gây ngộ độc thiếu oxy mô.\nDễ nhầm – Nghĩ rằng CO₂ và CO gắn vào cùng một vị trí trên phân tử hemoglobin.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 10 và 12."
+  },
+  {
+    "title": "S23-L02-004 · Đọc công thức chuyển đổi Transferrin từ TIBC",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Tính toán"
+    ],
+    "case_content": "Bài giảng cung cấp công thức ước tính gián tiếp transferrin huyết thanh từ khả năng gắn sắt toàn phần (TIBC – Total Iron Binding Capacity):\nTransferrin (g/L) = 0,007 × TIBC (µg/dL)\n(Khoảng tham chiếu theo bài giảng: TIBC 255–450 µg/dL; Transferrin 2,0–3,6 g/L.)\nMột mẫu xét nghiệm giả lập có TIBC = 400 µg/dL.\nCâu 1. Tính nồng độ transferrin gián tiếp (đơn vị g/L) của mẫu trên.\nCâu 2. Đối chiếu kết quả với khoảng tham chiếu trong bài giảng và cho biết transferrin này nằm trong giới hạn bình thường hay tăng.\nCâu 3. Dựa vào khối lượng phân tử transferrin (78.000 g/mol) và số vị trí gắn sắt (2 Fe³⁺/phân tử, tương ứng 2 × 56 = 112 g Fe/mol), giải thích ngắn gọn nguồn gốc hệ số 0,007.",
+    "answer_key": "Câu 1. Áp dụng công thức: Transferrin (g/L) = 0,007 × 400 = 2,8 g/L.\nCâu 2. So với khoảng tham chiếu 2,0–3,6 g/L của bài giảng, giá trị 2,8 g/L nằm trong giới hạn bình thường (TIBC 400 µg/dL cũng nằm trong 255–450 µg/dL).\nCâu 3. Một mol transferrin (78.000 g) gắn tối đa 2 mol Fe³⁺ (112 g), nên khối lượng transferrin gấp 78.000 ÷ 112 = 696,4 ≈ 700 lần khối lượng sắt bão hòa (TIBC). Vì 1 g/L = 10⁵ µg/dL, ta quy đổi: 700 ÷ 10⁵ = 0,007.\nDễ nhầm – Nhầm đơn vị giữa g/L và µg/dL nên nhân sai hệ số 10 hoặc 100.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 71, 73–74. Giá trị TIBC 400 µg/dL là giả lập."
+  },
+  {
+    "title": "S23-L02-005 · Tính độ bão hòa transferrin từ dữ kiện cơ bản",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Tính toán"
+    ],
+    "case_content": "Độ bão hòa transferrin (TfS – Transferrin Saturation) được tính theo công thức:\nTfS (%) = (Sắt huyết thanh / TIBC) × 100%\n(Chú ý hai chỉ số phải cùng đơn vị khối lượng/thể tích; khoảng tham chiếu TfS trong bài giảng là 25–35%.)\nCho hai mẫu huyết thanh giả lập (đã quy cùng đơn vị µg/dL):\n| Mẫu | Sắt huyết thanh (µg/dL) | TIBC (µg/dL) |\n|---|---|---|\n| X | 90 | 300 |\n| Y | 45 | 450 |\nCâu 1. Tính TfS (%) cho mẫu X và mẫu Y.\nCâu 2. Đối chiếu từng mẫu với khoảng tham chiếu 25–35%.\nCâu 3. Tại sao mẫu Y vừa có sắt huyết thanh thấp hơn vừa có TIBC cao hơn mẫu X lại khiến TfS giảm mạnh?",
+    "answer_key": "Câu 1. Mẫu X: TfS = (90 / 300) × 100% = 30%. Mẫu Y: TfS = (45 / 450) × 100% = 10%.\nĐơn vị µg/dL ở tử và mẫu triệt tiêu.\nCâu 2. Mẫu X (30%) nằm trong khoảng tham chiếu bình thường (25–35%). Mẫu Y (10%) giảm rõ rệt dưới giới hạn dưới (25%).\nCâu 3. Trong công thức tỷ lệ, mẫu Y có tử số (sắt huyết thanh) giảm một nửa đồng thời mẫu số (TIBC — phản ánh lượng transferrin gắn sắt) tăng gấp 1,5 lần so với X. Tác động kép 'tử nhỏ – mẫu lớn' làm TfS giảm xuống còn 1/3 so với mẫu X (10% so với 30%).\nDễ nhầm – Trộn lẫn đơn vị µmol/L (sắt HT) với µg/dL (TIBC) khi áp dụng công thức tính TfS.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 49 và 72. Số liệu hai mẫu X, Y là giả lập."
+  },
+  {
+    "title": "S23-L02-006 · Phân bố sắt giữa các khoang trong cơ thể",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Đọc sơ đồ"
+    ],
+    "case_content": "Sơ đồ phân bố sắt trong cơ thể người lớn (tổng lượng 3–4 g) ở bài giảng LEC 2, trang 45 ghi các khoang xấp xỉ như sau:\n| Khoang chứa sắt | Lượng sắt xấp xỉ (mg) |\n|---|---|\n| Hồng cầu lưu hành | 1.800 |\n| Tủy xương (sử dụng tạo hồng cầu) | 300 |\n| Myoglobin (cơ) | 300 |\n| Đại thực bào | 600 |\n| Gan (dự trữ, biến thiên) | 300–1.000 |\n| Transferrin huyết tương | 3 |\nCâu 1. Khoang nào chứa lượng sắt lớn nhất và khoang nào chứa lượng sắt nhỏ nhất trong bảng?\nCâu 2. Giải thích vì sao lượng sắt trên transferrin huyết tương chỉ khoảng 3 mg nhưng vẫn đáp ứng được nhu cầu tạo khoảng 6 g hemoglobin/ngày (xấp xỉ 20 mg sắt/ngày)?\nCâu 3. Dựa vào tỷ lệ sắt chiếm 0,34% trong hemoglobin (khoảng 1 mg sắt trong 1 mL hồng cầu), ước tính lượng sắt có trong 250 mL hồng cầu.",
+    "answer_key": "Câu 1. Khoang lớn nhất là hồng cầu lưu hành (1.800 mg). Khoang nhỏ nhất là transferrin huyết tương (3 mg).\nCâu 2. Transferrin là phương tiện vận chuyển luân chuyển liên tục giữa đại thực bào (nơi tái chế sắt từ hồng cầu già), ruột, gan và tủy xương. Dù tại một thời điểm chỉ mang khoảng 3 mg sắt, khoang vận chuyển này quay vòng rất nhanh trong ngày nên đủ cung cấp khoảng 20 mg sắt/ngày cho tủy xương tổng hợp hemoglobin.\nCâu 3. Vì 1 mL hồng cầu chứa xấp xỉ 1 mg sắt, nên 250 mL hồng cầu chứa khoảng 250 × 1 = 250 mg sắt.\nDễ nhầm – Nghĩ rằng định lượng sắt huyết thanh thấp đồng nghĩa toàn bộ kho sắt cơ thể đều bằng 0.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 43, 45 (hình phân bố sắt) và 46."
+  },
+  {
+    "title": "S23-L02-007 · Yếu tố tăng và ức chế hấp thu sắt ở ruột",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Phân loại"
+    ],
+    "case_content": "Một sinh viên liệt kê các thành phần thường gặp trong bữa ăn hoặc thuốc đi kèm: acid ascorbic (vitamin C), trà đặc (chứa tannat), thịt cá, sữa giàu calci, cám ngũ cốc (chứa phytat), acid HCl dạ dày, thuốc kháng acid (antacid).\nCâu 1. Xếp bảy yếu tố trên thành hai nhóm: tăng hấp thu sắt và ức chế hấp thu sắt.\nCâu 2. Sắt không gắn hem phải ở hóa trị nào (Fe²⁺ hay Fe³⁺) để được tế bào ruột hấp thu?\nCâu 3. Vì sao cân bằng sắt trong cơ thể chủ yếu được duy trì bằng điều hòa hấp thu chứ không phải điều hòa bài tiết?",
+    "answer_key": "Câu 1. Nhóm tăng hấp thu: acid ascorbic (vitamin C), thịt cá, acid HCl dạ dày.\nNhóm ức chế hấp thu: trà đặc (tannat), sữa giàu calci, cám ngũ cốc (phytat), thuốc kháng acid (antacid).\nCâu 2. Sắt không gắn hem phải ở dạng sắt hóa trị II (Fe²⁺) để đi qua màng đỉnh tế bào ruột vào bên trong.\nCâu 3. Theo bài giảng LEC 2, cơ thể không có con đường chuyên biệt để chủ động thải trừ sắt thừa ra ngoài (chỉ mất lượng nhỏ thụ động qua bong tróc tế bào da, ruột, nước tiểu và kinh nguyệt). Do đó, cân bằng sắt phải được điều chỉnh chủ yếu ở khâu hấp thu tại ruột.\nDễ nhầm – Cho rằng ăn nhiều sắt thừa thì thận sẽ tăng lọc thải hết như một số ion hòa tan khác.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 53, 55, 57, 62–63."
+  },
+  {
+    "title": "S23-L02-008 · Nhận diện ba bệnh di truyền rối loạn chuyển hóa bilirubin",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng mô tả ba hội chứng di truyền giả lập (ký hiệu I, II, III) về chuyển hóa bilirubin:\n| Hội chứng | Tổn thương chính | Loại bilirubin tăng ưu thế | Mức độ lâm sàng |\n|---|---|---|---|\n| I | Thiếu hụt trầm trọng UDP-glucuronyl transferase (UGT1A1) | ? | Vàng da rất nặng |\n| II | Giảm nhẹ hoạt tính UGT1A1 | ? | Vàng da nhẹ khi bị ốm |\n| III | Bất thường vận chuyển bilirubin liên hợp vào hệ dẫn mật | ? | Vàng da nhẹ |\nCâu 1. Gọi tên đúng ba hội chứng I, II và III theo bài giảng.\nCâu 2. Điền loại bilirubin tăng ưu thế (tự do/gián tiếp hay liên hợp/trực tiếp) cho từng hội chứng.\nCâu 3. Vì sao bilirubin tự do ở mức rất cao đặc biệt nguy hiểm với trẻ sơ sinh?",
+    "answer_key": "Câu 1. I là hội chứng Crigler–Najjar; II là hội chứng Gilbert; III là hội chứng Dubin–Johnson.\nCâu 2. Hội chứng I (Crigler–Najjar): bilirubin tự do (gián tiếp) tăng rất cao (↑↑↑). Hội chứng II (Gilbert): bilirubin tự do (gián tiếp) tăng nhẹ (↑). Hội chứng III (Dubin–Johnson): bilirubin liên hợp (trực tiếp) tăng cao (↑↑).\nVì I và II rối loạn khâu liên hợp nên bilirubin tự do ứ lại; còn III đã liên hợp được nhưng không bài tiết vào đường mật nên bilirubin liên hợp trào ngược vào máu.\nCâu 3. Bilirubin tự do không tan trong nước mà tan trong lipid, có thể thấm vào não và gây độc thần kinh ở trẻ sơ sinh (khi hàng rào máu – não chưa hoàn thiện).\nDễ nhầm – Xếp hội chứng Dubin–Johnson vào nhóm tăng bilirubin tự do.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 16–17, 24."
+  },
+  {
+    "title": "S23-L02-009 · Phân biệt ba giai đoạn thiếu sắt bằng bộ xét nghiệm",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng kết quả giả lập của ba người trưởng thành (đã loại trừ viêm nhiễm cấp/mạn) như sau:\n| Chỉ số | Người 1 | Người 2 | Người 3 | Tham chiếu (theo bài giảng) |\n|---|---|---|---|---|\n| Ferritin (µg/L) | 16 | 10 | 8 | Nam 20–250; Nữ 20–200 |\n| Transferrin (g/L) | 3,7 | 4,0 | 4,5 | 2,0–3,6 |\n| Sắt huyết thanh | Bình thường | Giảm | Giảm | ♂ 11–27; ♀ 7–26 µmol/L |\n| Độ bão hòa transferrin (%) | Giảm nhẹ | Giảm rõ | Giảm rất rõ | 25–35% |\n| Hemoglobin & kích thước HC | Bình thường | Bình thường | Giảm, HC nhỏ nhược sắc | Theo tuổi, giới |\nCâu 1. Xếp Người 1, Người 2 và Người 3 vào đúng ba giai đoạn thiếu sắt (tiền tiềm tàng, tiềm tàng, lâm sàng).\nCâu 2. Giải thích thứ tự thay đổi của ferritin, transferrin và hemoglobin khi cơ thể cạn dần sắt.\nCâu 3. Trong ba giai đoạn trên, giai đoạn nào mới bắt đầu ảnh hưởng trực tiếp tới hình thái hồng cầu?",
+    "answer_key": "Câu 1. Người 1: thiếu sắt tiền tiềm tàng (chỉ giảm dự trữ ferritin < 20 µg/L, transferrin tăng nhẹ 3,6–3,8 g/L, sắt HT và Hb còn bình thường). Người 2: thiếu sắt tiềm tàng (ferritin < 12 µg/L, transferrin > 3,8 g/L, sắt HT và độ bão hòa giảm, nhưng chưa thiếu máu). Người 3: thiếu sắt lâm sàng (thiếu máu nhược sắc, hồng cầu nhỏ kèm giảm cả sắt dự trữ, vận chuyển và Hb).\nCâu 2. Cơ thể ưu tiên bảo vệ tạo hồng cầu nên rút dần kho dự trữ trước (ferritin giảm đầu tiên), đồng thời tăng tổng hợp protein vận chuyển (transferrin tăng) để tăng khả năng huy động sắt. Khi kho dự trữ cạn, sắt vận chuyển (sắt HT, TfS) mới giảm rõ. Cuối cùng mới đến thiếu sắt cung cấp cho tủy tạo hemoglobin và hồng cầu nhỏ nhược sắc.\nCâu 3. Chỉ tới giai đoạn 3 (thiếu sắt lâm sàng) thì hemoglobin, kích thước hồng cầu (MCV) mới giảm rõ.\nDễ nhầm – Loại trừ thiếu sắt chỉ vì hemoglobin còn bình thường (bỏ sót giai đoạn tiền tiềm tàng và tiềm tàng).\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 70, 73, 75, 79–81, 88 (không dùng trang 83 vì slide đó bị nhầm đơn vị ferritin). Số liệu 3 người là giả lập."
+  },
+  {
+    "title": "S23-L02-010 · Phân biệt thiếu sắt thực sự và rối loạn phân bố sắt do viêm mạn",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "So sánh"
+    ],
+    "case_content": "Hai mẫu xét nghiệm giả lập đều có thiếu máu và giảm sắt huyết thanh:\n| Chỉ số | Mẫu A | Mẫu B |\n|---|---|---|\n| Ferritin | Giảm sâu | Tăng |\n| Transferrin | Tăng cao | Giảm hoặc bình thường |\n| Sắt huyết thanh | Giảm | Giảm |\n| Độ bão hòa transferrin | Giảm rất mạnh | Giảm hoặc bình thường |\n| Hồng cầu | Nhỏ, nhược sắc | Bình thường hoặc nhược sắc nhẹ |\nCâu 1. Đối chiếu bảng tổng hợp bài giảng (trang 88), mẫu nào gợi ý thiếu sắt lâm sàng và mẫu nào gợi ý rối loạn phân bố sắt (ví dụ thiếu máu do viêm mạn – ACD)?\nCâu 2. Nêu vai trò của hormon gan hepcidin và protein ferroportin trong cơ chế làm sắt huyết thanh giảm ở Mẫu B.\nCâu 3. Tại sao ferritin ở Mẫu B lại tăng dù sắt huyết thanh thấp?",
+    "answer_key": "Câu 1. Mẫu A gợi ý thiếu sắt lâm sàng (cạn cả dự trữ ferritin lẫn sắt lưu hành, transferrin tăng bù). Mẫu B gợi ý rối loạn phân bố sắt (viêm mạn, khối u — thiếu máu do bệnh mạn tính/ACD).\nCâu 2. Theo bài giảng (trang 67, 69), tình trạng nhiễm trùng hoặc viêm kích thích gan tăng tổng hợp hepcidin. Hepcidin gắn vào ferroportin (kênh xuất sắt ở màng đáy tế bào ruột và màng đại thực bào) gây nội hóa và thoái hóa kênh này. Kết quả là sắt bị khóa chặt trong đại thực bào (lưới nội mô) và giảm hấp thu ở ruột, làm sắt huyết thanh hạ thấp.\nCâu 3. Trong Mẫu B, tổng lượng sắt dự trữ thực sự không cạn mà bị 'cô lập' trong đại thực bào hệ võng nội mô; đồng thời ferritin là protein phản ứng pha cấp nên tăng trong bối cảnh viêm.\nDễ nhầm – Nhìn thấy sắt huyết thanh thấp là vội kết luận thiếu sắt dự trữ mà bỏ qua ferritin và transferrin.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 65, 67, 69, 88. Dữ liệu bảng Mẫu A, B là giả lập."
+  },
+  {
+    "title": "S23-L02-011 · Cơ chế điều hòa hepcidin trong bốn trạng thái sinh lý – bệnh lý",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Chuỗi nguyên nhân"
+    ],
+    "case_content": "Bài giảng nêu bốn quá trình chính điều chỉnh tổng hợp hepcidin ở tế bào gan: (1) tình trạng sắt, (2) hoạt động tạo hồng cầu, (3) thiếu oxy và (4) viêm.\nXét hai tình huống giả lập:\n- Tình huống 1: Mất máu mạn dẫn đến thiếu oxy mô và tăng hoạt tính erythropoietin (EPO).\n- Tình huống 2: Nhiễm khuẩn mạn tính gây phản ứng viêm kéo dài.\nCâu 1. Ở Tình huống 1 và 2, tổng hợp hepcidin của tế bào gan tăng hay giảm?\nCâu 2. Nêu ảnh hưởng tương ứng của mỗi tình huống lên hoạt động của ferroportin ở tế bào ruột và đại thực bào.\nCâu 3. Giải thích vai trò của ceruloplasmin và hephaestin ngay sau bước sắt đi qua ferroportin.",
+    "answer_key": "Câu 1. Tình huống 1 (thiếu oxy, thiếu máu, tăng EPO): hepcidin giảm. Tình huống 2 (viêm/nhiễm khuẩn): hepcidin tăng.\nCâu 2. Tình huống 1: hepcidin giảm → ferroportin duy trì hoạt động trên màng → tăng hấp thu sắt từ thức ăn ở ruột và tăng giải phóng sắt dự trữ từ đại thực bào vào máu cho tủy xương tạo hồng cầu. Tình huống 2: hepcidin tăng → kích hoạt nội hóa và thoái hóa ferroportin → giảm hấp thu sắt ở ruột và giữ sắt trong đại thực bào.\nCâu 3. Ferroportin đưa sắt ra khỏi tế bào ở dạng Fe²⁺. Hephaestin (ở tế bào ruột) và ceruloplasmin (ở gan và đại thực bào) là các ferroxidase chứa đồng giúp oxy hóa Fe²⁺ thành Fe³⁺ để gắn vào transferrin trong tuần hoàn.\nDễ nhầm – Đảo ngược chiều tác động của hepcidin (nhầm rằng hepcidin tăng giúp tăng hấp thu sắt).\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 56, 65, 67, 69."
+  },
+  {
+    "title": "S23-L02-012 · Phân biệt ba loại vàng da bằng chuyển hóa bilirubin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng kết quả giả lập mô tả ba người bị vàng da (X, Y, Z):\n| Đặc điểm | X | Y | Z |\n|---|---|---|---|\n| Bilirubin ưu thế trong máu | Gián tiếp (tự do) tăng cao | Trực tiếp (liên hợp) tăng cao | Cả hai cùng tăng |\n| Màu sắc phân | Sẫm màu | Nhạt/bạc màu | Bình thường hoặc nhạt nhẹ |\n| Bối cảnh lâm sàng | Tan huyết kéo dài | Sỏi kẹt đường mật ngoài gan | Viêm gan cấp tổn thương tế bào gan |\nCâu 1. Xếp X, Y, Z vào đúng nhóm vàng da trước gan, tại gan hay sau gan.\nCâu 2. Giải thích vì sao phân của Y bạc màu còn phân của X lại sẫm màu (liên hệ urobilinogen và stercobilin).\nCâu 3. Vì sao ở Y có thể xuất hiện bilirubin liên hợp trong nước tiểu, còn ở X thì không?",
+    "answer_key": "Câu 1. X là vàng da trước gan (tan huyết); Y là vàng da sau gan (tắc mật ngoài gan); Z là vàng da tại gan (tổn thương tế bào gan).\nCâu 2. Ở X, lượng lớn hồng cầu bị phá hủy tạo nhiều bilirubin tự do; gan tăng liên hợp và bài tiết xuống ruột làm tăng urobilinogen và tăng stercobilin nên phân sẫm màu. Ở Y, sỏi cản trở mật xuống tá tràng nên ít bilirubin liên hợp tới ruột, lượng stercobilin tạo thành giảm mạnh khiến phân bạc màu.\nCâu 3. Bilirubin liên hợp (diglucuronide) tan tốt trong nước nên khi tăng cao trong máu ở Y có thể lọc qua cầu thận ra nước tiểu. Ngược lại, bilirubin tự do tăng ở X không tan trong nước và gắn chặt với albumin nên không lọc qua thận ra nước tiểu.\nDễ nhầm – Nhầm lẫn rằng tăng bất kỳ loại bilirubin nào cũng làm nước tiểu có bilirubin.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 17–18, 20–23. Bảng dữ liệu X, Y, Z là giả lập."
+  },
+  {
+    "title": "S23-L02-013 · Tan huyết nội mạch và vai trò của haptoglobin, hemopexin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Bình thường hơn 90% hồng cầu già bị tiêu hủy ở đại thực bào (ngoại mạch) và dưới 10% hemoglobin giải phóng trực tiếp vào máu (nội mạch). Xét một tình huống giả lập tan huyết nội mạch tăng mạnh cấp tính.\nCâu 1. Kể tên hai protein huyết tương chuyên bắt giữ dimer (α, β) và hem/hematin tự do theo sơ đồ trang 19 bài giảng.\nCâu 2. Khi tan huyết nội mạch xảy ra ồ ạt, nồng độ haptoglobin tự do trong huyết thanh sẽ thay đổi theo chiều nào? Vì sao?\nCâu 3. Nơi đích xử lý phức hợp Haptoglobin–dimer và phức hợp Hem–Hemopexin là những cơ quan/tế bào nào?",
+    "answer_key": "Câu 1. Haptoglobin bắt giữ dimer globin (α, β); hemopexin bắt giữ hem tự do và hematin tự do.\nCâu 2. Nồng độ haptoglobin tự do trong huyết thanh giảm mạnh (có thể gần bằng 0). Nguyên nhân là lượng lớn dimer Hb giải phóng vào máu nhanh chóng gắn hết vào haptoglobin có sẵn để tạo phức hợp đưa đi thoái hóa, vượt tốc độ tổng hợp bù.\nCâu 3. Phức hợp Haptoglobin–dimer được đưa tới tế bào hệ võng nội mô để thoái hóa hem thành bilirubin. Phức hợp Hem–Hemopexin và Hematin–Hemopexin được đưa về gan để thoái hóa tiếp nhờ enzym heme oxygenase.\nDễ nhầm – Cho rằng mọi hồng cầu già bình thường đều vỡ trực tiếp trong lòng mạch rồi mới về lách.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 14, 19."
+  },
+  {
+    "title": "S23-L02-014 · Độc tính của chì lên hai enzym sinh tổng hợp hem",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Chuỗi nguyên nhân"
+    ],
+    "case_content": "Chì (Pb²⁺) là kim loại nặng ức chế mạnh một số enzym trong con đường sinh tổng hợp hem (phần lớn xảy ra ở tiền thân hồng cầu tủy xương 80% và gan 15%).\nMột mẫu xét nghiệm giả lập ở người phơi nhiễm chì ghi nhận: thiếu máu, tăng nồng độ δ-aminolevulinate (ALA) trong nước tiểu, kèm đau bụng và triệu chứng rối loạn thần kinh.\nCâu 1. Kể tên ít nhất hai enzym tổng hợp hem bị chì ức chế theo bài giảng LEC 2 (gợi ý một enzym ở bào tương và một ở ty thể).\nCâu 2. Nêu hai cơ chế giải thích vì sao sự ứ đọng ALA lại gây triệu chứng rối loạn thần kinh.\nCâu 3. Phản ứng tạo ALA từ giai đoạn 1 xảy ra ở bào quan nào và cần dẫn xuất của vitamin nào làm coenzym?",
+    "answer_key": "Câu 1. Theo bài giảng (trang 29, 35), chì ức chế mạnh ALA dehydratase (hay PBG synthase, ở bào tương, vốn cần Zn²⁺) và ferrochelatase (ở ty thể — bước gắn sắt vào protoporphyrin IX). Bài giảng còn nêu uroporphyrinogen decarboxylase cũng có thể bị ảnh hưởng bởi chì.\nCâu 2. Hai cơ chế: (1) ALA có cấu trúc tương tự GABA (một chất ức chế dẫn truyền thần kinh trung ương) nên làm nhiễu loạn hoạt động thần kinh; (2) ALA tự oxy hóa sinh ra các gốc tự do gây tổn thương tế bào thần kinh.\nCâu 3. Giai đoạn 1 (tổng hợp ALA) xảy ra trong ty thể và cần pyridoxal phosphate (dẫn xuất của vitamin B₆) làm coenzym.\nDễ nhầm – Nhầm lẫn vị trí các giai đoạn tổng hợp hem (giai đoạn 1 và 3 ở ty thể, giai đoạn 2 ở bào tương).\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 25, 27–29, 35–36. Bối cảnh xét nghiệm là giả lập."
+  },
+  {
+    "title": "S23-L02-015 · Phân tích bất thường sinh tổng hợp globin: HbS và Thalassemia",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "So sánh"
+    ],
+    "case_content": "Bảng sau mô tả hai rối loạn di truyền giả lập ở phần protein globin của hemoglobin:\n| Đặc điểm | Bệnh lý 1 (HbS) | Bệnh lý 2 (Thalassemia) |\n|---|---|---|\n| Bản chất đột biến | Thay đổi trình tự acid amin chuỗi β | Bất thường gen điều hòa tổng hợp chuỗi α hoặc β |\n| Phân loại rối loạn | Rối loạn chất lượng (cấu trúc) | ? (1) |\n| Hậu quả chính | Giảm độ tan/bền vững của Hb | ? (2) |\nCâu 1. Điền đúng nội dung cho (1) và (2).\nCâu 2. Nêu chính xác đột biến acid amin của chuỗi β ở bệnh HbS (lưu ý kiểm chứng thứ tự thay thế).\nCâu 3. Vì sao mất cân bằng tổng hợp giữa chuỗi α và β lại gây thiếu máu hồng cầu nhỏ và huyết tán?",
+    "answer_key": "Câu 1. (1) Rối loạn số lượng chuỗi globin (suy giảm tổng hợp chuỗi α hoặc β). (2) Mất cân bằng tỷ lệ chuỗi globin → huyết tán và thiếu máu hồng cầu nhỏ (thể nhẹ đến nặng tùy mức độ đột biến).\nCâu 2. Trong bệnh HbS chuẩn, acid glutamic (Glu) ở vị trí số 6 của chuỗi β bị thay bằng valin (Val) — tức Glu6Val.\nLưu ý đối chiếu tài liệu: trên slide gốc LEC 2 trang 39 có câu gõ ngược 'Val ở vị trí số 6 thay bởi Glu'; theo cơ sở hóa sinh chuẩn (ghi nhận trong giáo trình và phần đính chính học liệu), chuỗi bình thường có Glu ở vị trí 6 và đột biến thay thế bằng Val.\nCâu 3. Khi thiếu một loại chuỗi (ví dụ β), lượng tetramer HbA₁ (α₂β₂) hoàn chỉnh tạo ra giảm khiến hồng cầu nhỏ và ít Hb (nhược sắc). Đồng thời, các chuỗi còn lại dư thừa kém bền, dễ kết tủa gây tổn thương hồng cầu và dẫn tới huyết tán.\nDễ nhầm – Nhầm lẫn chiều thay thế Glu → Val với Val → Glu do lỗi gõ ngược trên slide gốc.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 38–39; đối chiếu mục bệnh huyết sắc tố trong sách/Chuong-8-Huyet-hoc.md, dòng 538–628. Bảng là tóm tắt minh họa."
+  },
+  {
+    "title": "S23-L02-016 · Định hướng bảng enzyme trong bệnh porphyria",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng sau trích chọn ba dòng kết quả giả lập dựa trên bảng rối loạn sinh tổng hợp hem (LEC 2, trang 36):\n| Mẫu | Triệu chứng nổi bật | Chất tăng trong xét nghiệm |\n|---|---|---|\n| 1 | Đau bụng, triệu chứng tâm thần kinh | ↑ ALA và PBG trong nước tiểu |\n| 2 | Nhạy cảm ánh sáng, không nêu đau bụng | ↑ protoporphyrin trong phân |\n| 3 | Thiếu máu (RBC và Hb giảm) | Không ghi nhận tăng ALA/PBG |\nCâu 1. Đối chiếu bảng trang 36 bài giảng, gợi ý enzym bị ảnh hưởng tương ứng với Mẫu 1, 2 và 3.\nCâu 2. Giải thích vì sao thiếu enzym bước đầu tiên (Mẫu 3) gây thiếu máu nhưng không làm tích tụ ALA hay PBG.\nCâu 3. Nguồn gốc tên gọi 'porphyria' bắt nguồn từ hiện tượng gì?",
+    "answer_key": "Câu 1. Mẫu 1: thiếu hụt uroporphyrinogen I synthase (tăng ALA và PBG nước tiểu, đau bụng và triệu chứng tâm thần kinh). Mẫu 2: thiếu hụt ferrochelatase (tăng protoporphyrin phân, nhạy cảm ánh sáng). Mẫu 3: thiếu hụt ALA synthase (giảm tạo hem nên giảm RBC và Hb).\nCâu 2. ALA synthase là enzym ở giai đoạn 1 xúc tác tạo δ-aminolevulinate (ALA). Khi thiếu enzym này, nguyên liệu đầu nguồn không được tạo thành nên cả ALA lẫn PBG (bước sau) đều không bị ứ đọng; hậu quả chính là thiếu hem dẫn tới thiếu máu.\nCâu 3. Porphyria bắt nguồn từ tiếng Hy Lạp 'porphyros' nghĩa là màu tím, mô tả nước tiểu có màu tím khi các tiền chất porphyrin tích tụ và thải ra ngoài.\nDễ nhầm – Nhầm lẫn nhóm porphyria gây triệu chứng thần kinh – đau bụng (ứ tiền chất sớm ALA/PBG) với nhóm nhạy cảm ánh sáng (ứ porphyrin vòng).\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 35–36. Ba mẫu 1, 2, 3 là giả lập."
+  },
+  {
+    "title": "S23-L02-017 · So sánh hai giả thuyết thừa sắt qua hồng cầu lưới",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Hai mẫu xét nghiệm giả lập đều có đặc điểm thừa sắt: ferritin tăng, transferrin giảm hoặc bình thường, sắt huyết thanh tăng hoặc bình thường, độ bão hòa transferrin tăng hoặc bình thường.\n- Mẫu P: Hồng cầu lưới tăng cao, có các dấu hiệu phá hủy hồng cầu (haptoglobin giảm, bilirubin gián tiếp tăng).\n- Mẫu Q: Hồng cầu lưới không tăng, không có bằng chứng truyền máu nhiều lần.\nCâu 1. Dựa vào bảng tổng hợp trang 88 bài giảng LEC 2, xếp loại cơ chế thừa sắt phù hợp với Mẫu P và Mẫu Q.\nCâu 2. Nêu phản ứng hóa học cơ bản giải thích vì sao sắt tự do dư thừa (Fe²⁺) lại gây độc cho nhu mô các cơ quan như gan, tim, tụy.\nCâu 3. Vì sao ferritin được bài giảng nhận xét là kém nhạy hơn TIBC, sắt huyết thanh và độ bão hòa transferrin trong phát hiện thừa sắt sớm?",
+    "answer_key": "Câu 1. Mẫu P gợi ý thừa sắt do tan huyết (hồng cầu lưới tăng bù trừ kèm dấu hiệu huyết tán). Mẫu Q gợi ý thừa sắt do tạo hồng cầu không hiệu quả (hồng cầu lưới không tăng), ngoài ra cần khảo sát thêm khả năng nhiễm sắc tố sắt di truyền (khi sắt HT, TfS và ferritin tăng rõ kèm tổn thương cơ quan) nếu chưa loại trừ.\nCâu 2. Sắt hóa trị II tự do xúc tác phản ứng tạo gốc tự do hydroxyl có độc tính cao (phản ứng Fenton, trang 42): Fe²⁺ + H₂O₂ → Fe³⁺ + OH⁻ + •OH. Các gốc tự do này phá hủy màng và bào quan, gây lắng đọng hemosiderin và rối loạn chức năng mô, cơ quan.\nCâu 3. Theo trang 75 và 88 bài giảng, ferritin tăng trong nhiều tình huống (kể cả viêm, rối loạn phân bố sắt) và phản ánh kho dự trữ toàn cơ thể, do đó kém nhạy/đặc hiệu hơn việc phối hợp sắt HT, TIBC và độ bão hòa transferrin khi nhận diện thừa sắt sớm.\nDễ nhầm – Nhìn thấy ferritin tăng là vội kết luận thừa sắt do truyền máu mà bỏ qua hồng cầu lưới và bối cảnh viêm/tan huyết.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 42, 72, 75, 86–88. Hai mẫu P, Q là giả lập."
+  },
+  {
+    "title": "S23-L02-018 · Nhận diện yếu tố gây nhiễu khi đọc bộ chỉ số sắt",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Một bệnh nhân giả lập bị suy dinh dưỡng nặng (albumin và protein máu rất thấp) đồng thời đang có đợt nhiễm khuẩn mạn tính. Phiếu xét nghiệm chỉ ghi nhận duy nhất hai chỉ số:\n- Transferrin = 1,4 g/L (khoảng tham chiếu: 2,0–3,6 g/L)\n- Ferritin = 180 µg/L (khoảng tham chiếu nữ: 20–200 µg/L)\nMột bạn sinh viên kết luận chắc chắn: 'Transferrin giảm và ferritin ở mức bình thường cao chứng tỏ người này hoàn toàn không thiếu sắt.'\nCâu 1. Nêu ít nhất hai yếu tố gây nhiễu có thể làm kết luận trên chưa đủ căn cứ.\nCâu 2. Nếu bệnh nhân đồng thời thiếu sắt dự trữ và đang bị viêm mạn, chỉ số nào trong bộ xét nghiệm hóa sinh ở trang 76 bài giảng hỗ trợ đánh giá chính xác hơn? Giải thích.\nCâu 3. Kể thêm ba tình huống khác có thể làm giảm giả transferrin theo trang 73 bài giảng.",
+    "answer_key": "Câu 1. Hai yếu tố gây nhiễu lớn: (1) Suy dinh dưỡng/ăn nghèo protein làm gan giảm tổng hợp transferrin, khiến transferrin giảm dù có thể đang thiếu sắt (nhiễu ngược chiều với xu hướng tăng transferrin khi thiếu sắt); (2) Nhiễm khuẩn/viêm mạn tính làm tăng hepcidin (gây rối loạn phân bố sắt) và có thể giữ ferritin tăng cao dù kho sắt thực sự đang cạn kiệt.\nCâu 2. Thụ thể transferrin hòa tan (sTfR – soluble Transferrin Receptor, trang 76). sTfR tăng khi thiếu sắt và phản ánh đúng hoạt động sinh máu tại tủy xương (trên màng tế bào tiền thân hồng cầu), ít bị nhiễu bởi phản ứng viêm hơn ferritin.\nCâu 3. Theo trang 73 bài giảng, transferrin còn có thể giảm khi: chế độ ăn nghèo protein, xơ gan và hội chứng thận hư (HCTH).\nDễ nhầm – Diễn giải ferritin và transferrin một cách máy móc mà không xét tình trạng viêm và dinh dưỡng protein của người bệnh.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 69, 73, 75–76, 88. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L02-019 · Dự đoán kết quả khi thay đổi đơn vị và công thức đánh giá sắt",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Phân tích sai số"
+    ],
+    "case_content": "Sinh viên nhận phiếu kết quả giả lập chưa chuẩn hóa đơn vị như sau:\n| Chỉ số | Kết quả | Đơn vị | Khoảng tham chiếu (bài giảng) |\n|---|---|---|---|\n| Sắt huyết thanh | 10 | µmol/L | Nam 11–27; Nữ 7–26 µmol/L |\n| TIBC | 420 | µg/dL | 255–450 µg/dL |\n(Gợi ý quy đổi chuẩn hóa học: nguyên tử khối sắt ≈ 55,85 ≈ 56 g/mol, nên 1 µmol/L sắt ≈ 5,6 µg/dL.)\nMột bạn tính thẳng độ bão hòa transferrin: TfS = (10 / 420) × 100% = 2,38%.\nCâu 1. Phép tính TfS = 2,38% sai ở đâu? Tính lại TfS đúng (%) sau khi quy đổi cùng đơn vị µg/dL.\nCâu 2. Tính transferrin gián tiếp (g/L) theo công thức của bài giảng và đối chiếu với khoảng tham chiếu 2,0–3,6 g/L.\nCâu 3. Vì sao vẫn chưa thể xếp loại người này bị thiếu sắt hay bình thường nếu chỉ có hai dòng dữ liệu trên?",
+    "answer_key": "Câu 1. Phép tính 2,38% sai vì chia trực tiếp sắt huyết thanh (µmol/L) cho TIBC (µg/dL) khi hai đại lượng chưa cùng đơn vị.\nQuy đổi: Sắt HT = 10 µmol/L × 5,6 = 56 µg/dL.\nTfS (%) = (56 / 420) × 100% ≈ 13,3% (nếu dùng 55,85: 55,85 / 420 × 100% ≈ 13,3%). Giá trị 13,3% thấp rõ rệt so với khoảng bình thường 25–35% (gấp ~5,6 lần con số sai 2,38%).\nCâu 2. Transferrin (g/L) = 0,007 × TIBC (µg/dL) = 0,007 × 420 = 2,94 g/L. Giá trị 2,94 g/L nằm trong giới hạn bình thường 2,0–3,6 g/L của bài giảng.\nCâu 3. Chưa đủ để xếp loại vì thiếu ít nhất ba thông tin quan trọng: (1) giới tính và tuổi (sắt HT 10 µmol/L là giảm nhẹ ở nam 11–27 nhưng bình thường ở nữ 7–26); (2) ferritin (để phân biệt cạn dự trữ thật sự hay rối loạn phân bố sắt do viêm); (3) chỉ số huyết học (Hb, MCV, MCH) và bối cảnh viêm/dinh dưỡng.\nDễ nhầm – Áp dụng máy móc công thức tỷ số phần trăm khi tử số và mẫu số khác đơn vị đo.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 70–74, 88. Số liệu phiếu xét nghiệm là giả lập."
+  },
+  {
+    "title": "S23-L02-020 · Liên hệ cấu trúc 2,3-DPG với hai trạng thái gắn oxy ở mô và phổi",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC02",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Xét phân tử 2,3-DPG (2,3-diphosphoglycerate) trong hồng cầu người trưởng thành. Bài giảng nêu 2,3-DPG được tạo ra từ thoái hóa glucose, gắn tỷ lệ 1:1 qua liên kết muối với hai chuỗi β của HbA₁ và làm giảm ái lực của Hb với O₂.\nĐặt ba kịch bản thay đổi đơn lẻ:\n- Kịch bản A: Nồng độ 2,3-DPG trong hồng cầu giảm mạnh.\n- Kịch bản B: Thay cặp chuỗi β₂ bằng cặp chuỗi γ₂ (chuyển từ HbA₁ sang HbF).\n- Kịch bản C: Mô đang hoạt động mạnh làm tăng CO₂ và ion H⁺ tại chỗ.\nCâu 1. Dự đoán chiều dịch chuyển (sang trái hay sang phải) của đường cong bão hòa oxy ở từng kịch bản A, B và C.\nCâu 2. Trong Kịch bản A, dù hemoglobin vẫn gắn đủ oxy ở phổi, việc cung cấp oxy cho mô ngoại vi thay đổi như thế nào?\nCâu 3. Giải thích vì sao một người trưởng thành có thể gặp khó khăn nếu chỉ dùng đơn độc dữ kiện SpO₂ hoặc số lượng Hb mà bỏ qua ái lực gắn O₂ của hemoglobin.",
+    "answer_key": "Câu 1. Kịch bản A (giảm 2,3-DPG): đường cong dịch sang trái (ái lực với O₂ tăng lên). Kịch bản B (HbA₁ → HbF): đường cong dịch sang trái (HbF có ái lực O₂ cao hơn, P₅₀ = 19 so với 26,8 mmHg ở HbA). Kịch bản C (tăng CO₂ và H⁺): đường cong dịch sang phải (ái lực giảm, dễ nhả O₂ tại mô).\nCâu 2. Khi 2,3-DPG giảm mạnh, ái lực của Hb với O₂ tăng cao nên hemoglobin 'giữ chặt' oxy và khó nhả O₂ cho mô tại phân áp oxy thấp của mao mạch mô (lượng oxy giải phóng đến mô giảm dù máu lên phổi vẫn bão hòa tốt).\nCâu 3. Khả năng cung cấp oxy cho mô phụ thuộc cả vào lượng Hb (sức chở O₂), độ bão hòa O₂ lẫn khả năng nhả O₂ (ái lực phụ thuộc pH, CO₂, nhiệt độ, 2,3-DPG và loại Hb). Nếu chỉ nhìn nồng độ Hb bình thường hoặc bão hòa cao nhưng đường cong bị lệch trái mạnh (hoặc có HbCO/MetHb), mô vẫn có nguy cơ thiếu oxy.\nDễ nhầm – Nghĩ rằng ái lực gắn oxy càng cao thì cung cấp oxy cho mô càng tốt.\nNguồn cho câu 1–3 – LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 4, 7–10, 12; Handout_LEC2_Chuyen_Hoa_Sat_va_Hemoglobin.docx, mục 1.1.3 và 1.3.1 (giải thích cơ chế cấu hình T/R và hiệu ứng Bohr). Ba kịch bản là giả lập."
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L05-001 · Phân biệt xuất huyết nội và xuất huyết ngoại",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Phân loại"
+    ],
+    "case_content": "Bảng mô tả bốn tình huống chảy máu giả lập:\n| Tình huống | Biểu hiện quan sát được |\n|---|---|\n| 1 | Vết bầm tím dưới da sau va đập, da không rách |\n| 2 | Chảy máu mũi nhỏ ra ngoài lỗ mũi |\n| 3 | Máu đọng trong ổ bụng sau chấn thương kín |\n| 4 | Vết cắt sâu ở cẳng tay làm máu chảy ra ngoài |\nCâu 1. Nêu định nghĩa xuất huyết theo bài giảng LEC 5.\nCâu 2. Xếp mỗi tình huống 1–4 vào nhóm xuất huyết nội hay xuất huyết ngoại.\nCâu 3. Giải thích vì sao tình huống 1 vẫn được xếp là xuất huyết nội dù nhìn thấy màu tím từ bên ngoài.",
+    "answer_key": "Câu 1. Xuất huyết là hiện tượng máu thoát ra khỏi thành mạch (lòng mạch).\nCâu 2. Xuất huyết nội: tình huống 1 và 3. Xuất huyết ngoại: tình huống 2 và 4.\nCâu 3. Vì máu chỉ thoát ra khỏi mạch máu dưới da và đọng lại trong mô (không chảy ra khỏi bề mặt cơ thể). Việc nhìn thấy màu tím qua da chỉ là do lớp da mỏng cho phép quan sát ổ máu đọng bên dưới.\nDễ nhầm – Xếp vết bầm tím dưới da vào xuất huyết ngoại chỉ vì quan sát được bằng mắt thường.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 3; LEC5_Handout_Co_che_xuat_huyet.docx, mục 01. Bốn tình huống là giả lập."
+  },
+  {
+    "title": "S23-L05-002 · Tính thể tích máu tuần hoàn theo cân nặng",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Tính toán"
+    ],
+    "case_content": "Theo bài giảng LEC 5 (trang 3), lượng máu trong tuần hoàn ước tính:\n- Người lớn: 70–80 mL/kg cân nặng.\n- Trẻ em: 80–90 mL/kg cân nặng.\nGiả sử tính toán cho hai đối tượng giả lập:\n| Đối tượng | Cân nặng (kg) | Hệ số ước tính dùng để tính (mL/kg) |\n|---|---|---|\n| Người lớn A | 60 | 75 |\n| Trẻ em B | 20 | 85 |\nCâu 1. Tính thể tích máu tuần hoàn ước tính (đơn vị mL và L) của A và B.\nCâu 2. Nếu cả A và B cùng mất nhanh 400 mL máu, tính tỷ lệ phần trăm thể tích máu bị mất ở từng người.\nCâu 3. Vì sao cùng một lượng máu mất tuyệt đối (400 mL) nhưng mức độ nguy hiểm ở B lại cao hơn A rất nhiều?",
+    "answer_key": "Câu 1. Người lớn A: 60 kg × 75 mL/kg = 4.500 mL (= 4,5 L). Trẻ em B: 20 kg × 85 mL/kg = 1.700 mL (= 1,7 L).\nCâu 2. Tỷ lệ mất máu (%) = (Thể tích máu mất / Thể tích máu ban đầu) × 100.\nNgười lớn A: (400 / 4.500) × 100 ≈ 8,9%. Trẻ em B: (400 / 1.700) × 100 ≈ 23,5%.\nĐơn vị mL ở tử số và mẫu số triệt tiêu.\nCâu 3. Vì thể tích máu nền của trẻ em B nhỏ hơn nhiều. Cùng mất 400 mL nhưng A mới mất khoảng 8,9% (mức độ I, < 15%), còn B đã mất khoảng 23,5% (tương đương mức độ II theo tỷ lệ 15–30%).\nDễ nhầm – Chỉ dựa vào số mL máu mất mà không quy đổi sang tỷ lệ phần trăm trên thể tích máu ban đầu.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 3–4, 6; LEC5_Handout_Co_che_xuat_huyet.docx, mục 02. Dữ kiện A, B là giả lập."
+  },
+  {
+    "title": "S23-L05-003 · Phân loại bốn mức độ mất máu theo thể tích",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Đọc bảng"
+    ],
+    "case_content": "Với người trưởng thành có thể tích máu nền 5.000 mL (5 L), bài giảng LEC 5 chia xuất huyết thành 4 mức độ theo tỷ lệ và thể tích máu mất.\nBảng dưới ghi lượng máu mất giả lập của bốn trường hợp:\n| Trường hợp | Thể tích máu mất (mL) |\n|---|---|\n| I | 500 |\n| II | 1.200 |\n| III | 1.750 |\n| IV | 2.250 |\nCâu 1. Tính tỷ lệ % thể tích máu mất của từng trường hợp so với nền 5.000 mL.\nCâu 2. Xếp mỗi trường hợp vào đúng mức độ I, II, III hay IV theo bài LEC 5.\nCâu 3. Nêu nguyên tắc xử trí tóm tắt tương ứng từng mức độ I–IV trên slide LEC 5.",
+    "answer_key": "Câu 1. Công thức: % mất = (mL mất / 5.000) × 100.\nI: 500 / 5.000 × 100 = 10%. II: 1.200 / 5.000 × 100 = 24%. III: 1.750 / 5.000 × 100 = 35%. IV: 2.250 / 5.000 × 100 = 45%.\nCâu 2. Theo mốc slide (dưới 15%, 15–30%, 30–40%, trên 40%): I = độ I (10% < 15%); II = độ II (24%); III = độ III (35%); IV = độ IV (45% > 40%).\nCâu 3. Nguyên tắc theo slide LEC 5 trang 5–9: Độ I: chưa cần thiết phải bù dịch. Độ II: bù dịch nhưng chưa cần truyền máu. Độ III: cần bù dịch và truyền máu. Độ IV: cần bù dịch và truyền máu cấp cứu.\nDễ nhầm – Nhầm ranh giới 15% (750 mL), 30% (1.500 mL) và 40% (2.000 mL) ở nền 5 L.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 4–9. Bốn trường hợp là giả lập."
+  },
+  {
+    "title": "S23-L05-004 · Nhận diện dấu hiệu điển hình của xuất huyết mức độ II",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Đọc số liệu"
+    ],
+    "case_content": "Một tình huống giả lập sau chấn thương ghi nhận: nhịp tim 112 lần/phút, nhịp thở 22 lần/phút, huyết áp 110/90 mmHg, da bắt đầu nhợt và lạnh, pH máu bình thường.\nCâu 1. Tính hiệu áp (khoảng cách giữa huyết áp tâm thu và tâm trương) và so sánh với giá trị tham khảo thường gặp (120/80 mmHg → hiệu áp 40 mmHg).\nCâu 2. Đối chiếu các dấu hiệu trên với bảng phân loại mức độ mất máu trong bài LEC 5 (trang 4–9) để xác định mức độ gợi ý.\nCâu 3. Ở mức độ này, vì sao pH máu vẫn còn bình thường?",
+    "answer_key": "Câu 1. Hiệu áp = 110 − 90 = 20 mmHg. So với mức tham khảo 40 mmHg (120 − 80), hiệu áp bị thu hẹp đi một nửa (giảm 20 mmHg).\nCâu 2. Mức độ II (tương ứng mất 15–30% thể tích tuần hoàn, khoảng 750–1.500 mL): nhịp tim 100–120 lần/phút (ở đây 112), hô hấp 20–24 lần/phút (ở đây 22), thu hẹp hiệu áp, da bắt đầu nhợt lạnh và pH máu còn bình thường.\nCâu 3. Ở độ II, cơ chế bù của hệ tuần hoàn (tăng nhịp tim, co mạch ngoại vi) còn giữ được tưới máu tương đối cho mô nên chưa xuất hiện tình trạng nhiễm acid chuyển hóa rõ như độ III–IV.\nDễ nhầm – Nghĩ rằng huyết áp tâm thu chưa tụt thấp dưới 90 mmHg nghĩa là chưa mất máu đáng kể.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 6–7; LEC5_Handout_Co_che_xuat_huyet.docx, mục 02–03. Dữ kiện là giả lập."
+  },
+  {
+    "title": "S23-L05-005 · Phân biệt xuất huyết cấp tính và mạn tính",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Phân biệt"
+    ],
+    "case_content": "Slide LEC 5 trang 10 phân loại xuất huyết theo diễn biến thành hai loại: cấp tính và mạn tính.\nXét hai tình huống giả lập:\n- Tình huống X: Rách một động mạch lớn ở đùi do vật sắc nhọn, mất máu nhanh và nhiều.\n- Tình huống Y: Tổn thương mạch máu nhỏ đường tiêu hóa gây mất máu rỉ rả từng ít một trong nhiều tháng.\nCâu 1. Xếp X và Y vào đúng nhóm cấp tính hay mạn tính.\nCâu 2. Nêu điểm khác nhau về kích thước mạch máu thường gặp giữa hai nhóm theo slide LEC 5 trang 10.\nCâu 3. Hậu quả nổi bật trước mắt của X (lên huyết động) khác hậu quả lâu dài của Y (lên dòng hồng cầu và sắt) như thế nào?",
+    "answer_key": "Câu 1. Tình huống X là xuất huyết cấp tính. Tình huống Y là xuất huyết mạn tính.\nCâu 2. Theo slide LEC 5 trang 10: xuất huyết cấp tính thường do tổn thương các mạch máu lớn (nhanh, nhiều); xuất huyết mạn tính thường do tổn thương mạch máu nhỏ (ít một, lâu dài).\nCâu 3. Ở X, mất máu nhanh làm giảm thể tích tuần hoàn và máu về tim ngay lập tức, gây nguy cơ sốc mất máu cấp. Ở Y, cơ thể kịp bù phần dịch nhưng mất hồng cầu kéo dài làm cạn kho sắt và gây thiếu máu thiếu sắt mạn tính.\nDễ nhầm – Cho rằng xuất huyết mạn tính luôn ít nguy hiểm nên không gây thiếu máu nặng.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 10; LEC5_Handout_Co_che_xuat_huyet.docx, mục 01. Hai tình huống là giả lập."
+  },
+  {
+    "title": "S23-L05-006 · Ba nhóm chấn thương gây tổn thương mạch máu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Phân loại"
+    ],
+    "case_content": "Bài giảng LEC 5 trang 11 liệt kê ba loại chấn thương thường gây xuất huyết: (1) chà sát da, (2) tổn thương mô do vật sắc nhọn, (3) đụng dập.\nCâu 1. Nêu vị trí/mức độ mạch máu dễ bị tổn thương ở từng loại chấn thương (1), (2) và (3).\nCâu 2. Một người bị tai nạn có miệng vết đâm rất nhỏ ở da nhưng vẫn có nguy cơ mất máu lớn. Giải thích lý do.\nCâu 3. Trong chấn thương đụng dập kín, không thấy vết rách da có loại trừ được xuất huyết hay không?",
+    "answer_key": "Câu 1. Chà sát da làm đứt các mạch nhỏ nông dưới da (rỉ máu bề mặt). Vật sắc nhọn có thể xuyên sâu cắt đứt mạch máu lớn bên trong. Đụng dập do lực ép/va đập làm vỡ mạch dưới da hoặc trong tạng.\nCâu 2. Vì vật sắc nhọn có thể xuyên sâu làm tổn thương các mạch máu lớn bên dưới dù miệng vết thương ngoài da nhỏ, gây xuất huyết nội ồ ạt hoặc chảy máu khó thấy từ bên ngoài.\nCâu 3. Không loại trừ được. Chấn thương đụng dập kín vẫn có thể làm vỡ mạch dưới da (bầm tím, tụ máu cơ) hoặc vỡ tạng đặc gây xuất huyết nội trong ổ bụng mà da vẫn nguyên vẹn.\nDễ nhầm – Đánh giá lượng máu mất chỉ dựa vào độ rộng của vết rách da bên ngoài.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 11; LEC5_Handout_Co_che_xuat_huyet.docx, mục 04."
+  },
+  {
+    "title": "S23-L05-007 · Phân loại nguyên nhân bệnh lý theo ba vị trí quanh mạch máu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 5 trang 12–13 chia nguyên nhân bệnh lý gây xuất huyết thành ba nhóm vị trí: trong lòng mạch, vách mạch và bên ngoài mạch.\nDanh sách gồm: giảm tiểu cầu, viêm mạch, khối u xâm lấn, tăng huyết áp, dị dạng mạch, hemophilia A/B, ổ áp xe sát mạch.\nCâu 1. Xếp đủ bảy nguyên nhân trên vào đúng ba nhóm vị trí.\nCâu 2. Trong nhóm giảm tiểu cầu, nêu ba cơ chế bệnh sinh chính được ghi trên slide LEC 5 trang 12.\nCâu 3. Với giảm/bất thường yếu tố đông máu, phân biệt ví dụ nguyên phát và ví dụ thứ phát theo slide trang 12.",
+    "answer_key": "Câu 1. Trong lòng mạch: giảm tiểu cầu, hemophilia A/B, tăng huyết áp. Vách mạch: dị dạng mạch, viêm mạch. Bên ngoài mạch: ổ áp xe sát mạch, khối u xâm lấn.\nCâu 2. Ba cơ chế giảm tiểu cầu theo slide: (1) tăng phá hủy; (2) tăng tiêu thụ; (3) giảm sản xuất tiểu cầu.\nCâu 3. Nguyên phát: di truyền như hemophilia A, B (thiếu VIII, IX). Thứ phát: có các chất kháng đông xuất hiện trong máu.\nDễ nhầm – Xếp tăng huyết áp vào nhóm 'bên ngoài mạch' hoặc bỏ sót vai trò của viêm mạch/dị dạng mạch.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 12–13."
+  },
+  {
+    "title": "S23-L05-008 · Nhận diện ba cơ chế gây giảm số lượng tiểu cầu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng mô tả ba tình huống giả lập đều có số lượng tiểu cầu máu ngoại vi giảm:\n| Tình huống | Cơ chế mô tả |\n|---|---|\n| A | Tủy xương giảm sinh mẫu tiểu cầu (kèm giảm hồng cầu và bạch cầu) |\n| B | Tự kháng thể bám lên tiểu cầu khiến đại thực bào ở lách loại bỏ nhanh |\n| C | Hình thành nhiều vi huyết khối lan tỏa làm cạn cả tiểu cầu và yếu tố đông máu |\nCâu 1. Gọi tên đúng cơ chế giảm tiểu cầu ở A, B và C (giảm sản xuất, tăng phá hủy hay tăng tiêu thụ).\nCâu 2. Trong tình huống C, vì sao người bệnh có thể vừa bị tắc mạch vi thể vừa bị chảy máu?\nCâu 3. Tình huống nào phù hợp với suy tủy xương và tình huống nào phù hợp với giảm tiểu cầu miễn dịch nguyên phát?",
+    "answer_key": "Câu 1. A: giảm sản xuất tiểu cầu. B: tăng phá hủy tiểu cầu. C: tăng tiêu thụ tiểu cầu.\nCâu 2. Trong C (ví dụ đông máu rải rác trong lòng mạch – DIC), đông máu hoạt hóa lan tỏa tạo nhiều vi huyết khối (tắc vi mạch), đồng thời tiêu hao hết tiểu cầu và các yếu tố đông máu nên không còn đủ để cầm máu ở nơi tổn thương (chảy máu).\nCâu 3. A phù hợp với suy tủy xương; B phù hợp với giảm tiểu cầu miễn dịch nguyên phát.\nDễ nhầm – Nghĩ rằng mọi trường hợp giảm tiểu cầu đều do tủy xương ngừng sản xuất.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 12; LEC5_Handout_Co_che_xuat_huyet.docx, mục 05; sách/Chuong-8-Huyet-hoc.md, dòng 843, 1027. Ba tình huống là giả lập."
+  },
+  {
+    "title": "S23-L05-009 · So sánh kiểu xuất huyết do giảm tiểu cầu và do hemophilia",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "So sánh"
+    ],
+    "case_content": "Bảng đối chiếu hai hồ sơ giả lập có rối loạn chảy máu:\n| Đặc điểm | Hồ sơ 1 | Hồ sơ 2 |\n|---|---|---|\n| Vị trí chảy máu nổi bật | Chấm xuất huyết dưới da, chảy máu mũi, lợi | Tụ máu trong cơ, chảy máu khớp gối lặp lại |\n| Số lượng tiểu cầu | Giảm (35 G/L) | Bình thường (240 G/L) |\n| PT (giây, TC 11–13) | 12,2 | 12,4 |\n| aPTT (giây, TC 27–35) | 30,5 | 62,0 |\nCâu 1. Dựa vào bằng chứng trong bảng, phân biệt cơ chế gây xuất huyết ở Hồ sơ 1 và Hồ sơ 2.\nCâu 2. Giải thích vì sao Hồ sơ 1 hay chảy máu nông sớm ở da/niêm mạc còn Hồ sơ 2 hay tụ máu sâu và có thể chảy lại sau vận động.\nCâu 3. Ở Hồ sơ 2, cặp yếu tố đông máu nào cần nghĩ đến đầu tiên trong hai thể hemophilia thường gặp?",
+    "answer_key": "Câu 1. Hồ sơ 1 gợi ý rối loạn cầm máu ban đầu do giảm tiểu cầu (PLT 35 G/L, PT và aPTT bình thường). Hồ sơ 2 gợi ý rối loạn đông máu huyết tương đường nội sinh (PLT bình thường, PT bình thường, aPTT kéo dài 62,0 giây > 35 giây).\nCâu 2. Thiếu tiểu cầu (Hồ sơ 1) làm các tổn thương mao mạch nhỏ ở da/niêm mạc khó hình thành nút tiểu cầu bịt kín ngay từ đầu. Thiếu yếu tố đông máu nội sinh (Hồ sơ 2) vẫn có nút tiểu cầu ban đầu nhưng không tạo đủ thrombin và mạng lưới fibrin gia cố nên cục máu kém bền, dễ chảy muộn hoặc tái phát ở cơ, khớp.\nCâu 3. Yếu tố VIII (hemophilia A) và yếu tố IX (hemophilia B). Muốn phân biệt chắc chắn giữa hai thể cần định lượng hoạt tính từng yếu tố.\nDễ nhầm – Nghĩ rằng chỉ cần tiểu cầu bình thường thì không thể bị chảy máu nặng.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 12; LEC5_Handout_Co_che_xuat_huyet.docx, mục 05; sách/Chuong-8-Huyet-hoc.md, dòng 1051–1070 và 1220–1260. Dữ liệu hai hồ sơ là giả lập."
+  },
+  {
+    "title": "S23-L05-010 · Chuỗi cơ chế từ mất máu đến dấu hiệu sốc mất máu",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Chuỗi nguyên nhân"
+    ],
+    "case_content": "Một tình huống giả lập mất khoảng 35% thể tích tuần hoàn cấp tính ghi nhận: mạch nhanh, huyết áp tụt, da lạnh nhợt, thở nhanh, tri giác lơ mơ, pH máu giảm và urê máu tăng.\nCâu 1. Xếp tình huống này vào đúng mức độ mất máu theo bài LEC 5 (trang 7–8).\nCâu 2. Giải thích chuỗi cơ chế từ giảm thể tích máu → thể tích nhát bóp → nhịp tim và da lạnh nhợt.\nCâu 3. Nêu cơ chế giải thích đồng thời ba dấu hiệu ở độ III: (a) pH máu giảm; (b) urê máu tăng; (c) tri giác xấu đi.",
+    "answer_key": "Câu 1. Mất khoảng 35% thể tích máu tương ứng mức độ III (30–40%, khoảng 1.500–2.000 mL ở người 5 L).\nCâu 2. Mất máu → giảm lượng máu tĩnh mạch về tim → giảm thể tích nhát bóp → giảm cung lượng tim và kích thích phản xạ giao cảm (tăng nhịp tim để bù cung lượng, co mạch ngoại vi ưu tiên máu cho tim và não). Co mạch da làm da lạnh và nhợt.\nCâu 3. (a) Thiếu oxy mô làm tăng chuyển hóa yếm khí tạo acid lactic → nhiễm acid chuyển hóa, pH giảm (và thở nhanh để thải CO₂ bù trừ); (b) giảm tưới máu thận làm giảm lọc cầu thận → ứ lại urê trong máu (nặng hơn ở độ IV có thể vô niệu); (c) giảm tưới máu não khiến tế bào thần kinh thiếu oxy → tri giác xấu đi (bồn chồn, lơ mơ).\nDễ nhầm – Nhầm nhiễm acid chuyển hóa do thiếu oxy mô với nguyên nhân do thận hoặc hô hấp đơn thuần.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 7–9; LEC5_Handout_Co_che_xuat_huyet.docx, mục 03. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L05-011 · Tính bù trừ nhịp tim khi thể tích nhát bóp giảm",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Tính toán"
+    ],
+    "case_content": "Giả sử cung lượng tim (CO) được tính bằng công thức: CO = Nhịp tim (HR) × Thể tích nhát bóp (SV).\nỞ trạng thái nền bình thường, một người giả lập có HR = 75 lần/phút và SV = 64 mL/nhịp.\nSau khi mất máu cấp mức độ II, SV giảm xuống còn 40 mL/nhịp.\nCâu 1. Tính cung lượng tim ban đầu (đơn vị mL/phút và L/phút).\nCâu 2. Để giữ nguyên cung lượng tim bằng mức ban đầu, nhịp tim (HR) phải tăng lên bao nhiêu lần/phút?\nCâu 3. Kết quả nhịp tim vừa tính khớp với đặc điểm của mức độ mất máu nào trên slide LEC 5?",
+    "answer_key": "Câu 1. CO ban đầu = 75 × 64 = 4.800 mL/phút (= 4,8 L/phút).\nCâu 2. HR cần đạt = CO / SV mới = 4.800 / 40 = 120 lần/phút.\nCâu 3. Nhịp tim 120 lần/phút nằm ở cận trên của khoảng 100–120 lần/phút đặc trưng cho xuất huyết mức độ II theo slide LEC 5 trang 6. Điều này minh họa cơ chế bù trừ bằng tăng nhịp tim khi thể tích nhát bóp giảm.\nDễ nhầm – Quên đổi đơn vị từ mL/phút sang L/phút hoặc cho rằng cơ thể chỉ dựa vào tăng nhịp tim mà không có co mạch ngoại vi.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 6; LEC5_Handout_Co_che_xuat_huyet.docx, mục 03. Các số HR, SV là giả lập."
+  },
+  {
+    "title": "S23-L05-012 · Xuất huyết do viêm mạch dù tiểu cầu và đông máu bình thường",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Một tình huống giả lập ghi nhận ban xuất huyết dạng chấm/nốt ở hai chân, kèm kết quả: số lượng tiểu cầu 260 G/L (bình thường), PT 12,1 giây (bình thường), aPTT 30,0 giây (bình thường).\nCâu 1. Vì sao có thể loại trừ giả thuyết giảm số lượng tiểu cầu và rối loạn đông máu huyết tương thường gặp (như hemophilia)?\nCâu 2. Dựa vào phân loại nguyên nhân bệnh lý của LEC 5 (trang 13), nhóm vị trí nào cần được nghĩ tới tiếp theo?\nCâu 3. Nêu cơ chế vì sao viêm mạch có thể gây xuất huyết dưới da ngay cả khi tiểu cầu và yếu tố đông máu vẫn bình thường.",
+    "answer_key": "Câu 1. Số lượng tiểu cầu bình thường (260 G/L) loại trừ giảm số lượng tiểu cầu. PT và aPTT đều bình thường gợi ý chưa thấy rối loạn rõ của các yếu tố đông máu huyết tương đường nội sinh, ngoại sinh hay đường chung (tuy chưa loại trừ hoàn toàn rối loạn chức năng tiểu cầu hay thiếu yếu tố XIII).\nCâu 2. Nhóm nguyên nhân tại vách mạch (viêm mạch hoặc dị dạng mạch).\nCâu 3. Trong viêm mạch, phản ứng viêm làm tổn thương trực tiếp thành mạch nhỏ, tăng tính thấm hoặc làm vỡ vách mạch, khiến hồng cầu thoát ra mô gây ban xuất huyết dù tiểu cầu và yếu tố đông máu trong lòng mạch vẫn đủ.\nDễ nhầm – Nhìn thấy ban xuất huyết chấm/nốt là mặc nhiên kết luận giảm tiểu cầu mà quên kiểm tra thành mạch.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 12–13; LEC5_Handout_Co_che_xuat_huyet.docx, mục 04. Dữ liệu xét nghiệm là giả lập."
+  },
+  {
+    "title": "S23-L05-013 · Xuất huyết do tác động từ bên ngoài thành mạch",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Hai trường hợp giả lập có xét nghiệm đông cầm máu bình thường hoàn toàn nhưng vẫn xảy ra chảy máu nặng tại một cơ quan nội tạng:\n- Trường hợp 1: Một ổ áp xe lớn nằm sát thành mạch máu.\n- Trường hợp 2: Một khối u ác tính phát triển sát động mạch lớn.\nCâu 1. Xếp hai trường hợp vào đúng nhóm nguyên nhân bệnh lý của LEC 5 trang 13.\nCâu 2. Giải thích cơ chế phá vỡ thành mạch ở từng trường hợp (áp xe và khối u).\nCâu 3. Điểm khác nhau về nguyên nhân gốc giữa hai trường hợp này với hemophilia là gì?",
+    "answer_key": "Câu 1. Cả hai đều thuộc nhóm 'thay đổi bên ngoài mạch' (áp xe, u).\nCâu 2. Ở Trường hợp 1, quá trình viêm hoại tử của ổ áp xe lan ra phá hủy dần vách mạch lân cận. Ở Trường hợp 2, khối u xâm lấn ăn mòn thành mạch. Khi thủng xuyên thành mạch, máu thoát ra mô hoặc vào khoang cơ quan rỗng.\nCâu 3. Hemophilia là rối loạn 'trong lòng mạch' (thiếu yếu tố đông máu toàn thân, có xu hướng chảy máu ở nhiều vị trí sau chấn thương nhẹ). Áp xe/u là tổn thương cơ học – viêm cục bộ từ 'bên ngoài mạch', các yếu tố cầm máu trong lòng mạch vẫn bình thường.\nDễ nhầm – Luôn tìm kiếm bệnh lý đông máu toàn thân mà bỏ qua nguyên nhân ăn mòn mạch khu trú.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 12–13; LEC5_Handout_Co_che_xuat_huyet.docx, mục 04. Hai trường hợp là giả lập."
+  },
+  {
+    "title": "S23-L05-014 · Đối chiếu cơ chế xuất huyết do heparin trên slide LEC 5",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Liên hệ kiến thức"
+    ],
+    "case_content": "Slide LEC 5 trang 14 nêu heparin là một nguyên nhân xuất huyết do dùng thuốc, thông qua việc gắn với antithrombin ức chế các yếu tố IIa, Xa, XIIa.\nCâu 1. Giải thích chuỗi cơ chế từ việc ức chế Xa và IIa đến việc dễ chảy máu.\nCâu 2. Nếu bệnh nhân đang dùng heparin không phân đoạn (UFH) liều điều trị, xét nghiệm nào trong bộ PT, aPTT và số lượng tiểu cầu thường kéo dài trực tiếp?\nCâu 3. Ngoài ức chế yếu tố đông máu, heparin còn có một tác dụng không mong muốn nào trên tiểu cầu cần cảnh giác (theo LEC 6)?",
+    "answer_key": "Câu 1. Heparin gắn antithrombin (AT III) làm tăng mạnh khả năng bất hoạt Xa (giảm chuyển prothrombin thành thrombin) và IIa/thrombin (giảm chuyển fibrinogen thành fibrin). Ít fibrin khiến nút tiểu cầu không được gia cố bền vững → tăng nguy cơ xuất huyết.\nCâu 2. aPTT thường kéo dài (phản ánh tác dụng ức chế mạnh lên đường nội sinh và đường chung).\nCâu 3. Giảm tiểu cầu do heparin (theo LEC 6 trang 6), là tác dụng không mong muốn cần theo dõi vì có thể gây rối loạn cầm máu nghiêm trọng.\nDễ nhầm – Nghĩ rằng heparin tự mình cắt trực tiếp yếu tố đông máu mà không cần trung gian antithrombin.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 14; LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 5–6; LEC5_Handout_Co_che_xuat_huyet.docx, mục 06."
+  },
+  {
+    "title": "S23-L05-015 · Phân biệt xuất huyết mạn do mất máu rỉ rả với tăng huyết áp",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "So sánh"
+    ],
+    "case_content": "Xét hai tình huống giả lập đều thuộc nhóm bệnh lý nội khoa liên quan đến thành mạch/áp lực máu:\n- Tình huống 1: Tăng huyết áp kéo dài không được kiểm soát, xảy ra xuất huyết não đột ngột.\n- Tình huống 2: Viêm loét niêm mạc chảy máu từng ít một trong nhiều tháng.\nCâu 1. Xếp hai tình huống vào nhóm cấp tính hay mạn tính và giải thích yếu tố nào trong lòng mạch thúc đẩy xuất huyết ở Tình huống 1.\nCâu 2. Vì sao Tình huống 1 có thể gây hậu quả nghiêm trọng nhanh chóng dù tổng thể tích máu mất (tính theo mL) có thể chưa đạt mức độ II (750 mL)?\nCâu 3. So sánh hướng thay đổi huyết áp và nhịp tim tức thời nếu mất máu lớn trong ổ bụng so với xuất huyết nội sọ nhỏ.",
+    "answer_key": "Câu 1. Tình huống 1 là xuất huyết cấp tính (đột ngột, nội tạng/não); áp lực trong lòng mạch tăng cao kéo dài làm thành các động mạch nhỏ trong não chịu sức căng lớn, dễ tổn thương và vỡ. Tình huống 2 là xuất huyết mạn tính.\nCâu 2. Vì hộp sọ là khoang kín và mô não rất nhạy cảm với chèn ép, thiếu oxy. Một ổ xuất huyết nhỏ trong não (dù chưa tới 750 mL) đã có thể gây nguy hiểm nghiêm trọng tới chức năng thần kinh và tính mạng, khác với đánh giá sốc mất máu thuần túy theo % thể tích.\nCâu 3. Mất máu lớn trong ổ bụng gây giảm thể tích tuần hoàn → tăng nhịp tim, hiệu áp hẹp và tụt huyết áp (ở độ III–IV). Xuất huyết não nhỏ không làm giảm mạnh thể tích tuần hoàn toàn thân nên thường không gây biểu hiện sốc giảm thể tích điển hình.\nDễ nhầm – Áp dụng máy móc bảng phân độ thể tích mất máu (750–2.000 mL) để đánh giá mức nguy hiểm của xuất huyết ở khoang kín như não.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 4–9, 10, 12; LEC5_Handout_Co_che_xuat_huyet.docx, mục 01, 04. Hai tình huống là giả lập."
+  },
+  {
+    "title": "S23-L05-016 · Phân tích hai mốc 15% và 30% trên người thể trạng nhỏ",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Tính toán"
+    ],
+    "case_content": "Một người trưởng thành giả lập nặng 48 kg (lấy hệ số máu 75 mL/kg). Giả sử mất nhanh 1.080 mL máu.\nCâu 1. Tính thể tích máu ban đầu ước tính của người này.\nCâu 2. Nếu sinh viên dùng thẳng mốc '750–1.500 mL = mức độ II' của bảng người 5 L mà không tính tỷ lệ %, sinh viên xếp người này vào độ mấy?\nCâu 3. Tính tỷ lệ % thể tích máu mất thực tế trên thể tích máu ban đầu và kiểm tra xem có chạm ranh giới mức độ III (30%) hay không.",
+    "answer_key": "Câu 1. Thể tích máu ban đầu = 48 kg × 75 mL/kg = 3.600 mL (= 3,6 L).\nCâu 2. Theo mốc mL cố định (750–1.500 mL), 1.080 mL rơi vào khoảng mức độ II.\nCâu 3. Tỷ lệ % thực tế = (1.080 / 3.600) × 100 = 30%. Mức 30% đã chạm đúng ranh giới giữa mức độ II (15–30%) và mức độ III (30–40%). Với người thể trạng nhỏ, bảng số mL cố định của nền 5 L có thể đánh giá thấp mức độ mất máu.\nDễ nhầm – Nhớ thuộc lòng số 750/1.500/2.000 mL mà quên rằng chúng chỉ đúng với người có thể tích máu nền khoảng 5 L.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 3–7; LEC5_Handout_Co_che_xuat_huyet.docx, mục 02. Số liệu 48 kg và 1.080 mL là giả lập."
+  },
+  {
+    "title": "S23-L05-017 · Đối chiếu mâu thuẫn về NSAID giữa LEC 5 và LEC 6",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Phân tích sai số"
+    ],
+    "case_content": "Đọc hai trích dẫn từ hai bài giảng trong cùng học phần S2.3:\n- Trích dẫn A (slide LEC 5, trang 14): 'Thuốc chống viêm Non-Steroid: tăng kết tập tiểu cầu, tăng tạo cục máu đông → giảm tiểu cầu và yếu tố đông máu do tăng sử dụng.'\n- Trích dẫn B (slide LEC 6, trang 3–4): 'Aspirin ức chế COX tiểu cầu, giảm thromboxan A₂ → giảm sự kết dính tiểu cầu, tăng thời gian chảy máu.'\nCâu 1. Hai trích dẫn trên mâu thuẫn nhau ở điểm cơ chế cốt lõi nào?\nCâu 2. Theo kiến thức chuẩn được đối chiếu trong LEC 6 và handout LEC 5, cơ chế nào giải thích đúng việc aspirin và nhiều NSAID thông dụng gây dễ chảy máu?\nCâu 3. Nếu một người đang dùng aspirin có số lượng tiểu cầu, PT và aPTT đều bình thường, hãy giải thích giới hạn của bộ xét nghiệm này.",
+    "answer_key": "Câu 1. Mâu thuẫn ở chiều tác động lên tiểu cầu: Trích dẫn A nói NSAID làm *tăng* kết tập và tiêu thụ tiểu cầu/yếu tố đông máu; Trích dẫn B nói aspirin *giảm* kết tập tiểu cầu do ức chế COX-1 làm giảm tổng hợp thromboxan A₂ (TXA₂).\nCâu 2. Cơ chế chuẩn là Trích dẫn B: aspirin (và nhiều NSAID như ibuprofen ở mức độ có hồi phục) ức chế enzym COX-1 của tiểu cầu, làm giảm tạo TXA₂ nên tiểu cầu kết tập kém, khó tạo nút cầm máu ban đầu và kéo dài thời gian chảy máu. Không nên nhầm với cơ chế tiêu thụ tiểu cầu/yếu tố đông máu trong DIC.\nCâu 3. Aspirin làm rối loạn *chức năng* tiểu cầu chứ không làm giảm *số lượng* tiểu cầu và không ức chế trực tiếp các yếu tố đông máu huyết tương; do đó PLT, PT và aPTT vẫn có thể bình thường dù người bệnh dễ chảy máu hơn.\nDễ nhầm – Ghi nhớ nguyên văn câu sai trên slide LEC 5 trang 14 mà không đối chiếu chéo với bài dược lý LEC 6.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 14; LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 3–4; LEC5_Handout_Co_che_xuat_huyet.docx, mục 06 (hộp đối chiếu slide 14)."
+  },
+  {
+    "title": "S23-L05-018 · So sánh ba giả thuyết xuất huyết qua bảng xét nghiệm tổng hợp",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Bảng kết quả giả lập ở một bệnh nhân xuất huyết toàn thân:\n| Chỉ số | Kết quả | Khoảng tham chiếu (handout) |\n|---|---|---|\n| Số lượng tiểu cầu (G/L) | 52 | 150–300 |\n| PT (giây) | 22,5 | 11–13 |\n| aPTT (giây) | 58,0 | 27–35 |\n| Fibrinogen (g/L) | 0,9 | 2–5 |\n| D-dimer | Tăng rất cao | Bình thường (thấp) |\nBa giả thuyết được đưa ra:\n- Giả thuyết 1: Giảm tiểu cầu miễn dịch đơn thuần.\n- Giả thuyết 2: Hemophilia A.\n- Giả thuyết 3: Tăng tiêu thụ do đông máu rải rác trong lòng mạch (DIC).\nCâu 1. Giả thuyết nào phù hợp nhất với toàn bộ bảng kết quả? Giải thích bằng từng chỉ số.\nCâu 2. Loại trừ Giả thuyết 1 và Giả thuyết 2 bằng ít nhất hai dữ kiện cụ thể cho mỗi giả thuyết.\nCâu 3. Tại sao ở Giả thuyết 3, cơ thể lại có đồng thời fibrinogen giảm và D-dimer tăng rất cao?",
+    "answer_key": "Câu 1. Giả thuyết 3 (DIC — cơ chế tăng tiêu thụ) phù hợp nhất: đồng thời giảm tiểu cầu (52 G/L), kéo dài cả PT (22,5 giây) và aPTT (58,0 giây), giảm fibrinogen (0,9 g/L) và D-dimer tăng rất cao.\nCâu 2. Loại Giả thuyết 1 (giảm tiểu cầu đơn thuần): không giải thích được PT, aPTT kéo dài, fibrinogen giảm và D-dimer tăng cao. Loại Giả thuyết 2 (hemophilia A): không giải thích được tiểu cầu giảm, PT kéo dài, fibrinogen giảm sâu và D-dimer tăng cao (hemophilia A điển hình chỉ kéo dài aPTT đơn độc).\nCâu 3. Trong DIC, quá trình đông máu diễn ra lan tỏa làm tiêu thụ mạnh fibrinogen để tạo hàng loạt cục fibrin (khiến fibrinogen máu tụt). Song song, hệ tiêu sợi huyết phản ứng phân giải các mạng fibrin đã liên kết chéo đó, tạo ra lượng lớn D-dimer.\nDễ nhầm – Nhìn tiểu cầu 52 G/L rồi dừng lại ở chẩn đoán giảm tiểu cầu đơn thuần mà bỏ sót bức tranh đông máu tiêu thụ.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 12; LEC5_Handout_Co_che_xuat_huyet.docx, mục 05; LEC7_Handout_Bao_quan_benh_pham.docx, mục 04 (fibrinogen và D-dimer). Bảng số liệu là giả lập."
+  },
+  {
+    "title": "S23-L05-019 · Nhận diện giới hạn khi kết luận mức độ mất máu lúc mới bù trừ",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Một tình huống giả lập sau tai nạn giao thông (người lớn) ghi nhận tại một thời điểm duy nhất: huyết áp 118/82 mmHg, nhịp tim 96 lần/phút, nhịp thở 18 lần/phút, không thấy vết rách da lớn. Một sinh viên kết luận ngay: 'Huyết áp bình thường và không chảy máu ngoài nên chắc chắn chỉ mất máu độ I, không cần theo dõi thêm.'\nCâu 1. Nêu ít nhất hai điểm chưa chặt chẽ (dữ kiện còn thiếu hoặc giới hạn) trong kết luận trên.\nCâu 2. Liên hệ với cơ chế co mạch bù trừ (LEC 5 handout), vì sao huyết áp tâm thu bình thường tại một thời điểm chưa bảo đảm an toàn?\nCâu 3. Nếu người này thực tế bị chấn thương kín gây vỡ lách và tiếp tục chảy máu, những dấu hiệu nào sẽ thay đổi theo hướng chuyển sang độ II rồi độ III?",
+    "answer_key": "Câu 1. Hai giới hạn lớn: (1) Không thấy vết rách da không loại trừ xuất huyết nội (ví dụ chấn thương đụng dập vỡ tạng trong ổ bụng); (2) Một lần đo dấu hiệu sinh tồn duy nhất khi cơ thể còn bù trừ chưa phản ánh tốc độ mất máu đang tiếp diễn — cần theo dõi lặp lại mạch, huyết áp, nhịp thở, tri giác, lượng nước tiểu và pH/thông số tưới máu.\nCâu 2. Khi mất máu, phản xạ giao cảm làm tăng nhịp tim và co mạch ngoại vi để ưu tiên giữ huyết áp động mạch tạm thời (có thể thấy hiệu áp hơi hẹp: 118 − 82 = 36 mmHg). Khi cơ chế bù mất đi, huyết áp có thể tụt nhanh.\nCâu 3. Chuyển sang độ II: nhịp tim 100–120 lần/phút, nhịp thở 20–24 lần/phút, hiệu áp hẹp rõ, da bắt đầu nhợt lạnh. Sang độ III: tụt huyết áp, mạch và nhịp thở tăng hơn nữa, da lạnh nhiều, tri giác xấu đi, toan chuyển hóa (pH giảm) và tăng urê máu.\nDễ nhầm – Xem huyết áp tâm thu bình thường là bằng chứng loại trừ hoàn toàn xuất huyết nội đang tiến triển.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 3, 5–8, 11; LEC5_Handout_Co_che_xuat_huyet.docx, mục 02–03. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L05-020 · Dự đoán hệ quả nếu thay đổi một mắt xích cầm máu",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC05",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Xét một tình huống giả lập: bệnh nhân có số lượng tiểu cầu 20 G/L, PT và aPTT bình thường, chảy máu lợi rỉ rả. So sánh hai kịch bản can thiệp sai hướng (giả định thay đổi đơn lẻ):\n- Kịch bản 1: Dùng thêm thuốc ức chế yếu tố đông máu đường huyết tương (heparin).\n- Kịch bản 2: Dùng thêm thuốc chống kết tập tiểu cầu (aspirin).\nCâu 1. Dự đoán xu hướng chảy máu ở Kịch bản 1 và Kịch bản 2; giải thích theo đích tác động của từng thuốc.\nCâu 2. So sánh cơ chế làm nặng chảy máu giữa Kịch bản 1 và Kịch bản 2 (khâu cầm máu nào bị tấn công thêm?).\nCâu 3. Tại sao ngay cả một vết thương nhỏ ở người này cũng cần đánh giá đủ cả ba thành phần: thành mạch, tiểu cầu và đông máu huyết tương?",
+    "answer_key": "Câu 1. Cả hai kịch bản đều làm nguy cơ chảy máu nặng lên rõ rệt. Kịch bản 1: heparin tăng hoạt tính antithrombin, ức chế Xa và IIa làm giảm tạo fibrin gia cố lên nút tiểu cầu vốn đã yếu. Kịch bản 2: aspirin ức chế COX-1 làm giảm TXA₂, làm tê liệt thêm chức năng kết tập của số ít tiểu cầu còn lại (20 G/L).\nCâu 2. Kịch bản 1 đánh vào khâu đông máu huyết tương (lưới fibrin bảo vệ phía sau) trong khi nút tiểu cầu ban đầu đã thiếu hụt. Kịch bản 2 đánh chồng lên đúng khâu cầm máu ban đầu (chức năng của lượng tiểu cầu ít ỏi còn lại).\nCâu 3. Quá trình cầm máu cần phối hợp đồng bộ cả ba thành phần (thành mạch, tiểu cầu và các yếu tố đông máu huyết tương). Khi một thành phần đã suy giảm nặng, bất kỳ yếu tố nào làm tổn thương thêm thành phần đó hoặc các thành phần hỗ trợ còn lại đều làm mất khả năng cầm máu.\nDễ nhầm – Tách rời hoàn toàn nút tiểu cầu và đông máu huyết tương khi suy luận nguy cơ xuất huyết.\nNguồn cho câu 1–3 – LEC 5. Nguyên nhân và cơ chế bệnh sinh của xuất huyết.pdf, trang 12, 14; LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 3–5; LEC5_Handout_Co_che_xuat_huyet.docx, mục 05–06. Tình huống là giả lập."
+  }
+]

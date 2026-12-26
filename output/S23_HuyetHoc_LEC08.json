@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L08-001 · Phân loại cơ quan bạch huyết trung ương và ngoại vi",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Phân loại"
+    ],
+    "case_content": "Danh sách bảy cơ quan/cấu trúc thuộc hệ bạch huyết – miễn dịch trích từ slide LEC 8 trang 5: tủy xương, tuyến ức, nang bạch huyết, mảng Peyer, bạch hạch (hạch bạch huyết), lách, các cơ quan lympho – biểu mô (hạnh nhân).\nCâu 1. Xếp bảy cơ quan/cấu trúc trên thành hai nhóm: cơ quan bạch huyết trung ương và cơ quan bạch huyết ngoại vi.\nCâu 2. Nêu vai trò chính của hai cơ quan bạch huyết trung ương.\nCâu 3. Dựa vào slide trang 4, mô bạch huyết được cấu tạo từ hai thành phần chính nào?",
+    "answer_key": "Câu 1. Trung ương: tủy xương, tuyến ức. Ngoại vi: nang bạch huyết, mảng Peyer, bạch hạch, lách, cơ quan lympho – biểu mô (vòng Waldeyer/hạnh nhân).\nCâu 2. Tủy xương sinh những tế bào tiền thân của lympho bào và đại thực bào (đồng thời nơi phát triển chính dòng B ở người). Tuyến ức là nơi lympho T phát triển và trưởng thành.\nCâu 3. Mô võng và những tế bào tự do (lympho bào, tương bào, đại thực bào, tế bào trình diện kháng nguyên).\nDễ nhầm – Xếp lách hoặc hạch bạch huyết vào cơ quan bạch huyết trung ương vì chúng rất giàu lympho bào.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 4–5."
+  },
+  {
+    "title": "S23-L08-002 · Phân biệt ba kích thước lympho bào, tương bào và đại thực bào",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng mô tả ba loại lympho bào theo slide LEC 8 trang 9:\n| Loại lympho | Đường kính (µm) | Đặc điểm nhân và bào tương |\n|---|---|---|\n| Nhỏ | 4–7 | Nhân nhỏ đậm đặc, viền bào tương rất hẹp, ít bào quan |\n| Trung bình | 7–11 | Nhân tương đối lớn, hạt nhân rõ, bào tương bắt màu base đậm |\n| Lớn | 11–15 | Nhân lớn nhạt màu, 1–2 hạt nhân, bào tương nhiều, giàu bào quan |\nCâu 1. So sánh độ phát triển bào quan (bộ Golgi, lưới nội chất có hạt/RER, ti thể) giữa lympho nhỏ và lympho lớn.\nCâu 2. Mô tả đặc điểm nhân và bào tương điển hình giúp nhận diện *tương bào* (slide trang 12), kèm chức năng chính.\nCâu 3. Nguồn gốc trực tiếp của đại thực bào là từ loại bạch cầu nào và hai chức năng chính của nó?",
+    "answer_key": "Câu 1. Lympho nhỏ có bào quan kém phát triển (Golgi nhỏ, ít ti thể và lysosom, không có RER). Lympho lớn có bào quan phát triển (Golgi lớn, nhiều ti thể, lysosom và RER).\nCâu 2. Tương bào (10–20 µm) có nhân nằm lệch về một phía, chất nhiễm sắc xếp hình nan hoa bánh xe; bào tương bắt màu base mạnh (lưới nội chất hạt rất phát triển), có thể thấy thể Russell. Chức năng chính là tiết kháng thể (vào khoảng gian bào; riêng ở lách tiết trực tiếp vào máu).\nCâu 3. Đại thực bào có nguồn gốc từ bạch cầu đơn nhân (mono). Chức năng: ẩm bào/thực bào vật lạ và trình diện kháng nguyên.\nDễ nhầm – Nghĩ có thể nhìn kích thước lympho nhỏ hay lớn trên lam thường để phân biệt tế bào B và T.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 9, 12–13."
+  },
+  {
+    "title": "S23-L08-003 · Cấu tạo ba vùng của nang bạch huyết (trung tâm sinh sản)",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Đọc bảng"
+    ],
+    "case_content": "Nang bạch huyết là khối lympho bào (0,2–1 mm) thường gặp ở hạch, lách, niêm mạc đường hô hấp, tiêu hóa (như mảng Peyer), tiết niệu. Slide LEC 8 trang 26 chia trung tâm sinh sản thành vùng tối, vùng chuyển tiếp và vùng sáng.\nCâu 1. Phân biệt mật độ tế bào và hình ảnh gián phân (phân bào) giữa vùng tối và vùng sáng.\nCâu 2. Dòng lympho nào chiếm ưu thế và hoạt động tăng sinh mạnh tại trung tâm sinh sản sau khi tiếp xúc kháng nguyên?\nCâu 3. Theo slide trang 27, mỗi trung tâm sinh sản có tương bào tạo kháng thể mang tính đặc hiệu như thế nào?",
+    "answer_key": "Câu 1. Vùng tối: chứa nguyên bào lympho, lympho nhiều kích thước, đại thực bào và có *hình ảnh gián phân*. Vùng sáng: mật độ tế bào tự do thưa hơn, ít đại thực bào, *không có hình ảnh gián phân*, nổi bật tế bào võng.\nCâu 2. Lympho B (slide trang 27: nơi lympho B hoạt động tăng sinh sau khi tiếp xúc với kháng nguyên).\nCâu 3. Mỗi trung tâm sinh sản tạo tương bào sản xuất các kháng thể *đơn đặc hiệu*.\nDễ nhầm – Nhầm lẫn vùng sáng của trung tâm sinh sản với vùng tủy nhạt của tuyến ức.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 25–27."
+  },
+  {
+    "title": "S23-L08-004 · Đường máu đi và hàng rào máu – tủy xương",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Sắp thứ tự"
+    ],
+    "case_content": "Dựa vào slide LEC 8 trang 15–16, hệ thống mạch máu ở tủy xương dẫn máu nuôi dưỡng khoang tạo máu và đưa tế bào máu ra tuần hoàn.\nCâu 1. Sắp xếp đúng đường đi của máu qua tủy xương từ động mạch dinh dưỡng đến tĩnh mạch trung tâm (slide trang 15).\nCâu 2. Kể tên ba thành phần của hàng rào máu – tủy xương (tính từ lòng xoang ra ngoài) theo slide trang 16.\nCâu 3. Tủy xương có hệ thống mạch bạch huyết riêng hay không?",
+    "answer_key": "Câu 1. Động mạch dinh dưỡng → động mạch trung tâm → xoang mạch → tiểu tĩnh mạch → tĩnh mạch trung tâm.\nCâu 2. (1) Lớp tế bào nội mô có lỗ nội mô (cửa sổ); (2) màng đáy không liên tục; (3) tế bào ngoại mạc.\nCâu 3. Theo slide LEC 8 trang 16, tủy xương *không có* hệ thống mạch bạch huyết.\nDễ nhầm – Cho rằng mọi cơ quan tạo máu hoặc cơ quan bạch huyết đều có màng đáy xoang liên tục và mạch bạch huyết dày đặc.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 15–16."
+  },
+  {
+    "title": "S23-L08-005 · Đặc điểm mô học phân biệt vùng vỏ và vùng tủy tuyến ức",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Phân biệt"
+    ],
+    "case_content": "Bảng đối chiếu mô học một tiểu thùy tuyến ức (0,5–2 mm) trích từ slide LEC 8 trang 20–24:\n| Đặc điểm | Vùng vỏ | Vùng tủy |\n|---|---|---|\n| Mật độ tế bào | Dày đặc | Thưa hơn |\n| Hàng rào máu – tuyến ức | Có | Không |\n| Cấu trúc đặc trưng hình vòng đồng tâm | Không | ? |\nCâu 1. Điền tên cấu trúc đặc trưng ở vùng tủy tuyến ức.\nCâu 2. Kể tên năm lớp cấu tạo nên hàng rào máu – tuyến ức ở vùng vỏ (slide trang 22).\nCâu 3. Kể tên ba hormon chính của tuyến ức được nêu trên slide trang 24 (ghi rõ nguồn tế bào tiết).",
+    "answer_key": "Câu 1. Tiểu thể Hassall.\nCâu 2. Năm lớp (slide trang 22): (1) tế bào nội mô; (2) màng đáy mạch; (3) khoảng quanh mao mạch; (4) lá đáy của tế bào võng (biểu mô); (5) bào tương của tế bào võng (biểu mô).\nCâu 3. Tế bào biểu mô tuyến ức tiết *thymulin* (xúc tác gắn thụ thể trên lympho T chưa trưởng thành) và *thymopoietin* (thúc đẩy biệt hóa tế bào tuyến ức). Tế bào võng – biểu mô tiết *thymosin* (kích thích biệt hóa, sinh sản lympho T ở tuyến ức và cơ quan BH ngoại vi).\nDễ nhầm – Nghĩ tuyến ức có nang bạch huyết có trung tâm sinh sản giống hạch bạch huyết.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 20–24."
+  },
+  {
+    "title": "S23-L08-006 · Ba thành phần cấu tạo và ba vùng mô bạch huyết của hạch",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Đọc bảng"
+    ],
+    "case_content": "Slide LEC 8 trang 28–32 mô tả cấu tạo vi thể của bạch hạch (hạch bạch huyết, đường kính thường 3–5 mm, hình trứng/thận).\nCâu 1. Nêu ba thành phần cấu tạo lớn của một hạch (slide trang 29).\nCâu 2. Ghi loại lympho bào chiếm ưu thế ở vùng vỏ (trong nang) và vùng cận vỏ của hạch.\nCâu 3. Tiểu tĩnh mạch sau mao mạch có tế bào nội mô cao nằm ở vùng nào của hạch?",
+    "answer_key": "Câu 1. Mô chống đỡ (vỏ xơ, vách xơ, dây xơ và lưới nền mô võng), xoang bạch huyết (dưới vỏ, quanh nang, tủy) và mô bạch huyết trong hạch (vỏ, cận vỏ, tủy).\nCâu 2. Vùng vỏ (trung tâm sinh sản trong nang): ưu thế lympho B. Vùng cận vỏ: ưu thế lympho T.\nCâu 3. Nằm ở vùng cận vỏ (ranh giới giữa vùng vỏ và vùng tủy).\nDễ nhầm – Nghĩ rằng vùng vỏ của hạch là vùng ưu thế lympho T.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 28–32."
+  },
+  {
+    "title": "S23-L08-007 · Phân biệt tủy trắng và tủy đỏ trên lát cắt lách",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Phân biệt"
+    ],
+    "case_content": "Trên mặt cắt tươi của lách có hai phần nổi bật: những điểm trắng (tiểu thể Malpighi) và phần mô đỏ thẫm (tủy đỏ).\nCâu 1. Xác định vị trí ưu thế của lympho T và lympho B bên trong tủy trắng lách (slide trang 36).\nCâu 2. Tủy đỏ lách gồm hai cấu trúc chính nào xen kẽ nhau (slide trang 37)?\nCâu 3. Nêu bốn chức năng chính của lách theo slide trang 44.",
+    "answer_key": "Câu 1. Áo bạch huyết quanh động mạch (PALS) tập trung lympho T (tương đương vùng cận vỏ của hạch). Trung tâm sinh sản (thường lệch vị trí so với động mạch trung tâm) tập trung lympho B.\nCâu 2. Xoang tĩnh mạch (mao mạch kiểu xoang ngoằn ngoèo) xen kẽ các dây tế bào (dây lách / dây Billroth).\nCâu 3. (1) Tạo tế bào máu (phôi thai tạo HC/BC hạt; sau sinh tủy trắng tạo lympho bào); (2) bảo vệ, làm sạch dòng máu; (3) tiêu hủy hồng cầu và tế bào khác già yếu; (4) tích trữ máu.\nDễ nhầm – Cho rằng lách có cấu trúc chia thành vỏ, cận vỏ và tủy giống hạch bạch huyết.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 34, 36–37, 44."
+  },
+  {
+    "title": "S23-L08-008 · Thành phần vòng Waldeyer và phân biệt hai hạnh nhân biểu mô lát tầng",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Đọc bảng"
+    ],
+    "case_content": "Vòng bạch huyết quanh họng (vòng Waldeyer) gồm các cơ quan lympho – biểu mô: hạnh nhân lưỡi, hạnh nhân khẩu cái, hạnh nhân họng và hạnh nhân vòi.\nCâu 1. Hai loại hạnh nhân nào có biểu mô phủ là biểu mô lát tầng không sừng hóa (slide trang 46–47)?\nCâu 2. Nêu hai điểm khác nhau giúp phân biệt hạnh nhân lưỡi và hạnh nhân khẩu cái trên tiêu bản (số khe và đường mở của tuyến nước bọt).\nCâu 3. Biểu mô phủ của hạnh nhân họng thường là loại biểu mô nào (khác hai hạnh nhân trên)?",
+    "answer_key": "Câu 1. Hạnh nhân lưỡi và hạnh nhân khẩu cái.\nCâu 2. (1) Hạnh nhân khẩu cái có 10–15 khe sâu chia nhánh/hạnh nhân và có vách liên kết chia thùy; hạnh nhân lưỡi có các khe sâu ở gốc lưỡi sau V lưỡi. (2) Ở hạnh nhân lưỡi, ống bài xuất tuyến nước bọt mở thẳng vào đáy các khe biểu mô; ở hạnh nhân khẩu cái, tuyến nước bọt có đường bài xuất riêng.\nCâu 3. Biểu mô đường hô hấp (trụ giả tầng có lông chuyển và tế bào đài, kèm nếp gấp/hố nông theo handout).\nDễ nhầm – Nghĩ tất cả các hạnh nhân của vòng Waldeyer đều phủ biểu mô lát tầng không sừng hóa.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 45–47; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 11 (bảng phân biệt)."
+  },
+  {
+    "title": "S23-L08-009 · Lần theo đường đi của bạch huyết qua hạch và chức năng lọc",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Sơ đồ"
+    ],
+    "case_content": "Một vi sinh vật xâm nhập vào mô ở vùng họng và theo dịch bạch huyết đi tới hạch bạch huyết cổ lân cận.\nCâu 1. Sắp xếp đúng đường đi của dòng bạch huyết xuyên qua hạch: mạch bạch huyết đến → ... → mạch bạch huyết đi ở rốn hạch (slide trang 28, 31).\nCâu 2. Mô tả cấu trúc thành và lòng xoang bạch huyết (màng đáy, tế bào võng, đại thực bào) giúp hạch giữ và lọc hiệu quả vật lạ.\nCâu 3. Dựa vào sự khác nhau giữa mạch bạch huyết và tuần hoàn máu, nếu có tác nhân lạ lưu hành chủ yếu *trong máu* thì cơ quan ngoại vi nào sẽ lọc trực tiếp thay vì hạch?",
+    "answer_key": "Câu 1. Mạch bạch huyết đến (qua bao xơ ở mặt lồi) → xoang dưới vỏ → xoang quanh nang (dọc bè/vách xơ) → xoang tủy → mạch bạch huyết đi (rời hạch tại rốn hạch).\nCâu 2. Lòng xoang có các tế bào võng hình sao đan ngang làm chậm và sàng lọc dòng dịch; thành xoang lót tế bào nội mô, không thấy màng đáy liên tục và có đại thực bào mang nhiều vi nhung mao, nhánh bào tương nhỏ nhô vào lòng xoang để bắt giữ vật lạ.\nCâu 3. Lách, vì lách là cơ quan bạch huyết nằm trên đường tuần hoàn máu (hạch nằm trên đường mạch bạch huyết).\nDễ nhầm – Nghĩ rằng mạch bạch huyết đi và đến cùng đi vào qua rốn hạch hoặc nghĩ xoang hạch dẫn máu như xoang lách.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 28, 31, 33; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 07."
+  },
+  {
+    "title": "S23-L08-010 · Phối hợp tế bào B và T trong hạch khi đáp ứng miễn dịch",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Khi bị viêm nhiễm tại vùng dẫn lưu, một hạch cổ to lên rõ và trên tiêu bản thấy nhiều trung tâm sinh sản phát triển trong vùng vỏ.\nCâu 1. Theo slide LEC 8 trang 11, phân biệt hai nhánh biệt hóa chính của lympho bào T (miễn dịch tế bào) và lympho bào B (miễn dịch dịch thể).\nCâu 2. Vì sao các lympho bào từ máu đi vào hạch lại tập trung đi qua tiểu tĩnh mạch sau mao mạch có tế bào nội mô cao (HEV) ở vùng cận vỏ?\nCâu 3. Khi đáp ứng miễn dịch lắng xuống, tương bào trong dây tủy và trung tâm sinh sản ở vùng vỏ thay đổi ra sao?",
+    "answer_key": "Câu 1. Dòng T (qua tuyến ức) khi gặp kháng nguyên tạo nguyên bào T → tế bào hiệu ứng T (T gây độc tế bào, T tiết lymphokin, T hỗ trợ) và tế bào nhớ — đảm nhiệm miễn dịch tế bào. Dòng B khi gặp kháng nguyên tạo nguyên bào B → tương bào (tiết kháng thể) và tế bào nhớ — đảm nhiệm miễn dịch dịch thể.\nCâu 2. Vùng cận vỏ giàu lympho T và tế bào trình diện kháng nguyên; HEV là cửa ngõ để lympho bào từ dòng máu rời mạch vào mô hạch, thuận tiện cho sự gặp gỡ giữa tế bào trình diện kháng nguyên, T và B.\nCâu 3. Trung tâm sinh sản có tính động: xuất hiện và phát triển mạnh khi lympho B tăng sinh đáp ứng kháng nguyên, rồi thu nhỏ/biến mất dần khi đáp ứng miễn dịch kết thúc (slide trang 27).\nDễ nhầm – Nghĩ rằng mọi lympho bào trong hạch đều đi vào qua mạch bạch huyết đến.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 11, 27, 32; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 06 và 08."
+  },
+  {
+    "title": "S23-L08-011 · Liên hệ cấu trúc xoang tĩnh mạch lách với lọc hồng cầu già",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Slide LEC 8 trang 40–42 mô tả xoang tĩnh mạch lách có các tế bào nội mô hình thoi dài ~100 µm xếp song song trục mạch, cách nhau bởi khe hẹp 2–3 µm, màng đáy không liên tục dạng dải mảnh và không có lớp cơ trơn.\nCâu 1. Theo mô hình tuần hoàn *mở* (trong ba giả thiết ở slide trang 42), hồng cầu đi từ mao mạch tận qua đâu để vào lại xoang tĩnh mạch?\nCâu 2. Giải thích vì sao cấu trúc khe hẹp 2–3 µm lại giúp lách chọn lọc giữ lại hồng cầu già hoặc kém mềm dẻo.\nCâu 3. So sánh màng đáy của xoang tĩnh mạch lách với màng đáy của tĩnh mạch tủy lách (slide trang 40–41).",
+    "answer_key": "Câu 1. Theo tuần hoàn mở, máu từ mao mạch tận đổ vào các dây lách (dây Billroth); sau đó hồng cầu phải chui qua các khe hẹp giữa tế bào nội mô để đi vào lòng xoang tĩnh mạch rồi về tĩnh mạch tủy.\nCâu 2. Hồng cầu bình thường hình đĩa lõm mềm dẻo có thể biến dạng để lọt qua khe 2–3 µm (nhỏ hơn đường kính hồng cầu bình thường). Hồng cầu già hoặc bất thường kém biến dạng bị mắc kẹt lại ở dây lách và bị đại thực bào thực bào tiêu hủy.\nCâu 3. Xoang tĩnh mạch có màng đáy *không liên tục* (thu lại thành các dải mảnh quây quanh mạch) và không có cơ trơn; tĩnh mạch tủy có màng đáy *liên tục* và có 1 lớp cơ trơn bên ngoài.\nDễ nhầm – Nghĩ rằng tĩnh mạch tủy và xoang tĩnh mạch lách có cùng cấu trúc thành mạch.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 37, 40–42; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 10."
+  },
+  {
+    "title": "S23-L08-012 · Đường đi của máu động mạch trong nhu mô lách và vỏ Schweigger–Seidel",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Sắp thứ tự"
+    ],
+    "case_content": "Dựa vào slide LEC 8 trang 38–39 và 41, sinh viên lần theo đường tuần hoàn máu qua lách từ lúc đi vào đến lúc rời khỏi rốn lách.\nCâu 1. Sắp xếp đúng thứ tự nhánh động mạch đi vào lách: nhánh động mạch lách (qua rốn lách) → ... → mao mạch tận (slide trang 38).\nCâu 2. Mô tả cấu tạo của vỏ Schweigger–Seidel quanh mao mạch có vỏ bọc hình thoi và vai trò của nó.\nCâu 3. Sắp xếp đường tĩnh mạch rời khỏi lách: xoang tĩnh mạch → ... → nhánh tĩnh mạch lách ra khỏi rốn lách (slide trang 41).",
+    "answer_key": "Câu 1. Nhánh động mạch lách (qua rốn lách) → động mạch trung tâm (Ø 0,2 mm) → tiểu động mạch bút lông (40–50 µm, dài 1 mm) → mao mạch có vỏ bọc / không có vỏ bọc → mao mạch tận.\nCâu 2. Vỏ Schweigger–Seidel là lớp tế bào võng và đại thực bào đứng quây quanh mao mạch có vỏ bọc (nơi nội mô nhiều khe, màng đáy không liên tục). Hồng cầu và bạch cầu có hạt chuyển qua vỏ bọc này vào tủy đỏ, nơi đại thực bào có thể lọc giữ các phần tử lạ.\nCâu 3. Xoang tĩnh mạch → tĩnh mạch tủy → tĩnh mạch bè xơ → nhánh của tĩnh mạch lách ra khỏi rốn lách.\nDễ nhầm – Nhầm lẫn rằng mạch bạch huyết phân bố khắp tủy đỏ lách (slide trang 43: mạch bạch huyết chỉ thấy trong vỏ xơ, bè xơ lớn và bè xơ vùng rốn lách).\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 38–39, 41, 43."
+  },
+  {
+    "title": "S23-L08-013 · Vị trí ba dòng tế bào trong khoang tạo máu tủy xương",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Slide LEC 8 trang 19 mô tả các tế bào đang phát triển trong khoang tạo huyết có vị trí nhất định:\n- Dòng hồng cầu: tạo đảo nguyên hồng cầu, gần tế bào võng/đại thực bào trung tâm.\n- Mẫu tiểu cầu: nằm sát thành xoang mạch.\n- Dòng bạch cầu: tế bào đầu dòng nằm giữa khoang tạo huyết.\nCâu 1. Liên hệ vị trí nằm sát thành xoang mạch của mẫu tiểu cầu với quá trình phóng thích tiểu cầu (kết nối LEC 1).\nCâu 2. Giải thích vì sao nền khoang tạo máu (fibronectin, laminin, sợi võng) và tế bào mỡ lại liên quan đến tạo huyết (slide trang 18).\nCâu 3. Nêu sự khác nhau về đặc điểm khi đói của tế bào mỡ trong tủy xương so với tế bào mỡ ngoài tủy xương (slide trang 18).",
+    "answer_key": "Câu 1. Nằm sát thành xoang mạch giúp các tua bào tương của mẫu tiểu cầu có hạt vươn thuận lợi qua khe thành xoang để tách và giải phóng trực tiếp tiểu cầu vào dòng máu (nhân trơ còn lại thoái hóa).\nCâu 2. Sợi võng và glycoprotein cấu trúc (fibronectin, laminin) tạo khung bám dính cho tế bào tạo máu; tế bào võng sản xuất các yếu tố điều tiết tăng sinh, biệt hóa các dòng tế bào máu và có khả năng thực bào.\nCâu 3. Theo slide LEC 8 trang 18, tế bào mỡ tủy xương nhỏ hơn tế bào mỡ ngoài tủy xương, bị kích thích bởi glucocorticoid và *khi đói không gây tách lipid*.\nDễ nhầm – Nghĩ rằng các dòng hồng cầu, bạch cầu và mẫu tiểu cầu sắp xếp hoàn toàn ngẫu nhiên không có vị trí ưu tiên quanh xoang mạch.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 18–19; LEC 1. Sản sinh máu.pdf, trang 12."
+  },
+  {
+    "title": "S23-L08-014 · Vì sao tuyến ức không phụ thuộc kháng nguyên ngoại lai khi sinh sản lympho T",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "So sánh"
+    ],
+    "case_content": "Bảng đối chiếu tuyến ức với hạch bạch huyết dựa trên slide LEC 8 trang 20–23 và 28–32:\n| Đặc điểm | Tuyến ức | Hạch bạch huyết |\n|---|---|---|\n| Vai trò phân loại | Trung ương | Ngoại vi |\n| Khung đỡ chính | Tế bào võng – biểu mô | Lưới sợi võng (và mô võng) |\n| Nang bạch huyết / tạo kháng thể | Không | Có (nang B và tương bào) |\n| Sinh sản lympho | Không phụ thuộc kích thích KN ngoại lai | Phụ thuộc tiếp xúc KN |\nCâu 1. Dựa vào bảng, nêu ba dấu hiệu mô học chắc chắn giúp phân biệt tuyến ức với hạch bạch huyết trên tiêu bản.\nCâu 2. Giải thích vì sao vùng vỏ tuyến ức cần có hàng rào máu – tuyến ức còn vùng tủy thì không.\nCâu 3. Theo slide trang 20, tuyến ức đạt trọng lượng lớn nhất ở thời kỳ nào (ước tính bao nhiêu gam) rồi biến đổi ra sao sau đó?",
+    "answer_key": "Câu 1. Tuyến ức: có tế bào võng – biểu mô (không có sợi võng), không có nang bạch huyết/trung tâm sinh sản, và có tiểu thể Hassall ở vùng tủy. Hạch: có mạng sợi võng, có nang bạch huyết (trung tâm sinh sản) ở vỏ, xoang bạch huyết và dây tủy.\nCâu 2. Vùng vỏ là nơi tập trung dày đặc lympho T non đang tăng sinh và trải qua bước chọn lọc sớm; hàng rào máu – tuyến ức giúp hạn chế kháng nguyên lưu hành trong máu tiếp xúc tùy tiện với tế bào đang phát triển (bảo đảm sinh sản không phụ thuộc kháng nguyên ngoại lai).\nCâu 3. Lớn nhất vào tuổi dậy thì (~30–40 g), sau đó *thoái hóa sinh lý* (nhu mô giảm dần, thay thế dần bằng mô mỡ).\nDễ nhầm – Nhầm tiểu thể Hassall ở tuyến ức với một nang bạch huyết thu nhỏ.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 20–24, 28–32; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 04–05."
+  },
+  {
+    "title": "S23-L08-015 · Vai trò bốn loại tế bào võng trong hệ bạch huyết",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 8 trang 7 liệt kê bốn dạng tế bào võng: tế bào võng dạng nguyên bào sợi, dạng mô bào, dạng xòe ngón và dạng nhánh.\nCâu 1. Gắn mỗi nhóm chức năng chính — (a) nâng đỡ/tạo sợi võng, (b) thực bào, (c) trình diện kháng nguyên — với tên loại tế bào võng phù hợp (theo handout LEC 8 mục 08).\nCâu 2. Phân biệt vai trò của tế bào tua vùng T (trong cận vỏ hạch) và tế bào tua nang (trong trung tâm sinh sản) khi hỗ trợ hai dòng lympho.\nCâu 3. Nhấn mạnh điểm khác nhau giữa khung mô võng (nơi có sợi võng) ở hạch/lách và khung biểu mô ở tuyến ức.",
+    "answer_key": "Câu 1. (a) Nâng đỡ: tế bào võng dạng nguyên bào sợi. (b) Thực bào: tế bào võng dạng mô bào. (c) Trình diện kháng nguyên: tế bào võng dạng xòe ngón và dạng nhánh.\nCâu 2. Tế bào tua ở vùng T (cận vỏ) trình diện các mảnh kháng nguyên cho lympho T. Tế bào tua nang (trong vùng sáng trung tâm sinh sản) giữ kháng nguyên còn nguyên dạng trên bề mặt để lympho B nhận diện.\nCâu 3. Hạch và lách dùng khung mô võng có sợi võng (và tế bào võng); tuyến ức không có sợi võng mà dùng mạng tế bào võng – biểu mô nối nhánh bào tương với nhau làm khung.\nDễ nhầm – Xem mọi tế bào có nhánh trong hạch là cùng một loại có cùng chức năng.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 7, 20, 26, 30, 32; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 04, 06, 08."
+  },
+  {
+    "title": "S23-L08-016 · Tương ứng cấu trúc – chức năng giữa hạch và lách",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "So sánh"
+    ],
+    "case_content": "Bảng ghép cặp tương đương chức năng giữa hạch bạch huyết và lách:\n| Chức năng / Thành phần | Tại hạch bạch huyết | Tại lách |\n|---|---|---|\n| Vùng ưu thế lympho T | ? (1) | Áo bạch huyết quanh động mạch (PALS) |\n| Vùng tăng sinh lympho B | Trung tâm sinh sản (vùng vỏ) | ? (2) |\n| Dịch lưu thông trong xoang | ? (3) | Máu |\n| Đường vào của kháng nguyên | Mạch bạch huyết đến | ? (4) |\nCâu 1. Điền đúng nội dung vào (1), (2), (3) và (4).\nCâu 2. Dựa vào sự tương đồng trên, nếu cả hai cơ quan đều có trung tâm sinh sản thì vì sao động mạch ở nang lách lại thường nằm *lệch tâm*?\nCâu 3. So sánh nơi tiết kháng thể của tương bào tại hạch và tại lách (slide trang 12).",
+    "answer_key": "Câu 1. (1) Vùng cận vỏ. (2) Trung tâm sinh sản trong tủy trắng lách. (3) Bạch huyết. (4) Dòng tuần hoàn máu (qua động mạch lách).\nCâu 2. Trung tâm sinh sản (lympho B) phát triển về một phía bên cạnh áo bạch huyết quanh động mạch trung tâm, khiến mặt cắt động mạch trung tâm bị đẩy lệch sang một bên so với nang (slide trang 36).\nCâu 3. Theo slide LEC 8 trang 12, ở hạch/mô liên kết tương bào tiết kháng thể vào *khoảng gian bào*; còn ở lách tương bào tiết kháng thể *trực tiếp vào máu*.\nDễ nhầm – Nhầm lẫn vị trí động mạch trung tâm luôn nằm đúng chính giữa nang lympho ở lách.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 12, 31–33, 36–37."
+  },
+  {
+    "title": "S23-L08-017 · Dự đoán hậu quả khi dòng bạch huyết đến hạch bị gián đoạn",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Xét ba kịch bản giả lập làm thay đổi lưu thông hoặc cấu trúc ở một cơ quan bạch huyết:\n- Kịch bản 1: Tắc hoàn toàn các mạch bạch huyết đến của một nhóm hạch cổ (dòng máu qua động/tĩnh mạch hạch bình thường).\n- Kịch bản 2: Mất chức năng lớp đại thực bào lót xoang bạch huyết trong hạch.\n- Kịch bản 3: Tăng áp lực tĩnh mạch lách/hệ cửa kéo dài làm máu ứ lại trong tủy đỏ lách.\nCâu 1. Dự đoán sự thay đổi khả năng lọc kháng nguyên từ mô và đáp ứng miễn dịch tại hạch ở Kịch bản 1 và 2.\nCâu 2. Ở Kịch bản 3, vì sao xoang tĩnh mạch lách có thể giãn rộng rõ rệt khi máu ứ lại (liên hệ đặc điểm thành xoang ở slide trang 40)?\nCâu 3. Trong Kịch bản 1, các lympho bào từ máu vẫn có thể đi vào vùng cận vỏ hạch qua cấu trúc mạch nào?",
+    "answer_key": "Câu 1. Kịch bản 1: kháng nguyên/vi sinh vật từ mô vùng dẫn lưu không tới được xoang dưới vỏ và quanh nang của hạch đó, làm suy giảm khả năng lọc dịch mô và khởi phát đáp ứng tại chỗ của nhóm hạch này. Kịch bản 2: dịch bạch huyết vẫn chảy qua hạch nhưng khả năng bắt giữ, thực bào và làm sạch các phần tử lạ trong xoang bị giảm mạnh, dễ để lọt tác nhân sang mạch bạch huyết đi.\nCâu 2. Thành xoang tĩnh mạch lách mỏng và *không có lớp cơ trơn*, đường kính phụ thuộc trực tiếp vào thể tích máu chứa bên trong (slide trang 40). Khi ứ máu tĩnh mạch cửa/lách, thể tích máu tăng làm các xoang giãn rộng, góp phần gây lách to.\nCâu 3. Vẫn có thể đi vào vùng cận vỏ qua các tiểu tĩnh mạch sau mao mạch có tế bào nội mô cao (HEV) (đường máu độc lập với mạch bạch huyết đến).\nDễ nhầm – Nghĩ rằng cắt đứt mạch bạch huyết đến cũng cắt luôn đường vào của toàn bộ lympho bào từ máu.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 28, 31–32, 40; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 08 và 10. Ba kịch bản là giả lập."
+  },
+  {
+    "title": "S23-L08-018 · Nhận diện giới hạn khi kết luận cơ quan từ một hình ảnh nang lympho",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Một sinh viên chỉ được xem một mảnh vi ảnh phóng rất lớn cho thấy đúng duy nhất một nang bạch huyết có trung tâm sinh sản (vùng tối, vùng sáng, vành áo lympho nhỏ) và kết luận ngay: 'Đây chắc chắn là tiêu bản hạch bạch huyết.'\nCâu 1. Giải thích vì sao kết luận trên vượt quá bằng chứng hình thái đã cho.\nCâu 2. Kể tên ít nhất ba cơ quan/cấu trúc khác ngoài hạch cũng có thể chứa nang bạch huyết tương tự (slide trang 25).\nCâu 3. Nêu các dấu hiệu cấu trúc bao quanh mà sinh viên cần quan sát ở độ phóng đại nhỏ hơn để phân biệt chắc chắn giữa (a) hạch, (b) lách, (c) mảng Peyer/hạnh nhân.",
+    "answer_key": "Câu 1. Nang bạch huyết (0,2–1 mm) chỉ là một đơn vị cấu trúc mô lympho xuất hiện ở *nhiều* cơ quan bạch huyết ngoại vi khác nhau, không phải đặc trưng độc quyền của hạch.\nCâu 2. Ba vị trí khác: lách (tủy trắng), niêm mạc đường tiêu hóa/hô hấp/tiết niệu (như mảng Peyer ở ruột), và các hạnh nhân của vòng Waldeyer.\nCâu 3. (a) Hạch: có vỏ xơ, xoang dưới vỏ, không có biểu mô phủ khe/nếp, chia vỏ–cận vỏ–tủy có dây và xoang tủy. (b) Lách: có động mạch trung tâm lệch tâm trong nang tủy trắng, xung quanh là tủy đỏ (dây Billroth và xoang chứa máu). (c) Mảng Peyer/hạnh nhân: nằm ngay sát lớp *biểu mô* niêm mạc (hạnh nhân còn có khe hoặc nếp gấp sâu đặc trưng), không có vỏ xơ hoàn chỉnh và xoang dưới vỏ như hạch.\nDễ nhầm – Thấy trung tâm sinh sản là mặc nhiên gọi tên tiêu bản là hạch bạch huyết.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 25, 29–32, 36–37, 45–47; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 06 và 12. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L08-019 · So sánh hai giả thuyết về suy giảm lympho theo cơ quan trung ương",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Một mô hình thực nghiệm giả lập ghi nhận giảm mạnh số lượng và chức năng của lympho bào T ở cả vùng cận vỏ hạch lẫn áo bạch huyết quanh động mạch (PALS) ở lách, trong khi các nang lympho B ở vùng vỏ hạch và tương bào vẫn còn rõ.\nCâu 1. Đề xuất giả thuyết cơ quan bạch huyết trung ương nào bị tổn thương phù hợp hơn (tuyến ức hay tủy xương)? Giải thích.\nCâu 2. Dựa vào mô học tuyến ức (slide trang 22–24), nêu hai nhóm cơ chế tại tuyến ức có thể gây giảm biệt hóa lympho T (gợi ý liên quan tế bào biểu mô/hormon và chọn lọc).\nCâu 3. Vì sao tổn thương nặng ngay ở tiền thân tạo máu tại tủy xương sẽ không tạo ra kiểu giảm đơn độc như trên?",
+    "answer_key": "Câu 1. Giả thuyết tổn thương *tuyến ức* phù hợp hơn. Vùng cận vỏ hạch và áo bạch huyết quanh động mạch (PALS) ở lách đều là các vùng cư trú chính của lympho T (có nguồn gốc phát triển tại tuyến ức), trong khi dòng B (chủ yếu phát triển ở tủy xương) còn bảo tồn.\nCâu 2. Hai nhóm cơ chế: (1) giảm chế tiết các hormon của tuyến ức như thymulin, thymopoietin (tế bào biểu mô) và thymosin (tế bào võng – biểu mô) làm suy yếu sự gắn thụ thể, biệt hóa và sinh sản lympho T; (2) rối loạn hàng rào máu – tuyến ức hoặc quá trình chọn lọc tế bào T trong vùng vỏ/vùng tủy khiến nhiều tế bào bị chết hoặc không trưởng thành bình thường.\nCâu 3. Tủy xương là nơi sinh ra tế bào tiền thân của *cả* lympho B, lympho T, đại thực bào (cũng như các dòng tế bào máu khác). Nếu tổn thương sớm ở tủy xương thì cả dòng B lẫn dòng T (và các dòng máu khác) đều có xu hướng giảm.\nDễ nhầm – Nghĩ rằng cả lympho T và B đều hoàn tất trưởng thành ban đầu ở cùng một cơ quan trung ương là tuyến ức.\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 5, 11, 20–24, 32, 36; LEC8_Handout_He_bach_huyet_mien_dich.docx, mục 01, 05, 08–09. Mô hình là giả lập."
+  },
+  {
+    "title": "S23-L08-020 · Liên hệ cấu trúc lách với hai biểu hiện khi giảm chức năng lách",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC08",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Giả sử một người trưởng thành bị mất hoàn toàn chức năng lách (ví dụ sau cắt lách). Dựa vào các chức năng và cấu tạo của lách trong bài giảng LEC 8 (và liên hệ LEC 1 về phân bố tiểu cầu).\nCâu 1. Dự đoán sự thay đổi ngắn hạn về số lượng *tiểu cầu* lưu hành ở máu ngoại vi (tăng hay giảm) và giải thích từ tỷ lệ phân bố máu/lách.\nCâu 2. Dự đoán sự thay đổi khả năng dọn dẹp các hồng cầu già/biến dạng kém và loại bỏ tác nhân lạ lưu hành trong dòng máu.\nCâu 3. Hạch bạch huyết còn nguyên vẹn có thay thế hoàn toàn được vai trò lọc trực tiếp *dòng máu* của tủy đỏ lách hay không? Giải thích từ vị trí giải phẫu tuần hoàn.",
+    "answer_key": "Câu 1. Số lượng tiểu cầu lưu hành ở máu ngoại vi có xu hướng *tăng* (tăng nhẹ đến vừa), vì bình thường lách tích tụ khoảng 1/3 tổng lượng tiểu cầu (chỉ 2/3 lưu hành ở máu theo LEC 1). Khi mất kho tích tụ này, tỷ lệ tiểu cầu lưu hành tăng lên.\nCâu 2. Khả năng loại bỏ hồng cầu già/kém mềm dẻo giảm đi (vì mất hệ thống dây Billroth và khe nội mô 2–3 µm của xoang tĩnh mạch lách), đồng thời suy giảm chức năng lọc làm sạch dòng máu và đáp ứng miễn dịch với kháng nguyên đi trong máu.\nCâu 3. Không thay thế hoàn toàn được. Hạch bạch huyết nằm trên đường đi của *mạch bạch huyết* (lọc dịch bạch huyết từ mô), không có hệ xoang máu mở và dây Billroth trực tiếp lọc từng hồng cầu trên *đường tuần hoàn máu* như lách.\nDễ nhầm – Cho rằng cắt lách luôn làm giảm tiểu cầu máu ngoại vi (nhầm với lách to tăng bắt giữ tiểu cầu).\nNguồn cho câu 1–3 – LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 33, 37, 40, 44; LEC 1. Sản sinh máu.pdf, trang 13 (1/3 tiểu cầu tích tụ ở lách)."
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L03-001 · Đối chiếu ngưỡng thiếu máu giữa slide và chuẩn sách",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng sau đặt cạnh nhau ngưỡng bình thường hemoglobin (Hb) từ slide LEC 3 và ngưỡng chẩn đoán thiếu máu theo chuẩn WHO/Chương VIII:\n| Đối tượng | Giá trị ghi trên slide LEC 3 | Ngưỡng thiếu máu (WHO/Chương VIII) |\n|---|---|---|\n| Nam trưởng thành | 12 g/100 mL (120 g/L) | < 13 g/dL (130 g/L) |\n| Nữ trưởng thành | 10 g/100 mL (100 g/L) | < 12 g/dL (120 g/L) |\n| Phụ nữ có thai | Không ghi rõ | < 11 g/dL (110 g/L) |\n| Trẻ sơ sinh | Không ghi rõ | < 14 g/dL (140 g/L) |\nMột mẫu xét nghiệm giả lập ở nữ trưởng thành không mang thai ghi nhận Hb = 11,2 g/dL.\nCâu 1. Nêu định nghĩa chung của thiếu máu theo bài giảng LEC 3.\nCâu 2. Nếu dùng mốc ở slide LEC 3 (nữ 10 g/dL) so với chuẩn WHO/Chương VIII (nữ < 12 g/dL), kết quả Hb = 11,2 g/dL sẽ được xếp loại khác nhau như thế nào?\nCâu 3. Theo sách Chương VIII, vì sao nồng độ Hb đáng tin cậy hơn số lượng hồng cầu khi xác định thiếu máu?",
+    "answer_key": "Câu 1. Thiếu máu là tình trạng giảm số lượng hồng cầu, giảm huyết sắc tố (Hb) hoặc giảm hematocrit (Hct) xuống dưới mức bình thường so với người khỏe mạnh cùng tuổi và cùng giới.\nCâu 2. Với mốc slide LEC 3 (10 g/dL), giá trị 11,2 g/dL chưa bị xem là thấp hơn ngưỡng; nhưng theo chuẩn WHO/Chương VIII (< 12 g/dL), nữ trưởng thành có Hb = 11,2 g/dL đã được xếp vào thiếu máu (mức độ nhẹ: 90 đến < 120 g/L).\nBài giảng LEC 3 dùng ngưỡng cũ thấp hơn, nên cần lưu ý sự chênh lệch khi giải thích kết quả.\nCâu 3. Vì nồng độ Hb phản ánh trực tiếp lượng sắc tố vận chuyển oxy. Trong một số bệnh lý (như bệnh huyết sắc tố/thalassemia), số lượng hồng cầu có thể bình thường hoặc tăng nhưng mỗi hồng cầu rất nhỏ và chứa ít Hb nên người bệnh vẫn thiếu máu.\nDễ nhầm – Áp dụng máy móc ngưỡng 10 g/dL ở nữ từ slide cũ dẫn đến bỏ sót thiếu máu nhẹ.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 1; sách/Chuong-8-Huyet-hoc.md, dòng 108–124 và 202–220; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 1.1. Giá trị Hb 11,2 g/dL là giả lập."
+  },
+  {
+    "title": "S23-L03-002 · Phân loại ba nhóm nguyên nhân và ba nhóm hình thái thiếu máu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Phân loại"
+    ],
+    "case_content": "Bảng sau mô tả bốn tình huống nguyên nhân giả lập dẫn tới thiếu máu:\n| Tình huống | Mô tả cơ chế |\n|---|---|\n| 1 | Chảy máu tiêu hóa mạn tính do loét dạ dày |\n| 2 | Suy thận mạn làm giảm khả năng tiết erythropoietin (EPO) |\n| 3 | Thiếu vitamin B12 do giảm yếu tố nội sau cắt dạ dày |\n| 4 | Phá hủy hồng cầu tăng mạnh trong lòng mạch |\nCâu 1. Xếp mỗi tình huống 1–4 vào đúng nhóm nguyên nhân trong bài LEC 3: mất máu, giảm sản xuất hồng cầu (ghi rõ nhánh nào), hay tăng phá hủy/tan máu.\nCâu 2. Nêu ba nhóm phân loại thiếu máu dựa vào chỉ số hồng cầu trong bài LEC 3.\nCâu 3. Khi đối chiếu giá trị thể tích trung bình hồng cầu (MCV), bài giảng LEC 3 trang 5 ghi ngưỡng hồng cầu nhỏ/to khác với chuẩn Chương VIII ra sao?",
+    "answer_key": "Câu 1. Tình huống 1: mất máu (mạn tính, lâu dài có thể dẫn tới thiếu sắt thứ phát). Tình huống 2: giảm sản xuất hồng cầu (do thiếu/giảm đáp ứng với EPO). Tình huống 3: giảm sản xuất hồng cầu (do thiếu nguyên liệu). Tình huống 4: tăng phá hủy hồng cầu (tan máu).\nCâu 2. Ba nhóm theo màu sắc/chỉ số hồng cầu ở LEC 3 trang 1 là: thiếu máu nhược sắc, thiếu máu đẳng sắc và thiếu máu ưu sắc.\nCâu 3. Slide LEC 3 trang 5 ghi hồng cầu nhỏ V < 70 fL và hồng cầu to V > 110 fL. Trong khi đó, sách Chương VIII. Huyết học dùng ngưỡng chuẩn MCV < 80 fL (hồng cầu nhỏ), 80–100 fL (bình thường), và > 100 fL (hồng cầu to).\nDễ nhầm – Cho rằng mọi trường hợp thiếu máu giảm sản xuất đều do thiếu sắt.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 1 và 5; sách/Chuong-8-Huyet-hoc.md, dòng 96–106. Bốn tình huống là minh họa."
+  },
+  {
+    "title": "S23-L03-003 · Vai trò sinh lý và nhu cầu sắt ở các nhóm đối tượng",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Đọc số liệu"
+    ],
+    "case_content": "Bảng nhu cầu sắt hấp thu hằng ngày trích từ slide LEC 3 (trang 1):\n| Đối tượng | Nhu cầu sắt (mg/ngày) |\n|---|---|\n| Người lớn bình thường | 0,5–1 |\n| Phụ nữ chu kỳ kinh nguyệt (CKKN) | 1,5–2 |\n| Phụ nữ có thai (PNCT) | 1–6 |\n(Tổng lượng sắt ở người lớn: 3–5 g; trong đó hemoglobin chiếm khoảng 60%.)\nCâu 1. Ngoài hemoglobin, sắt còn tham gia cấu trúc những hợp chất sinh học nào theo bài giảng?\nCâu 2. Giải thích ngắn gọn vì sao nhu cầu sắt ở PNCT và phụ nữ trong CKKN cao hơn người lớn bình thường.\nCâu 3. Tính khoảng chênh lệch lượng sắt dự kiến có trong hemoglobin (60%) nếu tổng lượng sắt cơ thể dao động từ 3 g đến 5 g.",
+    "answer_key": "Câu 1. Ngoài hemoglobin (khoảng 60%), sắt còn tham gia cấu trúc myoglobin và một số enzym như cytochrom, catalase, peroxydase...\nCâu 2. Phụ nữ trong CKKN bị mất thêm máu (và sắt trong hemoglobin) định kỳ nên nhu cầu bù tăng lên 1,5–2 mg/ngày. Phụ nữ có thai cần thêm sắt để tăng khối hồng cầu mẹ, phát triển thai nhi và bánh nhau nên nhu cầu có thể lên tới 1–6 mg/ngày.\nCâu 3. Công thức: Lượng sắt trong Hb = 60% × tổng lượng sắt.\nVới tổng 3 g: 0,60 × 3 = 1,8 g. Với tổng 5 g: 0,60 × 5 = 3,0 g.\nVậy lượng sắt trong hemoglobin vào khoảng 1,8–3,0 g.\nDễ nhầm – Nhầm lẫn nhu cầu sắt hấp thu hằng ngày (0,5–1 mg/ngày) với lượng sắt trong khẩu phần ăn.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 1."
+  },
+  {
+    "title": "S23-L03-004 · Chọn đường dùng sắt và giải thích hướng dẫn uống xa bữa ăn",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Một bảng so sánh hai nhóm chế phẩm sắt trong bài giảng LEC 3 gồm:\n- Nhóm uống: sắt sulfat, fumarat, clorid, ascorbat, gluconat...\n- Nhóm tiêm: sắt dextran.\nCâu 1. Vì sao chế phẩm sắt uống được khuyến cáo uống xa bữa ăn (trước ăn 1 giờ hoặc sau ăn 2 giờ)?\nCâu 2. Kể tên các tác dụng không mong muốn thường gặp của sắt đường uống (tối thiểu ba biểu hiện theo slide).\nCâu 3. Trong bối cảnh nào thì nhóm sắt tiêm (như sắt dextran) được lựa chọn thay cho đường uống?",
+    "answer_key": "Câu 1. Uống xa bữa ăn giúp tối ưu hấp thu sắt qua niêm mạc ruột, hạn chế việc thức ăn tạo phức không tan cản trở hấp thu (phytat, tannat trong trà, phosphat, oxalat, calci trong sữa...).\nCâu 2. Tác dụng không mong muốn thường gặp của sắt uống gồm buồn nôn, nôn, kích ứng dạ dày, rối loạn tiêu hóa (táo bón hoặc tiêu chảy) và đi ngoài phân đen.\nCâu 3. Sắt tiêm được chỉ định khi người bệnh không thể dung nạp hoặc không hấp thu được sắt đường uống; ưu điểm là ít tác dụng không mong muốn trên đường tiêu hóa.\nDễ nhầm – Nghĩ phân đen khi uống sắt là dấu hiệu chắc chắn của xuất huyết tiêu hóa (cần hỏi tiền sử dùng thuốc sắt để tránh nhầm lẫn).\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 2; đối chiếu yếu tố cản trở hấp thu ở LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 57."
+  },
+  {
+    "title": "S23-L03-005 · Nhận diện đặc điểm sinh lý và vai trò kép của vitamin B12",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Đọc số liệu"
+    ],
+    "case_content": "Sinh viên tổng hợp bốn vai trò sinh lý của vitamin B12 từ slide LEC 3 (trang 3): (1) tổng hợp acid nucleic; (2) tham gia tạo hồng cầu; (3) tham gia chu trình Krebs qua bước Methylmalonyl-CoA → Succinyl-CoA; (4) duy trì nồng độ myelin trong các neuron.\nNhu cầu hằng ngày theo slide là 0,3–2,6 µg/ngày (sách Sinh lý máu ghi 1–3 µg/ngày).\nCâu 1. Từ bốn vai trò trên, hai biểu hiện lâm sàng chính khi thiếu vitamin B12 là gì?\nCâu 2. Ngoài điều trị thiếu vitamin B12 và thiếu máu hồng cầu to, bài giảng nêu dạng hydroxocobalamin được dùng cho ngộ độc nào?\nCâu 3. Nêu một chống chỉ định quan trọng của vitamin B12 được ghi rõ trên slide LEC 3 trang 3.",
+    "answer_key": "Câu 1. Thiếu máu hồng cầu to (do rối loạn tổng hợp acid nucleic) kèm tổn thương thần kinh (do rối loạn chuyển hóa Methylmalonyl-CoA → Succinyl-CoA và suy giảm duy trì bao myelin ở neuron).\nCâu 2. Hydroxocobalamin được chỉ định trong ngộ độc cyanid.\nCâu 3. Theo slide LEC 3 trang 3, chống chỉ định không được dùng vitamin B12 cho các khối u ác tính.\nDễ nhầm – Cho rằng mọi thiếu máu hồng cầu to đều do thiếu vitamin B12 hoặc chỉ ảnh hưởng đến dòng hồng cầu mà không ảnh hưởng thần kinh.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 3; sách/Bai-07-Sinh-ly-mau.md, dòng 162 (mục 3.5.2)."
+  },
+  {
+    "title": "S23-L03-006 · Vai trò và chỉ định của acid folic trong các giai đoạn đặc biệt",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng nhu cầu acid folic trích từ slide LEC 3 (trang 3):\n| Đối tượng | Nhu cầu acid folic (µg/ngày) |\n|---|---|\n| Người lớn bình thường | 25–50 |\n| Phụ nữ có thai (PNCT), cho con bú (CCB), trẻ em | 100–200 |\nCâu 1. Nêu ba vai trò sinh lý chính của acid folic theo slide LEC 3 trang 4.\nCâu 2. So với người lớn bình thường, nhu cầu acid folic ở PNCT/CCB/trẻ em tăng gấp khoảng bao nhiêu lần?\nCâu 3. Kể tên bốn chỉ định chính của acid folic được nêu trong bài giảng.",
+    "answer_key": "Câu 1. Ba vai trò: tổng hợp acid nucleic, tham gia tạo hồng cầu và hỗ trợ sự phát triển của thai nhi (nhất là ống thần kinh).\nCâu 2. So sánh cận dưới: 100 ÷ 25 = 4 lần; so sánh cận trên: 200 ÷ 50 = 4 lần. Vậy nhu cầu tăng gấp khoảng 4 lần so với người lớn bình thường.\nCâu 3. Bốn chỉ định theo slide LEC 3 trang 4: (1) thiếu máu hồng cầu to không kèm tổn thương thần kinh; (2) thiếu acid folic; (3) thiếu máu tan máu; (4) dự phòng dị tật bẩm sinh ống thần kinh ở thai nhi.\nDễ nhầm – Quên vai trò dự phòng dị tật ống thần kinh hoặc nhầm thiếu acid folic đơn thuần gây thoái hóa myelin giống thiếu B12.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 3–4."
+  },
+  {
+    "title": "S23-L03-007 · Đích tác động sinh lý và nguồn gốc của erythropoietin",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Erythropoietin (EPO) là một yếu tố tạo máu được sản xuất trong cơ thể và hiện có thể tạo bằng công nghệ dược phẩm tái tổ hợp gen.\nCâu 1. Cơ quan nào sản xuất EPO chủ yếu ở người trưởng thành và cơ quan nào tham gia phần còn lại?\nCâu 2. Nêu ba tác dụng sinh lý chính của EPO tại tủy xương theo bài giảng LEC 3 trang 4.\nCâu 3. Kể tên ít nhất ba chỉ định thiếu máu có thể dùng EPO được ghi trên slide LEC 3.",
+    "answer_key": "Câu 1. Thận là nơi sản xuất chủ yếu (theo sách là 80–90%); gan tham gia phần còn lại.\nCâu 2. Ba tác dụng sinh lý: (1) điều hòa sự nhân lên của tế bào gốc/tiền thân dòng hồng cầu trong tủy xương; (2) kích thích sự trưởng thành của hồng cầu non; (3) giải phóng hồng cầu khỏi tủy xương ra máu.\nCâu 3. Theo slide LEC 3 trang 4, các chỉ định gồm: thiếu máu trong suy thận mạn, hóa trị liệu ung thư, trẻ đẻ non thiếu máu (dạng không chất bảo quản), một số nguyên nhân khác (AIDS, viêm khớp dạng thấp...), và giảm truyền máu trong/sau phẫu thuật.\nDễ nhầm – Nhầm lẫn rằng EPO được dùng để thay thế sắt hoặc vitamin B12 trong mọi loại thiếu máu.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 4; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 3.1."
+  },
+  {
+    "title": "S23-L03-008 · Nhận diện hai thuốc kích thích dòng bạch cầu khác",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Phân biệt"
+    ],
+    "case_content": "Cuối bài giảng LEC 3 (trang 4), mục '5. Các thuốc khác' nêu hai tên thuốc: **Filgrastim** và **Molgramostim**. Tài liệu handout và giáo trình Huyết học – Truyền máu SĐH giải thích rõ bản chất cytokin của chúng.\nCâu 1. Filgrastim và Molgramostim lần lượt là dạng tái tổ hợp của yếu tố kích thích tạo cụm (CSF) nào?\nCâu 2. So sánh phạm vi tế bào đích giữa hai thuốc này.\nCâu 3. Vì sao hai thuốc này không thay thế trực tiếp được erythropoietin (EPO) ở người thiếu máu đơn thuần do suy thận mạn?",
+    "answer_key": "Câu 1. Filgrastim là G-CSF tái tổ hợp (Granulocyte-CSF). Molgramostim là GM-CSF tái tổ hợp (Granulocyte-Macrophage-CSF).\nCâu 2. Filgrastim (G-CSF) tác động chuyên biệt lên dòng bạch cầu hạt trung tính. Molgramostim (GM-CSF) có phạm vi rộng hơn: tác động lên dòng bạch cầu hạt trung tính, mono (đại thực bào), bạch cầu ưa acid (và tham gia hỗ trợ một phần tiền thân khác).\nCâu 3. EPO đặc hiệu cho dòng hồng cầu (kích thích sản xuất hồng cầu từ tủy). Filgrastim và Molgramostim nhắm chủ yếu vào dòng bạch cầu hạt/mono (dùng trong giảm bạch cầu hạt nặng sau hóa trị, suy tủy...), không giải quyết trực tiếp việc thiếu tín hiệu tạo hồng cầu trong suy thận mạn.\nDễ nhầm – Nhầm Filgrastim là thuốc điều trị thiếu máu thiếu sắt hoặc thiếu EPO.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 4; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 3.2 (bảng đối chiếu từ Huyết học – Truyền máu SĐH)."
+  },
+  {
+    "title": "S23-L03-009 · Hai tình huống thiếu nguyên liệu: hồng cầu nhỏ so với hồng cầu to",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "So sánh"
+    ],
+    "case_content": "Bảng sau tóm tắt hai mẫu xét nghiệm giả lập đều thuộc nhóm thiếu máu giảm sản xuất do thiếu nguyên liệu:\n| Đặc điểm | Tình huống A | Tình huống B |\n|---|---|---|\n| Kích thước và màu sắc hồng cầu | Hồng cầu nhỏ, nhược sắc (MCV giảm) | Hồng cầu to (MCV tăng) |\n| Triệu chứng kèm theo | Mệt mỏi, móng dễ gãy, không có tê bì | Mệt mỏi, kèm tê bì và rối loạn cảm giác chi |\n| Tiền sử nổi bật | Mất máu rỉ rả đường tiêu hóa | Đã từng phẫu thuật cắt dạ dày |\nCâu 1. Xác định nguyên liệu thiếu hụt gợi ý ở Tình huống A và Tình huống B.\nCâu 2. Giải thích vì sao thiếu nguyên liệu ở A làm hồng cầu nhỏ nhược sắc, còn thiếu ở B làm hồng cầu to.\nCâu 3. Ở Tình huống B, nếu người đó chỉ được bổ sung sắt uống thì tình trạng thiếu máu và triệu chứng thần kinh có được giải quyết tận gốc không? Giải thích.",
+    "answer_key": "Câu 1. Tình huống A gợi ý thiếu sắt (mất máu tiêu hóa mạn, hồng cầu nhỏ nhược sắc). Tình huống B gợi ý thiếu vitamin B12 (hồng cầu to kèm tổn thương thần kinh, liên quan cắt dạ dày làm giảm yếu tố nội).\nCâu 2. Ở A, sắt là thành phần của nhân hem; thiếu sắt khiến tổng hợp hemoglobin giảm mạnh so với phân bào, tạo hồng cầu nhỏ và nhạt màu. Ở B, vitamin B12 cần cho tổng hợp acid nucleic (DNA); thiếu B12 làm chậm trưởng thành nhân trong khi bào tương vẫn tổng hợp Hb bình thường, tạo hồng cầu to bất thường.\nCâu 3. Không. Ở Tình huống B nguyên nhân là thiếu vitamin B12 (do giảm yếu tố nội sau cắt dạ dày), không phải thiếu sắt. Bổ sung sắt không khắc phục được rối loạn tổng hợp DNA hay thoái hóa myelin; hơn nữa, sắt dư thừa còn có nguy cơ lắng đọng gây hại nếu cơ thể không thiếu sắt.\nDễ nhầm – Nghĩ rằng mọi thuốc điều trị thiếu máu đều có thể dùng thay thế nhau.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 1–3, 5; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 1.2, 2.1, 2.2. Hai tình huống là giả lập."
+  },
+  {
+    "title": "S23-L03-010 · Phân biệt thiếu vitamin B12 và thiếu acid folic",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "So sánh"
+    ],
+    "case_content": "Hai tình huống giả lập đều ghi nhận thiếu máu hồng cầu to:\n- Mẫu 1: Kèm biểu hiện viêm dây thần kinh, tê bì chi; tiền sử cắt đoạn dạ dày.\n- Mẫu 2: Không có tổn thương thần kinh; chế độ ăn rất ít rau xanh kéo dài, uống nhiều rượu.\nCâu 1. Mỗi mẫu gợi ý thiếu hụt loại vitamin nào? Nêu hai dữ kiện quyết định cho từng mẫu.\nCâu 2. Giải thích cơ chế sinh hóa vì sao thiếu vitamin ở Mẫu 1 gây tổn thương thần kinh, còn thiếu vitamin ở Mẫu 2 đơn thuần thì không.\nCâu 3. Vì sao kho dự trữ ở gan làm tốc độ biểu hiện thiếu hụt của hai vitamin này khác nhau?",
+    "answer_key": "Câu 1. Mẫu 1 gợi ý thiếu vitamin B12 (có tổn thương thần kinh + tiền sử cắt dạ dày giảm yếu tố nội). Mẫu 2 gợi ý thiếu acid folic (không có tổn thương thần kinh + ít ăn rau xanh, dùng rượu).\nCâu 2. Cả hai đều tham gia tổng hợp acid nucleic nên đều gây thiếu máu hồng cầu to. Riêng vitamin B12 còn là coenzym của phản ứng chuyển Methylmalonyl-CoA thành Succinyl-CoA đi vào chu trình Krebs và giúp duy trì bao myelin của neuron. Khi thiếu B12, quá trình này bị gián đoạn gây tổn thương thần kinh; acid folic không đảm nhiệm phản ứng này.\nCâu 3. Theo sách Sinh lý máu, kho dự trữ vitamin B12 ở gan rất lớn (gấp khoảng 1.000 lần nhu cầu ngày) nên triệu chứng thiếu thường xuất hiện chậm. Ngược lại, kho dự trữ folat nhỏ hơn nhiều nên dễ thiếu hụt sớm khi cung cấp không đủ.\nDễ nhầm – Nghĩ rằng cứ thiếu máu hồng cầu to thì bổ sung đơn độc acid folic là đủ an toàn.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 3–4; sách/Bai-07-Sinh-ly-mau.md, dòng 158–164 (mục 3.5.2); LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 2.2–2.3. Hai mẫu là giả lập."
+  },
+  {
+    "title": "S23-L03-011 · Động học sắt và nguyên nhân giảm hấp thu sau cắt dạ dày",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Chuỗi nguyên nhân"
+    ],
+    "case_content": "Dựa vào sơ đồ động học của sắt trên slide LEC 3 (trang 2): thức ăn chứa Fe²⁺ hoặc Fe³⁺ → tác dụng của HCl → Fe²⁺ → niêm mạc ruột (gắn apoferritin thành ferritin dự trữ tạm hoặc vận chuyển vào máu dạng transferrin Fe³⁺) → tủy xương / mô / dự trữ / thải trừ.\nXét hai tình huống giả lập:\n- Tình huống X: Người sau cắt bỏ phần lớn dạ dày.\n- Tình huống Y: Người khỏe mạnh uống sắt dạng muối kèm một cốc trà đặc và viên thuốc kháng acid (antacid).\nCâu 1. Trong sơ đồ động học, mắt xích nào bị suy giảm trực tiếp ở Tình huống X?\nCâu 2. Ở Tình huống Y, hai yếu tố kèm theo làm ảnh hưởng đến hấp thu sắt theo cơ chế nào?\nCâu 3. Ngoài giảm hấp thu sắt, cắt dạ dày còn có thể ảnh hưởng đến hấp thu nguyên liệu tạo máu khác nào (nêu rõ tên chất trung gian bị thiếu)?",
+    "answer_key": "Câu 1. Mắt xích tiết acid HCl ở dạ dày bị giảm. Không đủ HCl làm giảm hiệu quả chuyển Fe³⁺ từ thức ăn về dạng Fe²⁺ dễ hấp thu tại niêm mạc ruột.\nCâu 2. Antacid làm trung hòa/giảm độ acid HCl dạ dày, còn trà đặc chứa tannat có thể tạo phức kết tủa không tan với sắt trong lòng ruột. Cả hai đều làm giảm lượng sắt tự do sẵn sàng hấp thu.\nCâu 3. Cắt dạ dày làm giảm tiết yếu tố nội (Intrinsic Factor), là chất bắt buộc giúp hấp thu vitamin B12 ở hồi tràng. Vì vậy người sau cắt dạ dày có nguy cơ thiếu cả sắt lẫn vitamin B12.\nDễ nhầm – Chỉ chú ý đến thiếu sắt sau cắt dạ dày mà bỏ sót yếu tố nội và vitamin B12.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 2–3; đối chiếu LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 57 (yếu tố tăng/ức chế hấp thu); sách/Bai-07-Sinh-ly-mau.md, dòng 160. Tình huống X, Y là giả lập."
+  },
+  {
+    "title": "S23-L03-012 · Nhận diện và xử trí cơ bản quá liều sắt ở trẻ em",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Một tình huống học tập giả lập mô tả trẻ nhỏ nuốt nhầm một lượng viên sắt của người lớn (ước tính 1,5 g sắt). Sau đó trẻ xuất hiện nôn, đau bụng, tiêu chảy rồi chuyển sang thở nhanh, tím tái, ngủ gà và tụt huyết áp (trụy tim mạch).\nCâu 1. So sánh liều ước tính 1,5 g với ngưỡng quá liều gây độc ở trẻ em được ghi trên slide LEC 3 trang 2.\nCâu 2. Nhóm triệu chứng trên cho thấy có tình trạng rối loạn thăng bằng acid-base nào (được nêu trực tiếp trên slide)?\nCâu 3. Nêu ba nhóm biện pháp nguyên tắc trong xử trí quá liều sắt cấp theo slide LEC 3 (không cần ghi liều kê đơn).",
+    "answer_key": "Câu 1. Theo slide LEC 3 trang 2, quá liều sắt thường gặp ở trẻ em với liều 1–2 g. Mức ước tính 1,5 g nằm ngay trong khoảng liều gây ngộ độc nặng.\nCâu 2. Nhiễm toan chuyển hóa (kèm biểu hiện xanh xao, tím tái, ngủ gà, thở nhanh và trụy tim mạch sau giai đoạn rối loạn tiêu hóa).\nCâu 3. Ba nhóm nguyên tắc theo slide trang 2 gồm: (1) điều trị tích cực (hồi sức) và điều trị triệu chứng; (2) loại trừ chất độc (gây nôn, rửa ruột); (3) thải sắt (bằng thuốc tạo phức chelat đặc hiệu theo giáo trình như deferoxamin).\nDễ nhầm – Nghĩ rằng sắt là 'thuốc bổ máu' nên uống nhầm quá liều không gây nguy hiểm cấp tính.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 2; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 2.1.4. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L03-013 · Nguyên nhân và điều kiện để erythropoietin phát huy hiệu quả",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Suy luận cơ chế"
+    ],
+    "case_content": "Bảng sau mô tả hai trường hợp giả lập có thiếu máu ở người lớn tuổi:\n| Chỉ số/Bối cảnh | Trường hợp 1 | Trường hợp 2 |\n|---|---|---|\n| Bệnh nền | Suy thận mạn | Thiếu sắt lâm sàng nặng, chức năng thận bình thường |\n| Sản xuất EPO nội sinh | Giảm | Tăng cao bù trừ |\n| Kho dự trữ sắt, B12, folat | Đủ | Thiếu sắt rõ (ferritin rất thấp) |\nCâu 1. Trong hai trường hợp trên, trường hợp nào có đích tác động phù hợp với erythropoietin tái tổ hợp (EPO)? Giải thích.\nCâu 2. Vì sao ở Trường hợp 2, việc dùng EPO mà không bổ sung sắt sẽ không giải quyết được nguyên nhân thiếu máu?\nCâu 3. Theo slide LEC 3, khi sử dụng EPO cho trẻ đẻ non thiếu máu cần lưu ý đặc biệt điều gì ở dạng chế phẩm?",
+    "answer_key": "Câu 1. Trường hợp 1 phù hợp với đích tác động của EPO. Trong suy thận mạn, thận mất khả năng tiết đủ EPO nội sinh (nguồn chính của EPO), trong khi tủy đã có đủ nguyên liệu (sắt, B12, folat) nên EPO ngoại sinh có thể kích thích tủy tạo hồng cầu hiệu quả.\nCâu 2. Ở Trường hợp 2, cơ thể đã tự tăng EPO bù trừ nhưng vấn đề nằm ở chỗ thiếu sắt (nguyên liệu tạo hem). Thêm EPO chỉ làm tăng kích thích lên tủy xương đang thiếu nguyên liệu nên không cải thiện được tổng hợp hemoglobin.\nCâu 3. Theo slide LEC 3 trang 4, khi dùng cho trẻ đẻ non thiếu máu phải chọn chế phẩm EPO không có chất bảo quản.\nDễ nhầm – Nghĩ rằng EPO luôn làm tăng hemoglobin bất kể kho dự trữ sắt, B12 và acid folic ra sao.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 4; sách/Bai-07-Sinh-ly-mau.md, dòng 144; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 3.1.1. Hai trường hợp là giả lập."
+  },
+  {
+    "title": "S23-L03-014 · Vì sao acid folic được chỉ định kèm trong thiếu máu tan máu",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Một tình huống giả lập mô tả người bị thiếu máu tan máu mạn tính (hồng cầu bị phá hủy sớm hơn bình thường, tủy xương tăng sinh hồng cầu liên tục để bù trừ). Kết quả sắt huyết thanh tăng, ferritin tăng cao.\nCâu 1. Theo nguyên tắc điều trị ở slide LEC 3 trang 5, hai trụ cột xử trí thiếu máu tan máu là gì?\nCâu 2. Giải thích cơ chế vì sao thiếu máu tan máu mạn lại dễ dẫn tới thiếu hụt acid folic.\nCâu 3. Vì sao không nên tự động bổ sung sắt cho trường hợp này?",
+    "answer_key": "Câu 1. Hai trụ cột theo slide LEC 3 trang 5 gồm: hạn chế/điều trị nguyên nhân gây tan máu, kết hợp bổ sung acid folic.\nCâu 2. Trong tan máu mạn, tủy xương phải tăng tốc phân chia và sản sinh hồng cầu mới liên tục để bù lại lượng hồng cầu bị vỡ. Quá trình phân chia nhanh này làm tăng mạnh nhu cầu tổng hợp acid nucleic (DNA), do đó tiêu thụ cạn kiệt nguồn dự trữ acid folic nhanh hơn.\nCâu 3. Hồng cầu bị vỡ giải phóng lại sắt vào trong cơ thể (tái chế, không mất ra ngoài). Hơn nữa, dữ kiện cho thấy sắt huyết thanh và ferritin đều đã tăng cao (nguy cơ quá tải sắt); bổ sung thêm sắt sẽ làm tăng ứ đọng sắt gây độc cho mô.\nDễ nhầm – Áp dụng máy móc 'cứ thiếu máu là bổ sung sắt'.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 3–5; đối chiếu thừa sắt ở LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 86–88. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L03-015 · Vai trò của vitamin B6 kết hợp sắt trong thiếu máu hồng cầu nhỏ",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Liên hệ kiến thức"
+    ],
+    "case_content": "Slide nguyên tắc điều trị thiếu máu (LEC 3, trang 5) ghi chú với thiếu máu giảm sản xuất hồng cầu nhỏ: dùng 'sắt kết hợp B6'.\nCâu 1. Kết nối kiến thức từ bài LEC 2 (sinh tổng hợp hem), vitamin B6 tham gia ở giai đoạn nào và giữ vai trò gì trong quá trình tạo hemoglobin?\nCâu 2. Trong nhóm chế phẩm sắt uống (slide trang 2), hợp chất nào phối hợp với acid ascorbic (vitamin C) và vai trò của vitamin C là gì?\nCâu 3. Vì sao cần kiểm tra tình trạng sắt và loại trừ nguyên nhân di truyền (như thalassemia) trước khi dùng sắt phối hợp vitamin B6?",
+    "answer_key": "Câu 1. Ở giai đoạn 1 của sinh tổng hợp hem (trong ty thể), dẫn xuất hoạt động của vitamin B6 (pyridoxal phosphate – PLP) là coenzym bắt buộc của enzym ALA synthase, xúc tác bước đầu tiên tạo δ-aminolevulinate (ALA). Do đó B6 hỗ trợ trực tiếp con đường tổng hợp hem.\nCâu 2. Chế phẩm sắt ascorbat (hoặc uống sắt kèm vitamin C). Vitamin C giúp tăng hấp thu sắt ở ruột bằng cách giữ/khử sắt về dạng Fe²⁺ dễ hấp thu.\nCâu 3. Không phải mọi thiếu máu hồng cầu nhỏ đều do thiếu sắt (ví dụ thalassemia là rối loạn tổng hợp globin kèm quá tải sắt). Nếu bổ sung sắt khi không thiếu sắt sẽ gây ứ đọng và tổn thương cơ quan.\nDễ nhầm – Đồng nhất 'thiếu máu hồng cầu nhỏ' với 'chắc chắn do thiếu sắt'.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 2 và 5; LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 27 và 57."
+  },
+  {
+    "title": "S23-L03-016 · Phân tích sáu nhóm nguyên nhân gây thiếu vitamin B12",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 3 trang 3 liệt kê sáu nguyên nhân gây thiếu vitamin B12: (a) cung cấp không đủ; (b) mất cân bằng cung – cầu; (c) giảm hấp thu ở ruột; (d) giảm yếu tố nội; (e) rối loạn chu kỳ gan – ruột, bệnh lý tụy; (f) thiếu transcobalamin di truyền.\nXét bốn bối cảnh giả lập:\n- 1: Người ăn chay trường nghiêm ngặt nhiều năm, không dùng thực phẩm nguồn động vật.\n- 2: Rối loạn tự miễn phá hủy tế bào viền dạ dày.\n- 3: Bệnh lý bẩm sinh làm thiếu protein vận chuyển B12 trong máu.\n- 4: Tổn thương hoặc cắt bỏ đoạn cuối hồi tràng.\nCâu 1. Nối mỗi bối cảnh 1–4 với đúng nhóm nguyên nhân (a)–(f) ở trên.\nCâu 2. Ở bối cảnh 2 và 4, nếu chỉ tăng lượng vitamin B12 thông thường trong thức ăn (qua đường tiêu hóa sinh lý bình thường) thì có dễ khắc phục không? Giải thích.\nCâu 3. Tại sao ở bối cảnh 1, biểu hiện thiếu vitamin B12 thường xuất hiện chậm sau nhiều năm?",
+    "answer_key": "Câu 1. Nối đúng: 1 → (a) cung cấp không đủ; 2 → (d) giảm yếu tố nội; 3 → (f) thiếu transcobalamin di truyền; 4 → (c) giảm hấp thu ở ruột.\nCâu 2. Khó khắc phục bằng chế độ ăn thông thường. Vì dù tăng lượng B12 trong thức ăn, cơ thể vẫn thiếu yếu tố nội (bối cảnh 2) hoặc mất vùng niêm mạc hấp thu ở đoạn cuối hồi tràng (bối cảnh 4), khiến phức hợp B12–yếu tố nội không thể hấp thu hiệu quả vào máu.\nCâu 3. Theo sách Sinh lý máu, lượng vitamin B12 dự trữ ở gan và các mô cao gấp khoảng 1.000 lần nhu cầu hằng ngày, nên phải mất một thời gian rất dài (nhiều năm) sau khi ngừng cung cấp mới cạn kho dự trữ và gây triệu chứng.\nDễ nhầm – Nghĩ rằng chỉ cần khuyên ăn nhiều thịt hơn là giải quyết được mọi nguyên nhân thiếu vitamin B12.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 3; sách/Bai-07-Sinh-ly-mau.md, dòng 160–162 (mục 3.5.2). Bốn bối cảnh là giả lập."
+  },
+  {
+    "title": "S23-L03-017 · Rủi ro che lấp triệu chứng khi dùng đơn độc acid folic",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Một tình huống giả lập mô tả người có thiếu máu hồng cầu to chưa rõ nguyên nhân. Do chưa làm xét nghiệm định lượng B12 và folat, một sinh viên đề xuất giả thuyết: 'Cứ dùng đơn độc acid folic trước, nếu huyết sắc tố tăng lên thì chứng tỏ chắc chắn bệnh nhân chỉ thiếu acid folic, không thiếu vitamin B12.'\nCâu 1. Nhận định trên có an toàn và chính xác về mặt cơ chế sinh hóa không? Giải thích.\nCâu 2. Nếu bệnh nhân thực chất đang thiếu vitamin B12, điều gì có thể xảy ra đối với hai nhóm biểu hiện (thiếu máu và tổn thương thần kinh) khi dùng acid folic đơn độc?\nCâu 3. Nêu dữ kiện xét nghiệm còn thiếu cần kiểm tra trước khi chọn một trong hai nhóm thuốc đơn độc.",
+    "answer_key": "Câu 1. Nhận định đó không chính xác và tiềm ẩn nguy hiểm. Việc cải thiện tạm thời chỉ số hồng cầu khi dùng acid folic không loại trừ được thiếu hụt vitamin B12 đi kèm.\nCâu 2. Acid folic có thể hỗ trợ một phần khâu tổng hợp acid nucleic nên có khả năng làm giảm hoặc che lấp biểu hiện thiếu máu hồng cầu to (cải thiện Hb/MCV). Tuy nhiên, acid folic không thay thế được vitamin B12 trong phản ứng Methylmalonyl-CoA → Succinyl-CoA để duy trì bao myelin thần kinh. Hậu quả là tổn thương thần kinh vẫn âm thầm tiến triển và có thể nặng hơn.\nCâu 3. Dữ kiện còn thiếu là xét nghiệm định lượng trực tiếp nồng độ vitamin B12 và acid folic trong huyết thanh (cùng đánh giá dấu hiệu tổn thương thần kinh và tiền sử bệnh dạ dày/hồi tràng).\nDễ nhầm – Dựa vào sự tăng Hb thoáng qua sau khi dùng acid folic để loại trừ thiếu vitamin B12.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 3–5; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 1.2 (bảng 2), 2.3 (bảng 4) và 4.1. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L03-018 · Đánh giá sự không phù hợp khi dùng sắt ở hai bối cảnh đối lập",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Hai mẫu xét nghiệm giả lập đều có thiếu máu hồng cầu nhỏ (MCV < 80 fL):\n| Chỉ số | Mẫu X | Mẫu Y |\n|---|---|---|\n| Hb | Giảm | Giảm |\n| MCV | Giảm | Giảm |\n| Sắt huyết thanh | Giảm | Tăng |\n| Ferritin | Giảm sâu (< 12 µg/L) | Tăng rất cao (> 1.000 µg/L) |\n| Hồng cầu lưới | Thấp | Tăng |\nCâu 1. So sánh hai giả thuyết nguyên nhân phù hợp với Mẫu X và Mẫu Y.\nCâu 2. Giải thích lý do vì sao bổ sung sắt lại là lựa chọn không phù hợp (thậm chí gây hại) ở Mẫu Y.\nCâu 3. Dựa vào bài LEC 3 và LEC 2, hãy nêu thêm một ví dụ bệnh lý hồng cầu nhỏ khác (khác thiếu sắt và khác tan máu) cũng cần thận trọng với sắt, và dữ kiện nào giúp nhận diện nó.",
+    "answer_key": "Câu 1. Mẫu X gợi ý thiếu máu thiếu sắt lâm sàng (thiếu sắt dự trữ ferritin thấp, sắt HT thấp, tủy không tăng hồng cầu lưới). Mẫu Y gợi ý thiếu máu tan máu mạn hồng cầu nhỏ (ví dụ thalassemia) kèm quá tải sắt (sắt HT và ferritin đều rất cao, hồng cầu lưới tăng).\nCâu 2. Ở Mẫu Y, cơ thể không thiếu sắt mà đã thừa sắt nặng (> 1.000 µg/L). Theo LEC 2, sắt dư thừa xúc tác phản ứng tạo gốc tự do hydroxyl gây tổn thương gan, tim, tụy và các cơ quan khác. Đích phù hợp là giải quyết nguyên nhân, xem xét acid folic hỗ trợ tăng sinh tủy và thải sắt (khi có chỉ định), không bổ sung sắt.\nCâu 3. Ví dụ là thiếu máu do viêm mạn/rối loạn phân bố sắt (ACD). Trong đó sắt huyết thanh giảm nhưng ferritin tăng hoặc bình thường do hepcidin tăng giữ sắt trong đại thực bào (dữ kiện phân biệt chính là ferritin và transferrin không theo hướng cạn dự trữ như thiếu sắt).\nDễ nhầm – Nhìn thấy MCV thấp là tự động suy ra thiếu sắt mà không kiểm tra ferritin và sắt huyết thanh.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 1, 4–5; LEC 2. Chuyển hóa Sắt và Hemoglobin.pdf, trang 42, 69, 88; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, bảng 2 và câu 6. Hai mẫu X, Y là giả lập."
+  },
+  {
+    "title": "S23-L03-019 · Cân nhắc chống chỉ định và điều kiện dùng vitamin B12",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Xét ba hồ sơ giả lập có đề nghị dùng vitamin B12:\n- Hồ sơ 1: Người mắc khối u ác tính đang tiến triển, chưa rõ tình trạng B12.\n- Hồ sơ 2: Người thiếu máu hồng cầu to do mất yếu tố nội dạ dày, không có bệnh ác tính.\n- Hồ sơ 3: Người có nghi ngờ phơi nhiễm cyanid cấp tính.\nCâu 1. Đánh giá tính phù hợp về mặt dược lý cơ sở của việc dùng vitamin B12 ở từng hồ sơ 1, 2 và 3 theo bài LEC 3.\nCâu 2. Ở Hồ sơ 1, giải thích cơ chế sinh học khiến slide LEC 3 nêu chống chỉ định với khối u ác tính.\nCâu 3. Ở Hồ sơ 3, cần lưu ý dùng đúng dạng chế phẩm nào trong hai dạng cyanocobalamin và hydroxocobalamin? Giải thích ngắn gọn.",
+    "answer_key": "Câu 1. Hồ sơ 1: chống chỉ định theo slide LEC 3 trang 3 (không dùng vitamin B12 cho khối u ác tính). Hồ sơ 2: có chỉ định phù hợp (nhưng vì mất yếu tố nội nên hấp thu đường uống kém hiệu quả). Hồ sơ 3: có chỉ định giải độc đặc hiệu với dạng hydroxocobalamin.\nCâu 2. Vitamin B12 tham gia trực tiếp tổng hợp acid nucleic (DNA) giúp tế bào phân chia. Ở khối u ác tính, nguy cơ là thúc đẩy tăng sinh của các tế bào ác tính.\nCâu 3. Phải dùng hydroxocobalamin, không dùng cyanocobalamin. Hydroxocobalamin có khả năng gắn ion cyanid tạo thành phức hợp cyanocobalamin không độc để thải ra ngoài qua nước tiểu.\nDễ nhầm – Nhầm lẫn tên hai chế phẩm cyanocobalamin và hydroxocobalamin trong tình huống giải độc cyanid.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 3; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 2.2.3. Ba hồ sơ là giả lập."
+  },
+  {
+    "title": "S23-L03-020 · Dự đoán kết quả khi thay đổi biến số ở thiếu máu do hóa trị",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC03",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Một tình huống giả lập khảo sát giảm sản xuất máu sau đợt hóa trị liệu ung thư. Có ba thuốc được nhắc tới trong slide LEC 3: erythropoietin (EPO), filgrastim (G-CSF) và molgramostim (GM-CSF).\nGiả sử chỉ thay đổi một điều kiện trong mỗi câu hỏi dưới đây:\n- Điều kiện 1: Chỉ có bạch cầu hạt trung tính giảm rất sâu, hồng cầu và EPO bình thường.\n- Điều kiện 2: Chỉ có thiếu máu kéo dài do giảm sản xuất hồng cầu liên quan hóa trị, các dòng bạch cầu bình thường, kho sắt/B12/folat đủ.\n- Điều kiện 3: Cần phục hồi đồng thời bạch cầu trung tính, bạch cầu mono và bạch cầu ưa acid.\nCâu 1. Thuốc nào trong ba thuốc trên tương ứng hợp lý nhất với từng điều kiện 1, 2 và 3? Giải thích theo đích tác động.\nCâu 2. So với hai thuốc còn lại, EPO không trực tiếp cải thiện dòng tế bào nào ở Điều kiện 1?\nCâu 3. Nêu ít nhất hai điều kiện còn thiếu cần kiểm tra trước khi kỳ vọng EPO đạt đáp ứng ở Điều kiện 2.",
+    "answer_key": "Câu 1. Điều kiện 1: filgrastim (G-CSF tái tổ hợp), tác động chuyên biệt lên dòng bạch cầu hạt trung tính. Điều kiện 2: erythropoietin (EPO tái tổ hợp), tác động lên tiền thân dòng hồng cầu để kích thích nhân lên, trưởng thành và giải phóng hồng cầu. Điều kiện 3: molgramostim (GM-CSF tái tổ hợp), có phạm vi tác động rộng hơn trên bạch cầu trung tính, mono và ưa acid.\nCâu 2. EPO không trực tiếp kích thích dòng bạch cầu hạt trung tính (đích chính của EPO là dòng hồng cầu).\nCâu 3. Cần kiểm tra: (1) mức độ EPO nội sinh (EPO chỉ hiệu quả rõ khi thiếu/giảm đáp ứng EPO); (2) khả năng đáp ứng của tủy xương (tủy không bị phá hủy hoàn toàn); (3) tình trạng viêm/mất máu kèm theo và duy trì đủ dự trữ sắt, vitamin B12, acid folic trong suốt quá trình tăng sinh hồng cầu.\nDễ nhầm – Cho rằng mọi yếu tố kích thích tạo máu tái tổ hợp đều tác động giống hệt nhau lên cả ba dòng máu.\nNguồn cho câu 1–3 – Lec 3. Thuốc điều trị thiếu máu.pdf, trang 4–5; LEC3_Handout_Thuoc_Dieu_Tri_Thieu_Mau.docx, mục 3.1–3.2 (bảng 5). Tình huống là giả lập."
+  }
+]

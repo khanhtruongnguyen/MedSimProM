@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L07-001 · Ba nhóm yêu cầu trước khi lấy máu xét nghiệm",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Phân loại"
+    ],
+    "case_content": "Trước khi lấy máu cho một người bệnh nội trú, điều dưỡng nhận thấy phiếu chỉ định thiếu thông tin về thuốc đang dùng, chưa kiểm tra hạn dùng ống nghiệm và chỉ đối chiếu mỗi số giường (không hỏi tên, tuổi).\nCâu 1. Nêu ba nhóm yêu cầu bắt buộc trước khi lấy máu theo slide LEC 7 trang 2.\nCâu 2. Chỉ ra những sai sót cụ thể trong tình huống trên.\nCâu 3. Kể tên hai thông tin lâm sàng điển hình cần khai thác trước khi lấy máu theo slide trang 2.",
+    "answer_key": "Câu 1. Ba nhóm yêu cầu theo slide LEC 7 trang 2: (1) kiểm tra, đối chiếu thông tin hành chính (tên, tuổi, giới, số giường, phòng, yêu cầu xét nghiệm...); (2) kiểm tra dụng cụ (ống nghiệm, bơm tiêm, kim tiêm về hạn dùng, sự nguyên vẹn, loại ống...); (3) khai thác thông tin lâm sàng ảnh hưởng tới kết quả.\nCâu 2. Ba sai sót: chỉ nhìn số giường mà không đối chiếu tên/tuổi/giới (dễ nhầm người khi đổi giường); không kiểm tra hạn dùng và độ nguyên vẹn của ống nghiệm; bỏ qua việc khai thác thông tin thuốc/bữa ăn.\nCâu 3. Slide nêu rõ hai ví dụ: lấy máu sau ăn không và có đang sử dụng thuốc chống đông không.\nDễ nhầm – Nghĩ số giường và số phòng là đủ để xác nhận đúng danh tính người bệnh.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 2; LEC7_Handout_Bao_quan_benh_pham.docx, mục 01."
+  },
+  {
+    "title": "S23-L07-002 · Phân biệt ba dạng bệnh phẩm: máu toàn phần, huyết tương và huyết thanh",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng mô tả ba dạng bệnh phẩm huyết học thường gặp (ký hiệu 1, 2, 3):\n| Dạng mẫu | Đặc điểm thành phần | Ví dụ xét nghiệm |\n|---|---|---|\n| 1 | Tế bào máu vẫn nằm trong phần dịch (có chất chống đông khi đếm tế bào) | Tổng phân tích tế bào máu, điện di hemoglobin |\n| 2 | Phần dịch tách từ máu đã chống đông, còn fibrinogen và nhiều yếu tố đông máu | PT, aPTT, fibrinogen |\n| 3 | Phần dịch sau khi máu đã đông, phần lớn fibrinogen đã thành fibrin | Điện di protein huyết thanh, một số xét nghiệm kháng thể |\nCâu 1. Gọi tên đúng ba dạng mẫu 1, 2 và 3.\nCâu 2. Nêu điểm khác nhau cốt lõi về fibrinogen giữa dạng mẫu 2 và dạng mẫu 3.\nCâu 3. Giải thích vì sao không thể dùng mẫu 3 để làm xét nghiệm PT hay aPTT.",
+    "answer_key": "Câu 1. 1: máu toàn phần; 2: huyết tương; 3: huyết thanh.\nCâu 2. Huyết tương (mẫu 2) còn fibrinogen và các yếu tố đông máu bị tiêu thụ (như II, V, VIII, XIII). Huyết thanh (mẫu 3) thu sau khi máu đông nên phần lớn fibrinogen đã chuyển thành fibrin và các yếu tố bị tiêu thụ đã mất.\nCâu 3. PT và aPTT đo khả năng đông máu huyết tương; nếu dùng huyết thanh đã đông sẵn (mất fibrinogen và một số yếu tố) thì không thể tái lập phản ứng đông máu bình thường.\nDễ nhầm – Gọi nhầm huyết tương và huyết thanh là cùng một loại dịch tách ra từ máu.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 11, 15–16, 26; LEC7_Handout_Bao_quan_benh_pham.docx, mục 01 (bảng phân biệt)."
+  },
+  {
+    "title": "S23-L07-003 · Thứ tự lấy ống máu và số lần đảo trộn theo slide LEC 7",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Sắp thứ tự"
+    ],
+    "case_content": "Trong một lần lấy máu tĩnh mạch, cần điền bốn loại ống: ống EDTA, ống Natri citrat, ống tách huyết thanh, ống Heparin (giả sử có kèm thêm chai cấy máu nếu cần).\nCâu 1. Sắp xếp năm loại (chai cấy máu và bốn ống trên) theo đúng thứ tự lấy mẫu từ 1 đến 5 trên slide LEC 7 trang 6.\nCâu 2. Ghi số lần lắc/đảo trộn nhẹ được quy định trên hình slide trang 6 cho từng ống: citrat, tách huyết thanh, heparin, EDTA.\nCâu 3. Vì sao phải đảo nhẹ nhàng mà không được lắc mạnh ống máu?",
+    "answer_key": "Câu 1. Thứ tự trên slide LEC 7 trang 6: (1) chai cấy máu (vi khuẩn) → (2) ống citrat → (3) ống tách huyết thanh → (4) ống heparin → (5) ống EDTA (và thứ 6 là ống natri fluorid hoặc kali oxalat cho glucose).\nCâu 2. Số lần đảo trộn theo slide 6: chai cấy máu 8–10 lần; ống citrat 3–4 lần; ống tách huyết thanh 5 lần; ống heparin 8–10 lần; ống EDTA 8–10 lần.\nCâu 3. Đảo nhẹ để phụ gia phân bố đều trong máu, tránh lắc mạnh gây vỡ hồng cầu (tan máu) làm sai lệch kết quả xét nghiệm.\nDễ nhầm – Lấy ống EDTA trước ống citrat hoặc ống sinh hóa làm nhiễm chéo kali/EDTA.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 6 (bảng màu nắp và số lần lắc trộn); LEC7_Handout_Bao_quan_benh_pham.docx, mục 02."
+  },
+  {
+    "title": "S23-L07-004 · Yêu cầu bảo quản mẫu máu ngoại vi làm xét nghiệm tế bào",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Đọc số liệu"
+    ],
+    "case_content": "Phiếu yêu cầu xét nghiệm tổng phân tích tế bào máu ngoại vi và huyết đồ được ghi kèm thông tin mẫu giả lập: ống chống đông EDTA K2, nhiệt độ bảo quản 18 °C, dự kiến chuyển đến phòng xét nghiệm sau 6 giờ.\nCâu 1. Phân biệt phạm vi đánh giá giữa tổng phân tích tế bào máu ngoại vi và huyết đồ theo slide LEC 7 trang 11.\nCâu 2. Đối chiếu chất chống đông, nhiệt độ và thời gian vận chuyển của mẫu trên với yêu cầu trên slide trang 11.\nCâu 3. Nêu hai vị trí lấy máu mao mạch thường dùng (slide trang 3) khi không lấy máu tĩnh mạch.",
+    "answer_key": "Câu 1. Tổng phân tích tế bào máu ngoại vi đánh giá *số lượng* hồng cầu, bạch cầu và tiểu cầu. Huyết đồ đánh giá cả *số lượng lẫn hình thái* của hồng cầu, bạch cầu và tiểu cầu ở máu ngoại vi.\nCâu 2. Đạt yêu cầu theo slide LEC 7 trang 11: chất chống đông EDTA (K2 hoặc K3); nhiệt độ 18 °C nằm trong khoảng 2–26 °C; thời gian 6 giờ nằm trong giới hạn 24 giờ. (Lưu ý thêm từ handout: nếu cần làm huyết đồ xem hình thái thì nên kéo lam sớm.)\nCâu 3. Đầu ngón tay và gót chân (ở trẻ sơ sinh).\nDễ nhầm – Nghĩ rằng huyết đồ và tổng phân tích tế bào máu hoàn toàn giống nhau.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 3 và 11; LEC7_Handout_Bao_quan_benh_pham.docx, mục 03. Thông tin mẫu là giả lập."
+  },
+  {
+    "title": "S23-L07-005 · Phân biệt bệnh phẩm tủy đồ và sinh thiết tủy xương",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Phân biệt"
+    ],
+    "case_content": "Slide LEC 7 trang 13 trình bày hai loại xét nghiệm tế bào tủy xương: tủy đồ và sinh thiết tủy xương.\nCâu 1. So sánh thông tin khảo sát chính thu được từ tủy đồ và sinh thiết tủy xương.\nCâu 2. Nêu chất chống đông/cách xử lý, thể tích và điều kiện nhiệt độ–thời gian vận chuyển của từng loại theo slide trang 13.\nCâu 3. Trong trường hợp nghi xơ hóa tủy hoặc hút được rất ít dịch tủy, loại mẫu nào giúp bổ sung cấu trúc mô bệnh học?",
+    "answer_key": "Câu 1. Tủy đồ phân tích số lượng và hình thái các tế bào dịch tủy để thăm dò chức năng tạo máu. Sinh thiết tủy xương khảo sát cấu trúc mô bệnh học, số lượng, hình thái và thành phần các dòng tế bào trong mô tủy.\nCâu 2. Tủy đồ: dịch tủy chống đông EDTA K2 hoặc K3, thể tích 1–2 mL, bảo quản và vận chuyển 2–26 °C trong 24 giờ. Sinh thiết tủy xương: mảnh sinh thiết được cố định rồi chuyển đúc parafin; bảo quản và vận chuyển lốc sinh thiết ở 2–26 °C.\nCâu 3. Sinh thiết tủy xương (lõi mô giữ nguyên cấu trúc) bổ sung cho mẫu dịch tủy khi hút khó hoặc nghi xơ tủy.\nDễ nhầm – Cho rằng dịch tủy đồ đã đánh giá được đầy đủ cấu trúc mô học của tủy xương.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 13; LEC7_Handout_Bao_quan_benh_pham.docx, mục 03."
+  },
+  {
+    "title": "S23-L07-006 · Yêu cầu ống citrat cho xét nghiệm đông máu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Đọc số liệu"
+    ],
+    "case_content": "Thông số bảo quản, vận chuyển mẫu xét nghiệm đông máu trích từ slide LEC 7 trang 16:\n- Chất chống đông: Natri citrat 3,2% hoặc 3,8%.\n- Thể tích máu: 2 mL (±10%).\n- Máu toàn phần: 15–25 °C, gửi trong vòng 2 giờ.\n- Huyết tương đã tách: ≤ −20 °C, trong 15 ngày.\nCâu 1. Tính khoảng thể tích chấp nhận được (từ cận dưới đến cận trên, đơn vị mL) của ống 2 mL (±10%).\nCâu 2. So sánh nhiệt độ và thời gian bảo quản giữa dạng máu toàn phần và dạng huyết tương đã tách.\nCâu 3. Kể tên ba xét nghiệm thăm dò tiêu sợi huyết được liệt kê trên slide LEC 7 trang 15.",
+    "answer_key": "Câu 1. 10% của 2 mL = 2 × 0,10 = 0,2 mL. Vậy khoảng thể tích chấp nhận được là 2 − 0,2 = 1,8 mL đến 2 + 0,2 = 2,2 mL.\nCâu 2. Máu toàn phần: giữ ở 15–25 °C, gửi trong vòng 2 giờ. Huyết tương đã tách: giữ ở ≤ −20 °C, thời hạn 15 ngày theo slide.\nCâu 3. Nghiệm pháp Von-Kaulla (thời gian tiêu cục máu đông, < 1 giờ gợi ý tiêu sợi huyết), nghiệm pháp rượu (đánh giá chất trung gian thoái hóa fibrinogen và fibrin) và D-dimer (định lượng chất thoái giáng của fibrin).\nDễ nhầm – Cấp đông trực tiếp ống máu toàn phần chưa tách huyết tương ở −20 °C để giữ xét nghiệm đông máu.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 15–16."
+  },
+  {
+    "title": "S23-L07-007 · Đọc phiếu kết quả đông máu mẫu của giảng viên",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng số liệu chép nguyên từ hình phiếu đông máu trên slide LEC 7 trang 17:\n| Xét nghiệm | Kết quả | Khoảng tham chiếu, đơn vị |\n|---|---|---|\n| Fibrinogen | 3,94 | 2,0–4,0 g/L |\n| PT (s) | 13,0 | giây (PT chứng: 12,7 giây) |\n| PT % | 96 | 70–140% |\n| INR | 1,03 | 0,85–1,25 |\n| APTT (s) | 33,4 | giây |\n| APTTr (bệnh/chứng) | 1,00 | 0,80–1,20 |\n| TT (s) | 15,8 | giây |\n| TTr (bệnh/chứng) | 0,96 | 0,85–1,25 |\nCâu 1. Tính tỷ số PT bệnh/chứng (làm tròn 2 chữ số thập phân) và so sánh với INR ghi trên phiếu.\nCâu 2. Nhận xét từng chỉ số Fibrinogen, PT%, INR, APTTr và TTr có nằm trong khoảng tham chiếu ghi trên phiếu hay không.\nCâu 3. Nếu cần lưu ý một chỉ số nằm sát giới hạn trên dù vẫn bình thường, đó là chỉ số nào?",
+    "answer_key": "Câu 1. Tỷ số PT bệnh/chứng = 13,0 / 12,7 ≈ 1,02 (khác rất nhẹ so với INR = 1,03 vì INR còn tính đến độ nhạy của thuốc thử).\nCâu 2. Tất cả các chỉ số có khoảng tham chiếu đều nằm trong giới hạn bình thường: Fibrinogen 3,94 g/L (2,0–4,0); PT% 96% (70–140%); INR 1,03 (0,85–1,25); APTTr 1,00 (0,80–1,20); TTr 0,96 (0,85–1,25).\nCâu 3. Fibrinogen = 3,94 g/L nằm rất sát giới hạn trên (4,0 g/L), chỉ thấp hơn 0,06 g/L.\nDễ nhầm – Nhầm lẫn giữa tỷ số PT đơn thuần (bệnh/chứng) với INR (chuẩn hóa quốc tế phụ thuộc thuốc thử).\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 17 (ảnh phiếu đông máu gốc); LEC7_Handout_Bao_quan_benh_pham.docx, mục 05."
+  },
+  {
+    "title": "S23-L07-008 · Nhận diện loại ống cho sinh hóa, nhóm máu và hai loại điện di",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Phân loại"
+    ],
+    "case_content": "Một sinh viên nhận bốn chỉ định xét nghiệm riêng biệt:\n1. Định lượng sắt huyết thanh, ferritin, vitamin B12, acid folic.\n2. Định nhóm máu ABO, Rh và tìm kháng thể bất thường.\n3. Điện di huyết sắc tố (hemoglobin).\n4. Điện di protein huyết thanh.\nCâu 1. Ghi loại ống/bệnh phẩm yêu cầu theo slide LEC 7 (trang 18, 20, 23, 26) cho từng chỉ định 1–4.\nCâu 2. Ghi nhiệt độ và thời gian bảo quản/vận chuyển theo slide cho nhóm 1 (sinh hóa) và nhóm 2 (nhóm máu).\nCâu 3. Phân biệt ngắn gọn đối tượng nằm ở phần tế bào hay phần dịch trong hai loại điện di (3 và 4).",
+    "answer_key": "Câu 1. (1) Sinh hóa: ống Lithium Heparin, thể tích 2–3 mL. (2) Nhóm máu: 1 mẫu EDTA K2/K3 và 1 mẫu không chống đông. (3) Điện di Hb: ống EDTA K2/K3, thể tích 1,5–2 mL. (4) Điện di protein huyết thanh: ống không chống đông (Serum HTM), thể tích 1,5–2 mL.\nCâu 2. Nhóm 1 (sinh hóa, slide 18): 2–8 °C, vận chuyển trong 48 giờ. Nhóm 2 (nhóm máu, slide 20): ≤ 25 °C trong 24 giờ hoặc 2–8 °C trong 48 giờ.\nCâu 3. Điện di huyết sắc tố phân tích các loại hemoglobin nằm bên trong hồng cầu (phải giữ hồng cầu). Điện di protein huyết thanh phân tích các nhóm protein trong phần dịch sau đông (albumin, globulin — không còn fibrinogen).\nDễ nhầm – Gửi cùng một ống huyết thanh không chống đông cho cả điện di protein lẫn điện di hemoglobin.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 18, 20, 23, 26."
+  },
+  {
+    "title": "S23-L07-009 · Phát hiện sai sót trên phiếu mẫu ống citrat lấy thiếu máu",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Phân tích sai số"
+    ],
+    "case_content": "Phòng xét nghiệm nhận một ống Natri citrat 3,2% loại 2 mL để đo PT và aPTT. Phiếu ghi: 'Đã lấy được 1,0 mL máu vì ven khó, bảo quản ở nhiệt độ 20 °C, gửi sau 1 giờ.' Kết quả trả về ghi nhận cả PT và aPTT đều kéo dài nhẹ.\nCâu 1. Chỉ ra thông số nào đạt và thông số nào sai sót trên phiếu mẫu (so với yêu cầu 2 mL ±10%, 15–25 °C, gửi trong 2 giờ).\nCâu 2. Giải thích cơ chế sinh hóa vì sao ống citrat lấy thiếu máu (tỷ lệ chuẩn là 9 phần máu : 1 phần citrat) lại làm PT và aPTT có thể kéo dài giả.\nCâu 3. Phòng xét nghiệm có nên trả ngay kết quả này để bác sĩ kết luận bệnh nhân thiếu yếu tố đông máu hay không? Cần làm gì?",
+    "answer_key": "Câu 1. Đạt: nhiệt độ 20 °C (trong 15–25 °C) và thời gian gửi 1 giờ (≤ 2 giờ). Sai sót: thể tích máu chỉ đạt 1,0 mL (50%), thấp hơn rất nhiều so với giới hạn dưới chấp nhận là 1,8 mL (2 mL − 10%).\nCâu 2. Khi lấy thiếu máu, lượng dung dịch natri citrat có sẵn trong ống trở nên dư tương đối so với huyết tương. Lúc xét nghiệm bổ sung Ca²⁺ chuẩn để khởi động phản ứng đông máu, citrat dư giữ lại nhiều Ca²⁺ hơn dự kiến nên làm chậm phản ứng → PT và aPTT kéo dài giả.\nCâu 3. Không nên kết luận bệnh lý từ mẫu không đạt chất lượng. Cần từ chối mẫu/đề nghị lấy lại mẫu mới đúng thể tích vạch định mức (9 phần máu : 1 phần citrat) rồi mới diễn giải kết quả.\nDễ nhầm – Nhìn nhiệt độ và thời gian gửi đều đúng rồi bỏ qua lỗi thể tích máu trong ống citrat.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 16; LEC7_Handout_Bao_quan_benh_pham.docx, mục 05. Tình huống phiếu mẫu là giả lập."
+  },
+  {
+    "title": "S23-L07-010 · Hậu quả của việc lấy sai thứ tự ống (EDTA trước sinh hóa)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Phân tích sai số"
+    ],
+    "case_content": "Một tình huống giả lập khi lấy máu liên tiếp nhiều ống: điều dưỡng lấy ống EDTA K2 trước, rồi chuyển sang lấy ống sinh hóa (Heparin) đo kali và calci máu. Kết quả sinh hóa bất ngờ trả về: kali máu tăng rất cao, calci máu giảm sâu, trong khi người bệnh không có triệu chứng tương xứng.\nCâu 1. Đối chiếu thứ tự lấy mẫu trên slide LEC 7 trang 6, điều dưỡng đã sai ở bước nào?\nCâu 2. Giải thích cơ chế hóa học vì sao lẫn một lượng rất nhỏ phụ gia EDTA K2 từ ống trước lại gây kali tăng giả và calci giảm giả.\nCâu 3. Để hạn chế rủi ro này, ngoài việc nhớ màu nắp ống, nhân viên y tế cần kiểm tra gì trên ống?",
+    "answer_key": "Câu 1. Đã đảo ngược thứ tự: theo slide LEC 7 trang 6, ống heparin (thứ tự 4) phải lấy TRƯỚC ống EDTA (thứ tự 5).\nCâu 2. EDTA K2 là muối kali tạo phức càng cua (chelat) rất mạnh với ion Ca²⁺. Khi lẫn sang ống sau, thành phần kali (K⁺) trong EDTA làm đo kali tăng giả, còn gốc EDTA gắn chặt ion Ca²⁺ tự do làm đo calci giảm giả.\nCâu 3. Cần đọc trực tiếp nhãn chất phụ gia/chống đông ghi trên thân ống thay vì chỉ dựa vào màu nắp (vì màu nắp có thể khác nhau tùy nhà sản xuất).\nDễ nhầm – Cho rằng thứ tự các ống chỉ là quy ước hành chính, không ảnh hưởng tới kết quả hóa sinh.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 6; LEC7_Handout_Bao_quan_benh_pham.docx, mục 02. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L07-011 · Đọc kết quả định nhóm ABO trên tấm nhựa và cột gel card",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Đọc hình ảnh bằng lời"
+    ],
+    "case_content": "Dựa vào hình minh họa định nhóm máu ở slide LEC 7 trang 21–22 (định nhóm xuôi trên phiến và gel card):\n- Mẫu X trên phiến: Anti-A có đám ngưng kết rõ (+), Anti-B đồng nhất không ngưng kết (−), Anti-A,B có đám ngưng kết rõ (+).\n- Mẫu Y trên gel card (cột A, B, AB, D, ctl, DAT): A = 4+, B = −, AB = 4+, D = 4+, ctl = −, DAT = −.\n(Chú thích: ctl là chứng âm; DAT là nghiệm pháp Coombs trực tiếp.)\nCâu 1. Kết luận sơ bộ nhóm máu ABO của Mẫu X (và lưu ý cần làm thêm phương pháp nào để xác nhận chắc chắn).\nCâu 2. Đọc đầy đủ ý nghĩa từng cột của Mẫu Y trên gel card (nhóm ABO, RhD, độ tin cậy chứng âm, và Coombs trực tiếp).\nCâu 3. Nếu cột chứng âm (ctl) lại dương tính thì kết quả định nhóm có được chấp nhận ngay không?",
+    "answer_key": "Câu 1. Mẫu X gợi ý nhóm máu A (có ngưng kết với Anti-A và Anti-A,B, không ngưng kết với Anti-B). Cần làm song song định nhóm ngược (phương pháp hồng cầu mẫu Simonin) để xác nhận chính xác.\nCâu 2. Mẫu Y: A = 4+ và AB = 4+, B = − → có kháng nguyên A, không có B (gợi ý nhóm A); D = 4+ → Rh(D) dương tính; ctl = − → chứng âm hợp lệ, phản ứng không bị nhiễu tự ngưng kết; DAT = − → chưa phát hiện kháng thể/bổ thể gắn sẵn trên hồng cầu người bệnh.\nCâu 3. Không được chấp nhận ngay vì chứng âm dương tính báo hiệu có yếu tố gây nhiễu/tự ngưng kết, cần kiểm tra và xử lý trước khi kết luận nhóm máu.\nDễ nhầm – Nhầm cột thứ ba (Anti-A,B) ở slide 21 là Anti-D.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 21–22 (mô tả hình gel card gốc); LEC7_Handout_Bao_quan_benh_pham.docx, mục 06 (hình 4). Mẫu X là trích từ dòng A slide 21."
+  },
+  {
+    "title": "S23-L07-012 · Phân biệt hai loại heparin dùng trong sinh hóa và nhiễm sắc thể đồ",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "So sánh"
+    ],
+    "case_content": "Khi rà soát các xét nghiệm sử dụng ống chống đông heparin trong bài LEC 7, sinh viên nhận thấy có hai loại muối heparin khác nhau được ghi ở hai mục:\n- Mục 3.3 (sinh hóa huyết học, trang 18): Lithium Heparin.\n- Mục 3.6 (công thức nhiễm sắc thể, trang 27): Sodium Heparin.\nCâu 1. Liệt kê các xét nghiệm cụ thể thuộc hai mục 3.3 và 3.6 (kể cả xét nghiệm tìm đột biến gen) cùng loại ống đúng theo slide.\nCâu 2. Trong nhóm xét nghiệm sinh hóa trang 18, nếu đo hoạt tính enzym G6PD thì có thể tách bỏ hết hồng cầu và chỉ gửi huyết tương không? Giải thích (dựa vào handout).\nCâu 3. Một sinh viên gộp chung 'mọi ống heparin đều giống nhau và dùng thay thế nhau cho di truyền lẫn sinh hóa'. Nhận xét đúng hay sai?",
+    "answer_key": "Câu 1. Mục 3.3 (sinh hóa huyết học): định lượng G6PD, sắt huyết thanh, ferritin, transferrin, vitamin B12, acid folic, IgA/IgG/IgM/IgE — dùng Lithium Heparin (2–3 mL). Mục 3.6 (di truyền huyết học): công thức nhiễm sắc thể dùng Sodium Heparin (2 mL ±10%); tìm đột biến gen dùng EDTA (1,5–2 mL).\nCâu 2. Không. G6PD là enzym nằm bên trong hồng cầu, nên đo hoạt tính G6PD cần có hồng cầu (máu toàn phần). Nếu chỉ gửi huyết tương đã tách sẽ mất đối tượng cần đo.\nCâu 3. Sai. Phải chọn đúng loại muối heparin và đúng loại mẫu theo từng xét nghiệm (ví dụ lithium heparin cho sinh hóa tránh nhiễu natri, sodium heparin cho nuôi cấy tế bào làm công thức NST, EDTA cho đột biến gen).\nDễ nhầm – Nghĩ rằng chỉ cần là ống 'heparin' thì dùng chung cho mọi xét nghiệm sinh hóa và di truyền.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 18 và 27; LEC7_Handout_Bao_quan_benh_pham.docx, mục 06 và 09."
+  },
+  {
+    "title": "S23-L07-013 · Phân biệt Coombs trực tiếp (DAT) và Coombs gián tiếp (IAT)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "So sánh"
+    ],
+    "case_content": "Bảng sau tóm tắt hai ứng dụng giả lập cần dùng nghiệm pháp Coombs (nhắc tới ở slide LEC 7 trang 20):\n- Mục tiêu A: Phát hiện kháng thể hoặc bổ thể đã bám sẵn lên hồng cầu của người bệnh ngay trong cơ thể.\n- Mục tiêu B: Phát hiện kháng thể tự do lưu hành trong huyết thanh/huyết tương (phục vụ sàng lọc kháng thể bất thường trước truyền máu).\nCâu 1. Gọi tên đúng nghiệm pháp (Coombs trực tiếp hay gián tiếp) cho Mục tiêu A và Mục tiêu B.\nCâu 2. Theo slide LEC 7 trang 20, cần lấy những loại ống máu nào để phục vụ nhóm xét nghiệm huyết thanh học nhóm máu (kèm nhiệt độ và thời gian bảo quản)?\nCâu 3. Nếu Coombs trực tiếp dương tính đơn độc (không có dữ kiện thiếu máu/tăng bilirubin), đã đủ khẳng định người bệnh đang tan máu chưa?",
+    "answer_key": "Câu 1. Mục tiêu A: Coombs trực tiếp (DAT). Mục tiêu B: Coombs gián tiếp (IAT).\nCâu 2. Cần 1 mẫu chống đông EDTA K2/K3 (để lấy hồng cầu) và 1 mẫu không chống đông (để lấy huyết thanh). Bảo quản ≤ 25 °C trong 24 giờ hoặc 2–8 °C trong 48 giờ theo slide.\nCâu 3. Chưa đủ. DAT dương tính đơn độc chỉ cho biết có IgG hoặc bổ thể bám trên hồng cầu, chưa tự chứng minh đang có tan máu — cần phối hợp lâm sàng và các bằng chứng phá hủy hồng cầu.\nDễ nhầm – Nhầm lẫn giữa tìm kháng thể bám trên hồng cầu (DAT) và tìm kháng thể tự do trong huyết thanh (IAT).\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 20; LEC7_Handout_Bao_quan_benh_pham.docx, mục 07 (bảng Coombs)."
+  },
+  {
+    "title": "S23-L07-014 · Đọc ký hiệu nhiễm sắc thể 46,XY,t(8;21) và kết quả phân tử riêng lẻ",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Đọc số liệu"
+    ],
+    "case_content": "Trong bài giảng LEC 7 có hai hình kết quả xét nghiệm di truyền huyết học độc lập:\n- Slide 28: Công thức nhiễm sắc thể `46,XY,t(8;21)`.\n- Slide 29: Kết quả xét nghiệm phân tử ghi nhận `PML/RARA` dương tính và `FLT3-ITD` dương tính.\nCâu 1. Giải thích ý nghĩa từng phần trong ký hiệu `46,XY,t(8;21)`.\nCâu 2. Vì sao đếm đủ tổng số 46 nhiễm sắc thể vẫn có thể bỏ sót bất thường di truyền này?\nCâu 3. Một sinh viên gộp hai slide 28 và 29 lại thành 'cùng một người bệnh vừa mang t(8;21) vừa mang PML/RARA'. Vì sao cách gộp đó sai nguyên tắc?",
+    "answer_key": "Câu 1. `46` là tổng số nhiễm sắc thể trong tế bào; `XY` là cặp nhiễm sắc thể giới tính nam; `t(8;21)` là chuyển đoạn (translocation) liên quan đến nhiễm sắc thể số 8 và số 21.\nCâu 2. Chuyển đoạn là bất thường *cấu trúc* giữa hai nhiễm sắc thể, tổng số lượng chiếc vẫn có thể giữ nguyên là 46. Nếu chỉ đếm số lượng mà không khảo sát từng cặp và băng nhiễm sắc thể sẽ bỏ sót.\nCâu 3. Hai slide 28 và 29 là hai phiếu minh họa *riêng biệt* cho hai kỹ thuật khác nhau (công thức NST quy ước và xét nghiệm tìm đột biến gen/phân tử), không có dữ kiện khẳng định chúng thuộc về cùng một bệnh nhân.\nDễ nhầm – Mặc nhiên ghép nhiều hình minh họa từ các slide kế tiếp nhau thành kết quả của một người bệnh duy nhất.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 28–29; LEC7_Handout_Bao_quan_benh_pham.docx, mục 08."
+  },
+  {
+    "title": "S23-L07-015 · Giải thích sự khác nhau giữa ống EDTA và ống citrat ở hai mẫu bệnh phẩm",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "So sánh"
+    ],
+    "case_content": "Bảng sau tóm tắt hai chỉ định thường gặp cùng hai loại ống chống đông:\n| Chỉ định | Ống chuẩn theo slide | Thời gian vận chuyển/bảo quản tối đa |\n|---|---|---|\n| Tổng phân tích tế bào máu | EDTA K2 hoặc K3 | 24 giờ (2–26 °C) |\n| Đông máu (PT, aPTT, fibrinogen) | Natri citrat 3,2% hoặc 3,8% | 2 giờ (15–25 °C với máu toàn phần) |\nCâu 1. Giải thích vì sao máu đếm tế bào cần ống EDTA giữ nguyên trạng thái tế bào rời rạc, còn xét nghiệm đông máu chọn natri citrat.\nCâu 2. Nếu một mẫu máu toàn phần làm PT được lấy lúc 08:00 nhưng đến 11:30 mới chuyển tới phòng xét nghiệm (để ở nhiệt độ phòng 22 °C), mẫu có còn đạt mốc thời gian trên slide không?\nCâu 3. Nếu người bệnh dùng thuốc chống đông nhưng trên phiếu xét nghiệm đông máu không ghi nhận điều này, kết quả xét nghiệm có thể bị diễn giải sai thế nào?",
+    "answer_key": "Câu 1. EDTA tạo phức bền với Ca²⁺ giúp giữ máu không đông và bảo tồn tương đối số lượng/hình thái tế bào để đếm tế bào. Natri citrat cũng giữ Ca²⁺ nhưng theo tỷ lệ chuẩn (9:1) có thể *đảo ngược* bằng cách thêm lại Ca²⁺ trong phòng xét nghiệm để khởi động và đo thời gian đông máu.\nCâu 2. Không đạt. Từ 08:00 đến 11:30 là 3 giờ 30 phút, vượt quá mốc gửi mẫu 2 giờ cho máu toàn phần đông máu theo slide trang 16 (dù nhiệt độ 22 °C vẫn nằm trong 15–25 °C).\nCâu 3. Kết quả PT/aPTT kéo dài có thể bị hiểu nhầm là rối loạn/thiếu yếu tố đông máu bệnh lý bẩm sinh hay mắc phải thay vì tác dụng của thuốc chống đông người bệnh đang dùng.\nDễ nhầm – Dùng ống EDTA lấy máu làm PT/aPTT vì nghĩ 'cũng là chất chống đông gắn Ca²⁺'.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 2, 11, 16; LEC7_Handout_Bao_quan_benh_pham.docx, mục 01, 04–05."
+  },
+  {
+    "title": "S23-L07-016 · Giải tình huống lâm sàng cuối bài LEC 7 (nghi bệnh lý tủy và chảy máu)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Tình huống thực hành"
+    ],
+    "case_content": "Dựa vào tình huống ở slide LEC 7 trang 30–31: Nam 67 tuổi, sốt cao 39 °C khoảng 10 ngày, hoa mắt chóng mặt, chấm nốt xuất huyết rải rác toàn thân, chảy máu chân răng rỉ rả không cầm; xét nghiệm tuyến tỉnh ghi bạch cầu ngoại vi tăng cao.\nCâu 1. Cần ưu tiên các xét nghiệm tế bào nào (bắt đầu từ máu ngoại vi trước hay tủy xương) và nêu yêu cầu bệnh phẩm tương ứng?\nCâu 2. Có cần chỉ định thăm dò đông cầm máu không? Yêu cầu đối với ống bệnh phẩm đông máu?\nCâu 3. Vì sao chưa đủ căn cứ để kết luận chắc chắn chẩn đoán bệnh bạch cầu cấp hay chỉ định truyền máu ngay từ các dòng thông tin trên?",
+    "answer_key": "Câu 1. Ưu tiên làm tổng phân tích tế bào máu kèm phân loại bạch cầu và huyết đồ (lam máu ngoại vi) trước; dùng ống EDTA K2/K3, bảo quản 2–26 °C (theo slide tối đa 24 giờ, nhưng vì chảy máu cần chuyển làm khẩn). Nếu nghi bệnh lý tủy, bác sĩ cân nhắc tủy đồ (dịch tủy EDTA 1–2 mL) và sinh thiết tủy (lõi mô cố định parafin) sau khi đánh giá nguy cơ chảy máu.\nCâu 2. Có. Xuất huyết da và niêm mạc gợi ý rối loạn cầm máu ban đầu nhưng vẫn cần đánh giá cả đông máu huyết tương (PT, aPTT, fibrinogen, có thể bổ sung TT/D-dimer). Lấy riêng ống natri citrat 3,2% hoặc 3,8%, đúng vạch 2 mL (±10%), giữ 15–25 °C và gửi trong vòng 2 giờ.\nCâu 3. Đề chưa cung cấp giá trị cụ thể của Hb, số lượng tiểu cầu, công thức bạch cầu chi tiết, hình thái tế bào non hay tình trạng huyết động/đông máu nên chưa thể kết luận bệnh bạch cầu cấp hay truyền máu ngay.\nDễ nhầm – Nhìn bạch cầu tăng cao kèm sốt và chảy máu là vội khẳng định chẩn đoán mà bỏ qua các xét nghiệm huyết đồ và đông máu cơ bản.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 11, 13, 16, 30–31; LEC7_Handout_Bao_quan_benh_pham.docx, mục 10."
+  },
+  {
+    "title": "S23-L07-017 · Phát hiện mâu thuẫn kỹ thuật khi cấp đông mẫu nhiễm sắc thể đồ",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Phân tích sai số"
+    ],
+    "case_content": "Slide LEC 7 trang 27 ghi về hai xét nghiệm di truyền huyết học:\n- Công thức nhiễm sắc thể: máu ngoại vi hoặc dịch tủy chống đông Sodium heparin, 2 mL (±10%), bảo quản `≤ −20 °C trong 6 tháng`.\n- Tìm đột biến gen: máu hoặc dịch tủy chống đông EDTA, 1,5–2 mL, bảo quản `≤ −20 °C trong 6 tháng`.\nCâu 1. Đối chiếu lưu ý kỹ thuật trong handout LEC 7 (mục 08–09), vì sao *không được cấp đông* mẫu máu/tủy tươi dùng cho xét nghiệm công thức nhiễm sắc thể quy ước?\nCâu 2. Phân biệt sự khác nhau về đối tượng khảo sát giữa công thức nhiễm sắc thể (cần tế bào ở pha nào?) và xét nghiệm đột biến gen (cần phân tử nào?).\nCâu 3. Nêu lưu ý đối với mẫu làm xét nghiệm tìm đột biến gen (phân biệt mẫu ban đầu với DNA/RNA đã tách).",
+    "answer_key": "Câu 1. Công thức nhiễm sắc thể (karyotype) quy ước cần nuôi cấy *tế bào còn sống* để phân tích bộ nhiễm sắc thể khi tế bào đang phân chia. Nếu cấp đông mẫu tươi ở −20 °C, tế bào bị vỡ/chết và không thể phân chia để làm tiêu bản nhiễm sắc thể đồ.\nCâu 2. Công thức nhiễm sắc thể cần tế bào sống còn khả năng phân chia để quan sát toàn bộ cấu trúc và số lượng NST. Xét nghiệm đột biến gen phân tích vật liệu di truyền (DNA/RNA) nên không đòi hỏi tế bào còn sống sau khi đã tách chiết bảo quản phù hợp.\nCâu 3. Cần phân biệt rõ mẫu máu/dịch tủy tươi ban đầu với vật liệu DNA/RNA đã tách chiết và luôn tra quy định bảo quản riêng của phòng xét nghiệm thực hiện cho từng đích gen.\nDễ nhầm – Áp dụng máy móc dòng '≤ −20 °C trong 6 tháng' trên slide 27 để đem cấp đông ống máu tươi làm nhiễm sắc thể đồ.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 27; LEC7_Handout_Bao_quan_benh_pham.docx, mục 08 (hộp lưu ý slide 27) và mục 09."
+  },
+  {
+    "title": "S23-L07-018 · Đánh giá sai lệch thể tích citrat khi hematocrit rất cao",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Giả sử ống Natri citrat chuẩn được thiết kế theo tỷ lệ 9 phần máu : 1 phần dung dịch citrat cho người có hematocrit (Hct) bình thường.\nXét hai mẫu máu đều lấy *đúng vạch 2,0 mL* (đạt tiêu chuẩn thể tích ±10%):\n- Mẫu A: Hct = 40% (0,40).\n- Mẫu B: Hct = 65% (0,65).\nCâu 1. Tính thể tích huyết tương ước tính (mL) có trong 2,0 mL máu toàn phần của Mẫu A và Mẫu B.\nCâu 2. Vì sao dù Mẫu B lấy đúng vạch 2,0 mL, nồng độ citrat tự do trên mỗi mL huyết tương ở Mẫu B vẫn tăng vọt so với Mẫu A? Hậu quả lên PT và aPTT?\nCâu 3. Theo handout LEC 7 (mục 05), từ ngưỡng Hct nào trở lên phòng xét nghiệm cần xem xét điều chỉnh lượng citrat?",
+    "answer_key": "Câu 1. Công thức: Thể tích huyết tương = Thể tích máu × (1 − Hct).\nMẫu A: 2,0 × (1 − 0,40) = 1,20 mL huyết tương. Mẫu B: 2,0 × (1 − 0,65) = 0,70 mL huyết tương.\nCâu 2. Citrat chỉ nằm và gắn Ca²⁺ trong phần *huyết tương*. Với cùng lượng dung dịch citrat cố định trong ống, Mẫu B chỉ có 0,70 mL huyết tương (thấp hơn gần một nửa so với 1,20 mL của A) nên nồng độ citrat tương đối trở nên dư thừa mạnh, giữ lại nhiều Ca²⁺ hơn khi xét nghiệm → có thể làm PT và aPTT *kéo dài giả*.\nCâu 3. Khi Hct > 55%, phòng xét nghiệm cần xem xét điều chỉnh lượng citrat theo quy trình chuẩn.\nDễ nhầm – Nghĩ rằng cứ lấy máu đủ tới vạch định mức là đảm bảo đúng tỷ lệ huyết tương – citrat ở mọi bệnh nhân.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 16; LEC7_Handout_Bao_quan_benh_pham.docx, mục 05 (trường hợp đặc biệt Hct > 55%); sách/Bai-07-Sinh-ly-mau.md, dòng 52 (định nghĩa Hct). Dữ liệu Mẫu A, B là giả lập."
+  },
+  {
+    "title": "S23-L07-019 · Nhận diện giới hạn và sai thuật ngữ trong nhóm xét nghiệm đông máu",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Một phiếu kiểm tra nội bộ phòng xét nghiệm ghi nhận ba vấn đề:\n1. Tài liệu tóm tắt chép từ slide LEC 7 trang 15 viết tắt APTT là 'Thời gian prothrombin hoạt hóa từng phần'.\n2. Một mẫu xét nghiệm ghi kết quả D-dimer tăng cao; người đọc kết luận ngay: 'Chắc chắn người bệnh đang bị thuyên tắc phổi.'\n3. Một mẫu máu EDTA dùng cho tổng phân tích tế bào máu bị để 20 giờ ở 25 °C trước khi kéo lam làm huyết đồ.\nCâu 1. Đính chính thuật ngữ APTT ở vấn đề (1) và phân biệt rõ PT và aPTT cùng khảo sát thêm con đường nào.\nCâu 2. Giải thích vì sao kết luận từ D-dimer ở vấn đề (2) vượt quá bằng chứng dữ kiện.\nCâu 3. Ở vấn đề (3), dù mốc vận chuyển trên slide là 24 giờ (2–26 °C), tại sao handout vẫn lưu ý cần kéo lam sớm khi làm huyết đồ?",
+    "answer_key": "Câu 1. Chữ T đầu tiên trong aPTT là *thromboplastin* (thời gian thromboplastin từng phần hoạt hóa), không phải prothrombin (prothrombin là của PT). Ngoài đường nội sinh (aPTT) và ngoại sinh (PT), cả hai đều khảo sát thêm *con đường đông máu chung*.\nCâu 2. D-dimer tăng chỉ cho thấy đã có quá trình tạo fibrin liên kết chéo và plasmin phân giải fibrin đó; riêng chỉ số D-dimer không đặc hiệu để xác định nguyên nhân hay vị trí (có thể do nhiều tình huống huyết khối, DIC, sau chấn thương/phẫu thuật...).\nCâu 3. Mốc vận chuyển 24 giờ cho máy đếm tế bào không đảm bảo mọi đặc điểm hình thái tế bào còn nguyên vẹn trên tiêu bản đến cuối thời hạn; để quá lâu có thể làm biến đổi hình thái tế bào và khó đánh giá huyết đồ chính xác.\nDễ nhầm – Xem D-dimer dương tính là bằng chứng khẳng định duy nhất cho một vị trí huyết khối cụ thể.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 11, 15; LEC7_Handout_Bao_quan_benh_pham.docx, mục 03 (huyết đồ) và mục 04 (hộp sửa thuật ngữ slide 15, D-dimer). Ba tình huống kiểm tra là giả lập."
+  },
+  {
+    "title": "S23-L07-020 · Rà soát kế hoạch lấy mẫu đa xét nghiệm cho một bệnh nhân",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC07",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Một bệnh nhân cần lấy máu trong cùng một lần cho năm chỉ định:\n(a) Tổng phân tích tế bào máu và đếm tế bào dòng chảy;\n(b) PT, aPTT, fibrinogen;\n(c) Điện di protein huyết thanh;\n(d) Định lượng sắt huyết thanh và ferritin;\n(e) Định nhóm máu ABO, Rh trước khi có thể truyền máu.\nCâu 1. Liệt kê số lượng và loại ống tối thiểu cần chuẩn bị cho cả năm chỉ định trên (theo slide LEC 7).\nCâu 2. Sắp xếp thứ tự lấy các ống vừa liệt kê theo đúng quy tắc slide trang 6 để tránh nhiễm chéo phụ gia.\nCâu 3. Nếu người lập kế hoạch lỡ dùng ống *huyết tương heparin* thay cho *huyết thanh* ở chỉ định (c) điện di protein huyết thanh, dải băng bất thường nào có nguy cơ xuất hiện gây nhầm lẫn?",
+    "answer_key": "Câu 1. Chuẩn bị theo các loại ống của slide LEC 7: (1) 1 ống Natri citrat (3,2% hoặc 3,8%, 2 mL) cho (b); (2) 2 ống không chống đông (hoặc kiểm tra lượng đủ cho (c) Serum HTM 1,5–2 mL và phần huyết thanh của (e)); (3) 1 ống Lithium heparin (2–3 mL) cho (d); (4) các ống EDTA K2/K3 (cho (a) máu ngoại vi + dòng chảy 1,5–2 mL và phần hồng cầu của (e) — cần tuân theo thể tích và yêu cầu tách mẫu riêng của từng khoa xét nghiệm, đặc biệt ngân hàng máu luôn yêu cầu ống định nhóm riêng ghi nhãn chuẩn).\nCâu 2. Theo slide LEC 7 trang 6: ống Citrat → ống tách huyết thanh (không chống đông) → ống Heparin → ống EDTA.\nCâu 3. Trong huyết tương vẫn còn *fibrinogen* (khác huyết thanh đã đông). Khi điện di protein huyết thanh bằng mẫu huyết tương, fibrinogen còn lại có thể tạo thêm một dải băng dễ gây nhầm lẫn trên điện di đồ.\nDễ nhầm – Tiện tay gom cả ống điện di protein huyết thanh lẫn định nhóm máu vào một ống heparin hoặc dùng huyết tương thay huyết thanh.\nNguồn cho câu 1–3 – LEC 7. Bảo quản bệnh phẩm.pdf, trang 6, 11, 16, 18, 20, 23, 26; LEC7_Handout_Bao_quan_benh_pham.docx, mục 07 (điện di protein)."
+  }
+]

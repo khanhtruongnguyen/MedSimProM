@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L09-001 · Phân biệt các nhóm hạch cổ và vùng dẫn lưu tương ứng",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Đọc bảng"
+    ],
+    "case_content": "Dựa vào bản đồ hạch cổ ở bài giảng LEC 9 (slide 5), có sáu nhóm hạch từ I đến VI. Xét ba vị trí hạch to giả lập:\n- Hạch A: nhóm I (dưới hàm và dưới cằm).\n- Hạch B: nhóm V (tam giác cổ sau).\n- Hạch C: nhóm VI (cổ trước, cạnh khí quản).\nCâu 1. Liệt kê các vùng cơ thể dẫn lưu tương ứng tới từng nhóm hạch A, B và C theo slide 5.\nCâu 2. Nếu cần siêu âm hạch cổ nông so với hạch sâu trong ổ bụng, loại tần số đầu dò nào phù hợp hơn cho từng vị trí (slide 7)?\nCâu 3. Giải thích ngắn gọn vì sao đầu dò tần số cao lại ưu tiên cho khám nông.",
+    "answer_key": "Câu 1. Nhóm I (dưới hàm, dưới cằm): khoang miệng, hốc mũi, vùng mặt và tuyến nước bọt dưới hàm. Nhóm V (tam giác cổ sau): hầu, da đầu phía sau và tuyến giáp. Nhóm VI (cổ trước, cạnh khí quản): tuyến giáp, hạ hầu (và cấu trúc cạnh khí quản).\nCâu 2. Theo slide LEC 9 trang 7: đầu dò 5 hoặc 7 MHz cho khám nông (hạch cổ); đầu dò 3,5 MHz cho khám sâu (hạch ổ bụng).\nCâu 3. Đầu dò tần số cao cho độ phân giải hình ảnh chi tiết ở vùng nông gần đầu dò, còn đầu dò tần số thấp (3,5 MHz) xuyên sâu hơn để khảo sát các cấu trúc trong ổ bụng.\nDễ nhầm – Dùng một loại đầu dò tần số duy nhất để giải thích chất lượng hình ảnh cho cả hạch nông lẫn hạch sâu sau phúc mạc.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 5 và 7; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 02."
+  },
+  {
+    "title": "S23-L09-002 · Tính tỷ số L/S và so sánh mốc trục ngắn hạch cổ",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Tính toán"
+    ],
+    "case_content": "Slide LEC 9 trang 8 nêu mốc trục ngắn (S) tham khảo của hạch cổ bình thường: nhóm IB và II là 8 mm; nhóm IA, III, IV và V là 5 mm. Hình bầu dục bình thường có tỷ số trục dài/trục ngắn (L/S) > 2.\nBảng ghi số đo giả lập của hai hạch cổ:\n| Hạch | Vị trí | Trục dài L (mm) | Trục ngắn S (mm) |\n|---|---|---|---|\n| 1 | Nhóm II | 18 | 6 |\n| 2 | Nhóm III | 16 | 10 |\nCâu 1. Tính tỷ số L/S của Hạch 1 và Hạch 2.\nCâu 2. So sánh trục ngắn S (không dùng trục dài L) của từng hạch với mốc tham khảo ở slide 8.\nCâu 3. Hạch nào có hình thái bầu dục dẹt và hạch nào có khuynh hướng tròn hơn?",
+    "answer_key": "Câu 1. Hạch 1: L/S = 18 / 6 = 3,0. Hạch 2: L/S = 16 / 10 = 1,6.\nCâu 2. Hạch 1 (nhóm II): S = 6 mm < mốc 8 mm (trong mốc tham khảo). Hạch 2 (nhóm III): S = 10 mm > mốc 5 mm (vượt mốc tham khảo).\nCâu 3. Hạch 1 có hình bầu dục dẹt (L/S = 3,0 > 2). Hạch 2 có khuynh hướng tròn (L/S = 1,6 < 2).\nDễ nhầm – Đem trục dài (L = 18 mm) đi so sánh với mốc 8 mm rồi kết luận nhầm Hạch 1 vượt ngưỡng.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 8 và 15; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 03. Số liệu hai hạch là giả lập."
+  },
+  {
+    "title": "S23-L09-003 · Sáu tiêu chí mô tả hạch trên siêu âm bình thường",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Đọc bảng"
+    ],
+    "case_content": "Một sinh viên ghi kết quả siêu âm một hạch cổ giả lập chỉ với một dòng: 'Hạch nhỏ, có vẻ bình thường.'\nCâu 1. Kể đủ sáu tiêu chí đánh giá hạch bình thường trên siêu âm theo slide LEC 9 trang 8.\nCâu 2. Mô tả đặc điểm hồi âm vùng vỏ và vùng rốn của một hạch lành tính điển hình (slide 15).\nCâu 3. Trên Doppler màu, phân bố mạch máu của hạch bình thường nằm ở vị trí nào và không thấy ở đâu?",
+    "answer_key": "Câu 1. Sáu tiêu chí (slide 8): (1) kích thước (trục ngắn); (2) hình dạng (tỷ số trục dài/trục ngắn); (3) hồi âm (vỏ hạch và rốn hạch); (4) phân bố mạch máu hạch (Doppler); (5) vị trí hạch; (6) số lượng hạch.\nCâu 2. Vùng vỏ mỏng, hồi âm mỏng (giảm âm); vùng rốn hồi âm dày (tăng âm), rõ.\nCâu 3. Trên Doppler màu, vùng rốn hạch có thể thấy tín hiệu mạch máu hoặc không; bình thường *không thấy* mạch máu ở ngoại vi (vùng vỏ/bao ngoài).\nDễ nhầm – Chỉ ghi duy nhất một chiều kích thước mà bỏ sót hồi âm vỏ–rốn, hình dạng và Doppler.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 8 và 15."
+  },
+  {
+    "title": "S23-L09-004 · Nhận diện năm phương pháp chẩn đoán hình ảnh thăm khám lách",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 9 trang 29 liệt kê năm phương pháp thăm khám hình ảnh lách: X-quang bụng không chuẩn bị, siêu âm, cắt lớp vi tính (CT), cộng hưởng từ (MRI) và chụp mạch.\nCâu 1. Phương pháp nào được bài giảng đánh giá là 'ít giá trị' để khảo sát trực tiếp nhu mô lách (slide 30)?\nCâu 2. Phương pháp nào thường dùng để khảo sát ban đầu, không dùng tia X và đo được kích thước/nhu mô lách?\nCâu 3. Trong ba phương pháp CT, MRI và chụp mạch, phương pháp nào là thăm khám xâm lấn (qua ống thông) đánh giá trực tiếp các nhánh động mạch?",
+    "answer_key": "Câu 1. X-quang bụng không chuẩn bị (slide 30 ghi 'Ít giá trị').\nCâu 2. Siêu âm (kèm Doppler màu).\nCâu 3. Chụp mạch qua ống thông.\nDễ nhầm – Cho rằng X-quang bụng không chuẩn bị đo được chính xác kích thước và cấu trúc nhu mô lách.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 29–30; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 06."
+  },
+  {
+    "title": "S23-L09-005 · Thông số kỹ thuật và mốc kích thước lách bình thường trên siêu âm",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Đọc số liệu"
+    ],
+    "case_content": "Sinh viên chuẩn bị thực hành siêu âm lách ở người lớn.\nCâu 1. Ghi đúng mốc kích thước lách bình thường theo thứ tự *bề dày – bề rộng – chiều dài* trên slide LEC 9 trang 34 và 46.\nCâu 2. Kể tên hai cấu trúc giải phẫu chứa hơi gần lách có thể gây khó khăn khi siêu âm (slide 31) và tư thế/động tác thở giúp bộc lộ lách tốt hơn (slide 32–33).\nCâu 3. Mô tả hình dạng và đường bờ của lách bình thường trên siêu âm (slide 34).",
+    "answer_key": "Câu 1. Theo thứ tự bề dày – bề rộng – chiều dài: 4 cm – 8 cm – 12 cm (người lớn tham khảo).\nCâu 2. Đại tràng góc lách và bờ cong lớn dạ dày (chứa hơi che khuất). Nên dùng đầu dò 3,5–5 MHz, cho người bệnh nằm ngửa hoặc nghiêng phải (± nghiêng trái/ngồi), cắt qua khoảng liên sườn IX, X, XI (bắt đầu song song xương sườn XI) và yêu cầu người bệnh *hít vào sâu*.\nCâu 3. Hình lưỡi liềm; cực trên, cực dưới và mặt ngoài lồi áp sát cơ hoành và thành bụng; mặt trong lõm có rốn lách với các mạch máu; đường bờ nét và đều đặn.\nDễ nhầm – Ghi đảo thứ tự thành 12–8–4 cm hoặc đo chéo mặt cắt khiến chiều dài đo được bị ngắn giả.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 31–34 và 46."
+  },
+  {
+    "title": "S23-L09-006 · Phân biệt bất thường bẩm sinh của lách: vô lách, đa lách, lách phụ, lách lạc chỗ",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Phân loại"
+    ],
+    "case_content": "Bảng mô tả bốn bất thường bẩm sinh của lách (ký hiệu 1–4) dựa trên slide LEC 9 trang 40–43:\n| Ký hiệu | Đặc điểm mô tả |\n|---|---|\n| 1 | Nốt 1–2 cm, thường đơn độc, 3/4 ở rốn lách, hồi âm giống lách chính |\n| 2 | Lách nằm ngoài vị trí giải phẫu bình thường |\n| 3 | Không thấy lách, hay kèm bất thường tim, xoay ruột, tụy |\n| 4 | Nhiều lách nhỏ ở hạ sườn trái, thường kèm tụy ngắn |\nCâu 1. Gọi tên đúng từng bất thường 1, 2, 3 và 4.\nCâu 2. Dấu hiệu nào ở bất thường 1 giúp phân biệt nó với hạch cạnh rốn lách?\nCâu 3. Nêu thêm một bất thường hình thái lành tính của lách từ slide 45.",
+    "answer_key": "Câu 1. 1: lách phụ; 2: lách lạc chỗ; 3: vô lách; 4: đa lách.\nCâu 2. Lách phụ có cấu trúc hồi âm hoàn toàn giống nhu mô lách chính (thường kèm viền tăng âm nhẹ, 3/4 nằm ở rốn lách).\nCâu 3. Lách hình thùy múi (tồn tại thùy múi từ thời kỳ bào thai, lõm nhiều hay ít vào bờ lách).\nDễ nhầm – Nhầm lách phụ ở rốn lách là hạch ổ bụng hoặc nhầm lách hình thùy múi với đường vỡ lách cũ/mới.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 40–43 và 45."
+  },
+  {
+    "title": "S23-L09-007 · Phân loại các tổn thương lách khu trú lành tính và ác tính",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 9 trang 53 liệt kê các tổn thương lách khu trú: nang lách, u máu, áp xe, vôi hóa, lymphangioma, lymphoma, di căn.\nCâu 1. Xếp bảy tổn thương trên vào hai nhóm: lành tính và ác tính.\nCâu 2. Kể tên ít nhất ba nguyên nhân gây nang lách theo slide trang 54.\nCâu 3. Kể tên ít nhất ba nguyên nhân/bối cảnh gợi ý áp xe lách theo slide trang 58.",
+    "answer_key": "Câu 1. Lành tính: nang lách, u máu, áp xe, vôi hóa, lymphangioma. Ác tính: lymphoma, di căn.\nCâu 2. Theo slide 54: bệnh đa nang, nang sau chấn thương (tiêu ổ máu tụ), nang sán chó, nang di căn (ví dụ buồng trứng).\nCâu 3. Theo slide 58: nhiễm khuẩn máu, nhiễm khuẩn amip, nhiễm khuẩn nấm (như Candida ở AIDS), sau chấn thương, lao/micro áp xe ở AIDS.\nDễ nhầm – Cho rằng mọi ổ giảm âm khu trú trong lách đều là di căn ác tính.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 53–54, 58."
+  },
+  {
+    "title": "S23-L09-008 · Nhận diện bốn bất thường mạch máu lách trên bài giảng",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Đọc bảng"
+    ],
+    "case_content": "Slide LEC 9 trang 70–76 đề cập bốn bất thường mạch máu lách: nhồi máu lách, huyết khối tĩnh mạch, phình động mạch và giả phình động mạch.\nCâu 1. Dấu hiệu siêu âm Doppler nào giúp phân biệt phình động mạch hoặc giả phình động mạch với nang lách/nang giả tụy?\nCâu 2. Ở phình động mạch lách, bài giảng lưu ý kích thước nào (> bao nhiêu cm) có nguy cơ vỡ, chảy máu cao (slide 75)?\nCâu 3. Trong huyết khối tĩnh mạch lách, tổn thương này thường kết hợp với huyết khối tĩnh mạch nào và có thể gặp dấu hiệu gì ở rốn lách?",
+    "answer_key": "Câu 1. Siêu âm Doppler màu giúp phát hiện tín hiệu dòng máu bên trong túi phình/giả phình, khác với nang đơn thuần (không có dòng chảy).\nCâu 2. Theo slide LEC 9 trang 75, túi phình > 2 cm có nguy cơ vỡ, chảy máu (lưu ý từ handout: không coi túi nhỏ hơn 2 cm là tuyệt đối an toàn).\nCâu 3. Thường kết hợp huyết khối tĩnh mạch cửa (thường do viêm tụy, huyết khối do u), có thể thấy lách to và giãn tĩnh mạch (varices) ở rốn lách.\nDễ nhầm – Chẩn đoán một cấu trúc dạng nang gần rốn lách/đuôi tụy mà không bật Doppler màu kiểm tra dòng máu.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 70, 74–76; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 11."
+  },
+  {
+    "title": "S23-L09-009 · So sánh hạch lành tính và hạch nghi ngờ ác tính trên siêu âm",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "So sánh"
+    ],
+    "case_content": "Bảng mô tả siêu âm giả lập hai hạch cổ nhóm III (mốc trục ngắn 5 mm):\n| Tiêu chí | Hạch A | Hạch B |\n|---|---|---|\n| Kích thước L × S (mm) | 14 × 6 | 17 × 14 |\n| Vỏ và rốn hạch | Vỏ mỏng đều giảm âm; rốn tăng âm rõ | Vỏ dày lệch tâm; mất rốn sáng |\n| Doppler màu | Tín hiệu mạch đi vào từ rốn | Tín hiệu mạch ở ngoại vi |\n| Số lượng | 1 hạch đơn độc | Cụm nhiều hạch |\nCâu 1. Tính tỷ số L/S của Hạch A và Hạch B.\nCâu 2. Dựa vào toàn bộ tiêu chí (slide 8 và 15), hạch nào gợi ý hạch phản ứng lành tính và hạch nào đáng nghi ác tính hơn?\nCâu 3. Liên hệ mô học từ LEC 8, giải thích vì sao tăng sinh tế bào bất thường ở vỏ hạch lại làm rốn hạch bị đẩy lệch hoặc mất.",
+    "answer_key": "Câu 1. Hạch A: L/S = 14 / 6 ≈ 2,33 (> 2). Hạch B: L/S = 17 / 14 ≈ 1,21 (< 2).\nCâu 2. Hạch A gợi ý lành tính/phản ứng hơn (dù trục ngắn 6 mm nhỉnh hơn mốc 5 mm, nhưng vẫn dẹt L/S > 2, vỏ mỏng đều, rốn sáng rõ, mạch ở rốn, đơn độc). Hạch B đáng nghi ác tính hơn (S = 14 mm rất lớn, tròn L/S < 2, vỏ dày lệch tâm, mất rốn sáng, mạch ngoại vi, nhiều hạch).\nCâu 3. Vùng vỏ hạch (từ LEC 8) giàu mô lympho bao quanh phía ngoài. Khi tế bào bất thường tích tụ không đều ở một phần vỏ, vỏ dày lên lệch tâm và ép lệch/lấp dần vùng rốn hạch.\nDễ nhầm – Nhìn S = 6 mm (> 5 mm) ở Hạch A rồi vội kết luận ác tính mà bỏ qua hình dạng, vỏ–rốn và Doppler.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 8 và 15; LEC 8. Hệ bạch huyết-miễn dịch.pdf, trang 32; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 03. Dữ liệu hai hạch là giả lập."
+  },
+  {
+    "title": "S23-L09-010 · Phân biệt dấu hiệu động mạch chủ nổi và dấu hiệu bánh sandwich",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "So sánh"
+    ],
+    "case_content": "Mô tả hai hình ảnh hạch ổ bụng giả lập dựa trên slide LEC 9 trang 18–23:\n- Mô tả 1: Khối mô mềm giảm âm sau phúc mạc chen giữa động mạch chủ bụng và cột sống, đẩy động mạch chủ ra phía trước mà không chèn ép lòng mạch.\n- Mô tả 2: Hai lớp hạch mạc treo dày kẹp hai bên các mạch máu mạc treo bắt thuốc chạy ở giữa.\nCâu 1. Gọi tên đúng hai dấu hiệu hình ảnh ứng với Mô tả 1 và Mô tả 2.\nCâu 2. Dấu hiệu 1 có đặc hiệu tuyệt đối cho lymphoma không? Kể thêm hai loại u sau phúc mạc khác cũng có thể tạo hình ảnh này (slide 19).\nCâu 3. Dựa vào slide 17, tỷ lệ gặp hạch cạnh động mạch chủ bụng ở bệnh nhân Hodgkin và non-Hodgkin được nêu là bao nhiêu phần trăm?",
+    "answer_key": "Câu 1. Mô tả 1: dấu hiệu động mạch chủ nổi (floating aorta sign). Mô tả 2: dấu hiệu bánh sandwich (sandwich sign).\nCâu 2. Không đặc hiệu tuyệt đối cho lymphoma. Theo slide 19, các u khác cũng có thể gây dấu hiệu động mạch chủ nổi gồm lymphangioma (u nang bạch huyết) và ganglioneuroma (u hạch thần kinh).\nCâu 3. Slide 17 nêu khoảng 25% ở bệnh nhân Hodgkin và 50% ở bệnh nhân non-Hodgkin.\nDễ nhầm – Nhầm lẫn tên hai dấu hiệu hoặc xem dấu hiệu động mạch chủ nổi là đặc hiệu 100% của lymphoma.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 17–21."
+  },
+  {
+    "title": "S23-L09-011 · Nhận diện cạm bẫy dễ nhầm với hạch trên siêu âm bụng",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Phân tích sai số"
+    ],
+    "case_content": "Trong lúc siêu âm ổ bụng, sinh viên phát hiện một cấu trúc tròn, trống âm nằm cạnh động mạch chủ bụng và định ghi ngay là 'hạch lymphoma rất giảm âm'.\nCâu 1. Kể tên ít nhất bốn cấu trúc bình thường hoặc bệnh lý có thể bị nhầm với hạch ổ bụng theo slide LEC 9 trang 25.\nCâu 2. Nêu hai kỹ thuật cơ bản khắc phục cạm bẫy khi làm siêu âm (slide 26).\nCâu 3. Phân biệt nhanh trên siêu âm giữa một *mạch máu cắt ngang* và một *hạch tròn giảm âm* bằng cách đổi mặt cắt và dùng Doppler.",
+    "answer_key": "Câu 1. Theo slide 25: nang (nhất là dễ nhầm với hạch lymphoma giảm âm/trống âm), tĩnh mạch/dãn tĩnh mạch/phình động mạch, máu tụ khu trú, tăng sinh hồng cầu ngoài tủy, ruột (tá tràng đoạn D3) và lách phụ.\nCâu 2. Cắt theo nhiều mặt phẳng với kỹ thuật đè ép phù hợp, và dùng siêu âm Doppler màu (slide 26).\nCâu 3. Khi đổi hướng mặt cắt (từ ngang sang dọc), mạch máu sẽ kéo dài thành cấu trúc dạng ống liên tục, còn hạch giữ hình tròn/bầu dục rời; trên Doppler màu, mạch máu có tín hiệu dòng chảy trong lòng.\nDễ nhầm – Kết luận hạch to chỉ từ một mặt cắt ngang tĩnh duy nhất không bật Doppler.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 25–26; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 02 và 05."
+  },
+  {
+    "title": "S23-L09-012 · Phân biệt lách phụ bẩm sinh và mô lách tự ghép (splenosis)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "So sánh"
+    ],
+    "case_content": "Hai trường hợp giả lập đều phát hiện các nốt mô mềm có hồi âm giống nhu mô lách:\n- Trường hợp X: Một nốt đơn độc 1,5 cm ở rốn lách, không có tiền sử chấn thương hay phẫu thuật.\n- Trường hợp Y: Nhiều nốt nhỏ nằm trên bề mặt vòm hoành, mạc nối và phúc mạc; tiền sử từng bị chấn thương vỡ lách phải cắt lách.\nCâu 1. Chẩn đoán định hướng hình ảnh nào phù hợp hơn với Trường hợp X và Trường hợp Y?\nCâu 2. Giải thích cơ chế hình thành của Trường hợp Y (slide 44 và ghi chú giảng viên).\nCâu 3. Vì sao Trường hợp Y trên hình ảnh dễ bị nhầm với các bệnh lý ổ bụng đáng ngại khác (kể tên hai ví dụ)?",
+    "answer_key": "Câu 1. X gợi ý lách phụ bẩm sinh. Y gợi ý mô lách tự ghép mắc phải (splenosis).\nCâu 2. Sau chấn thương vỡ lách hoặc phẫu thuật cắt lách, các mảnh mô lách vỡ phát tán ('gieo mầm') và định cư ở các bề mặt khác trong ổ bụng/màng phổi (vòm hoành, gan, mạc nối, màng bụng...), có thể phát triển dần theo thời gian.\nCâu 3. Do nằm ở các vị trí bất thường và nhiều nốt, splenosis dễ bị nhầm với hạch ổ bụng hoặc các nốt di căn phúc mạc (lành tính nhưng phải hỏi kỹ tiền sử để tránh nhầm).\nDễ nhầm – Nghĩ rằng mọi nốt giống nhu mô lách trong ổ bụng sau cắt lách đều là di căn ác tính.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 42 và 44 (kèm phần ghi chú). Hai trường hợp là giả lập."
+  },
+  {
+    "title": "S23-L09-013 · Bốn nhóm cơ chế gây lách to và dữ kiện phân biệt",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Bảng mô tả ba trường hợp giả lập đều có lách to hơn mốc 4–8–12 cm:\n| Trường hợp | Bối cảnh chính |\n|---|---|\n| 1 | Xơ gan kèm tăng áp lực tĩnh mạch cửa |\n| 2 | Bệnh thalassemia (thiếu máu tan máu mạn) |\n| 3 | U lympho không Hodgkin kèm hạch ổ bụng |\nCâu 1. Giải thích cơ chế chính làm tăng thể tích lách ở từng trường hợp 1, 2 và 3 (kết nối handout LEC 9 mục 09).\nCâu 2. Kể thêm hai nhóm nguyên nhân gây lách to khác có trên slide 47 ngoài ba ví dụ trên.\nCâu 3. Có phải mọi trường hợp thiếu máu (như thiếu sắt đơn thuần) đều gây lách to không? Giải thích.",
+    "answer_key": "Câu 1. (1) Xơ gan tăng sức cản qua gan → tăng áp lực hệ cửa → ứ máu trong lách. (2) Thalassemia: lách tăng bắt giữ và loại bỏ hồng cầu bất thường ở tủy đỏ, cộng thêm có thể có sinh máu ngoài tủy. (3) U lympho không Hodgkin: thâm nhiễm/tích tụ tế bào lympho ác tính trong lách.\nCâu 2. Slide 47 còn nêu: nhiễm trùng hệ thống cấp/mạn (viêm gan, AIDS...), rối loạn tăng sinh tủy/ung thư máu, các rối loạn dự trữ và các rối loạn miễn dịch.\nCâu 3. Không. Thiếu máu thiếu sắt đơn thuần thường không gây lách to; lách to liên quan đến tan máu/bệnh huyết sắc tố do tăng loại bỏ hồng cầu bất thường và/hoặc sinh máu ngoài tủy.\nDễ nhầm – Cho rằng mọi nguyên nhân thiếu máu đều dẫn tới lách to.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 46–51; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 09. Ba trường hợp là giả lập."
+  },
+  {
+    "title": "S23-L09-014 · Đặc điểm siêu âm và cơ chế của nhồi máu lách hình nêm",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Một tình huống giả lập: bệnh nhân đau hạ sườn trái, có tiền sử viêm nội tâm mạc nhiễm khuẩn. Siêu âm ghi nhận một ổ giảm âm hình tam giác (hình nêm/chữ V), đáy rộng hướng ra ngoại vi bao lách, đỉnh hướng về rốn lách; Doppler màu thấy vùng này giảm tưới máu rõ.\nCâu 1. Tổn thương hình ảnh trên gợi ý bệnh lý mạch máu nào của lách (slide 71–72)?\nCâu 2. Giải thích vì sao tổn thương điển hình lại có hình nêm đáy sát bao lách, đỉnh hướng rốn lách.\nCâu 3. Nếu theo dõi lâu dài sau khi vùng tổn thương xơ hóa dần, độ hồi âm của ổ này trên siêu âm sẽ thay đổi từ giảm âm sang thế nào? Và ở giai đoạn *rất sớm* của nhồi máu, siêu âm có thể ra sao?",
+    "answer_key": "Câu 1. Nhồi máu lách (do tắc một hay nhiều nhánh động mạch lách).\nCâu 2. Động mạch lách chia nhánh hình quạt từ rốn lách tỏa ra ngoại vi. Khi một nhánh bị tắc, toàn bộ vùng nhu mô phía sau chỗ tắc bị thiếu máu, tạo vùng có đáy rộng áp sát bao lách và đỉnh hướng về rốn lách.\nCâu 3. Về sau khi xơ hóa dần, tổn thương chuyển sang *tăng âm*. Ở giai đoạn rất sớm (đặc biệt nhồi máu động mạch lách), hình thái lách có thể trông *bình thường* trên siêu âm (slide 72).\nDễ nhầm – Nghĩ rằng siêu âm ban đầu bình thường là loại trừ hoàn toàn nhồi máu lách cấp.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 71–72; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 11. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L09-015 · Phân biệt bốn tổn thương dạng dịch hoặc có vôi hóa trong lách",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng mô tả ba hình ảnh tổn thương khu trú giả lập trong lách:\n| Tổn thương | Đặc điểm siêu âm & bối cảnh |\n|---|---|\n| 1 | Trống âm, thành mỏng, bờ rõ, tăng âm phía sau; tiền sử chấn thương cũ |\n| 2 | Nhiều vi ổ ở cả gan và lách; bối cảnh suy giảm miễn dịch/AIDS kèm sốt |\n| 3 | Nốt tăng âm đậm kèm bóng cản (vôi hóa); không triệu chứng cấp |\nCâu 1. Nêu hướng nhận diện phù hợp nhất cho Tổn thương 1, 2 và 3 (dựa vào slide 54–62).\nCâu 2. Giải thích ý nghĩa vật lý siêu âm của dấu hiệu 'tăng âm phía sau' ở Tổn thương 1.\nCâu 3. Kể tên hai nhóm bệnh lý khác có thể gây vôi hóa lách theo slide 61–62.",
+    "answer_key": "Câu 1. 1: nang lách sau chấn thương (tiêu ổ máu tụ). 2: vi áp xe lách (ví dụ do nấm Candida hoặc lao ở người AIDS/suy giảm miễn dịch). 3: vôi hóa lách cũ.\nCâu 2. Dịch trong nang ít làm suy giảm chùm sóng siêu âm nên mô phía sau nang nhận nhiều năng lượng sóng hơn và hiện sáng hơn mô bên cạnh cùng độ sâu.\nCâu 3. Thành ổ áp xe cũ, bệnh u hạt (granulomatosis) và các nhiễm khuẩn mạn tính khác (như lao).\nDễ nhầm – Nhầm lẫn giữa nang đơn thuần (tăng âm phía sau) với nốt vôi hóa (tạo bóng cản phía sau) hoặc khối đặc giảm âm.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 54–55, 58–62; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 01 và 10."
+  },
+  {
+    "title": "S23-L09-016 · Dấu hiệu siêu âm trong chấn thương lách",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Phân loại"
+    ],
+    "case_content": "Sau va đập mạnh vùng hạ sườn trái, một người được chỉ định siêu âm bụng khảo sát lách.\nCâu 1. Kể tên ít nhất bốn dấu hiệu chấn thương lách cần tìm trên siêu âm theo slide LEC 9 trang 77.\nCâu 2. Ngay sau chấn thương, đường vỡ lách thường có độ hồi âm như thế nào trên slide 77?\nCâu 3. Nếu siêu âm ban đầu không thấy dịch tự do trong ổ bụng, có loại trừ hoàn toàn tổn thương lách hay không? (Liên hệ handout mục 11 và phương pháp hình ảnh tiếp theo nếu huyết động ổn định).",
+    "answer_key": "Câu 1. Slide 77 nêu: đường vỡ, vùng chảy máu, vùng đụng giập, tụ dịch/máu dưới bao, dịch quanh lách và dịch tự do ổ bụng (kèm Doppler tìm phình/giả phình mạch lách).\nCâu 2. Đường vỡ thường *tăng âm* ngay sau chấn thương.\nCâu 3. Không loại trừ hoàn toàn. Siêu âm không thấy dịch vẫn chưa loại trừ tổn thương nhu mô lách hoặc chảy máu ít/khu trú; nếu người bệnh ổn định huyết động và nghi ngờ cao, CT có tiêm cản quang giúp đánh giá chi tiết toàn bụng và tưới máu lách.\nDễ nhầm – Thấy không có dịch tự do ổ bụng liền khẳng định lách hoàn toàn không bị chấn thương.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 77; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 11."
+  },
+  {
+    "title": "S23-L09-017 · Nhận diện giới hạn khi kết luận lymphoma hay di căn từ kích thước lách",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Hai báo cáo siêu âm giả lập:\n- Báo cáo 1: Lách kích thước 4 × 8 × 11,5 cm (bình thường), nhưng có hai ổ giảm âm nhỏ rải rác trong nhu mô và hạch to thượng vị.\n- Báo cáo 2: Lách to rõ, có một ổ giảm âm đơn độc, không ghi nhận tiền sử bệnh và không có mô tả hạch hay cơ quan khác.\nCâu 1. Ở Báo cáo 1, một sinh viên nói 'lách không to nên loại trừ hoàn toàn lymphoma lách'. Dựa vào slide LEC 9 trang 64–66, nhận định đó đúng hay sai?\nCâu 2. Ở Báo cáo 2, vì sao chỉ dựa vào một ổ giảm âm đơn độc chưa thể phân biệt được giữa lymphoma, di căn từ u đặc (melanoma, phổi, vú, buồng trứng...) hay áp xe/nhồi máu?\nCâu 3. Nêu rõ tiêu chuẩn cuối cùng cần có để chẩn đoán xác định lymphoma (không thể chỉ dựa vào siêu âm).",
+    "answer_key": "Câu 1. Sai. Slide 65 minh họa rõ hai bệnh cảnh của lymphoma: *lách không to* và *lách to*. Do đó kích thước lách bình thường không loại trừ tổn thương xâm nhập do lymphoma (nhất là khi có ổ giảm âm và hạch ổ bụng kèm theo).\nCâu 2. Hình ảnh siêu âm của các tổn thương khu trú (lymphoma, di căn u đặc, áp xe, nhồi máu sớm) chồng lấp rất nhiều (đều có thể là ổ giảm âm). Dữ kiện còn thiếu gồm: bệnh cảnh lâm sàng (sốt, nhiễm trùng, suy giảm miễn dịch), tiền sử ung thư nguyên phát, tình trạng hạch ổ bụng và tổn thương gan/thận, đặc điểm Doppler, CT/MRI đối chiếu.\nCâu 3. Chẩn đoán xác định lymphoma phải dựa vào *mô bệnh học* (giải phẫu bệnh), không thể chỉ dựa vào kích thước hay độ hồi âm trên siêu âm.\nDễ nhầm – Loại trừ lymphoma chỉ vì lách chưa vượt quá 12 cm chiều dài.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 64–69; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 04 và 10. Hai báo cáo là giả lập."
+  },
+  {
+    "title": "S23-L09-018 · Đánh giá mâu thuẫn mô tả độ hồi âm lách và dấu sandwich",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Phân tích sai số"
+    ],
+    "case_content": "Khi đọc slide LEC 9 đối chiếu với handout, sinh viên ghi nhận hai điểm cần thận trọng:\n- Điểm 1 (slide 34): mô tả 'cấu trúc âm lách đều, *ít âm hơn* nhu mô gan'.\n- Điểm 2 (slide 21): gọi dấu hiệu bánh sandwich là '*đặc hiệu* cho lymphoma mạc treo'.\nCâu 1. Nêu lưu ý đính chính đối với Điểm 1 (khi so sánh độ sáng của lách với gan bình thường và với gan nhiễm mỡ).\nCâu 2. Nêu cách diễn giải thận trọng hơn đối với Điểm 2 theo handout LEC 9.\nCâu 3. Giải thích vì sao một kết luận 'lách tối hơn gan → lách bệnh lý' có thể dẫn tới sai lầm nếu không kiểm tra bản thân gan.",
+    "answer_key": "Câu 1. Theo handout LEC 9 (hộp đối chiếu slide 34), các tổng quan siêu âm thường mô tả nhu mô lách *đồng âm hoặc tăng âm nhẹ* so với gan bình thường (không nhất thiết kém âm hơn gan). Nếu bệnh nhân có gan nhiễm mỡ, gan trở nên sáng hơn rõ rệt nên lách trông tối hơn gan dù lách vẫn bình thường.\nCâu 2. Thay vì nói 'đặc hiệu tuyệt đối', cách diễn giải thận trọng hơn là dấu hiệu bánh sandwich *rất gợi ý* lymphoma mạc treo, vì một số tình huống khác (như bệnh tăng sinh lympho sau ghép) cũng có thể tạo hình ảnh tương tự.\nCâu 3. So sánh độ hồi âm luôn là phép so sánh tương đối giữa hai cơ quan. Nếu gan đang bất thường (ví dụ nhiễm mỡ tăng âm), việc lấy gan làm mốc chuẩn sẽ làm đánh giá sai nhu mô lách bình thường.\nDễ nhầm – Dựa đơn độc vào sự chênh sáng tối giữa lách và gan để kết luận bệnh lý lách.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 21 và 34; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 05 và 07."
+  },
+  {
+    "title": "S23-L09-019 · Phối hợp vị trí hạch ổ bụng và hướng tìm tổn thương nguyên phát",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Bảng sau tóm tắt ba vị trí hạch nghi ngờ di căn trên siêu âm giả lập (theo slide LEC 9 trang 24):\n- Vị trí 1: Hạch quanh động mạch thân tạng và tụy.\n- Vị trí 2: Hạch quanh rốn thận.\n- Vị trí 3: Hạch vùng bẹn.\nCâu 1. Dựa vào slide 24, kể tên các cơ quan/ung thư nguyên phát thường dẫn lưu gợi ý tới từng vị trí 1, 2 và 3.\nCâu 2. Một sinh viên thấy một hạch cổ tròn, giảm âm, không thấy rốn sáng liền kết luận '100% là di căn ung thư'. Nêu ít nhất hai nhóm nguyên nhân lành tính/viêm khác có thể tạo hình ảnh hạch chồng lấp (slide 11, 13, 24).\nCâu 3. Dữ kiện nào ở mô học/giải phẫu bệnh (chứ không phải siêu âm đơn độc) giúp phân biệt chắc chắn hạch lao, hạch phản ứng viêm mạn và hạch ác tính?",
+    "answer_key": "Câu 1. (1) Quanh ĐM thân tạng/tụy: ung thư dạ dày, ung thư tụy. (2) Quanh rốn thận: ung thư thận, ung thư tinh hoàn. (3) Vùng bẹn: sarcoma chi dưới, ung thư biểu mô tế bào vảy âm hộ, ung thư dương vật, ung thư 1/3 dưới âm đạo, ung thư hậu môn.\nCâu 2. Có thể là hạch phản ứng viêm mạn tính (ví dụ slide 11 minh họa ca hạch dưới hàm tròn dù GPB là viêm mạn), hạch lao (slide 13 — có thể dính đám, hoại tử, vôi hóa), hoặc viêm do vi trùng sinh mủ / bệnh lý phản ứng (sarcoidose, viêm gan, AIDS...).\nCâu 3. Phải sinh thiết/làm giải phẫu bệnh (mô bệnh học) và các xét nghiệm đặc hiệu nguyên nhân (như tìm vi khuẩn lao khi nghi lao), không thể dựa riêng vào hình dáng tròn hay mất rốn trên siêu âm.\nDễ nhầm – Cho rằng mọi hạch có tỷ số L/S < 2 đều chắc chắn là ung thư di căn.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 11, 13, 24; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 04."
+  },
+  {
+    "title": "S23-L09-020 · Chọn kỹ thuật hình ảnh phù hợp theo từng câu hỏi chẩn đoán lách",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC09",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Xét bốn câu hỏi hình ảnh khác nhau về lách trong học tập (chọn trong năm phương pháp: X-quang không chuẩn bị, Siêu âm/Doppler, CT, MRI, Chụp mạch):\n- Câu hỏi A: Sàng lọc ban đầu xem lách có to không, không dùng tia X.\n- Câu hỏi B: Đánh giá toàn ổ bụng, mức độ lan rộng hạch sâu, nhồi máu hoặc rách lách phối hợp sau chấn thương ở người ổn định huyết động.\n- Câu hỏi C: Phân biệt bản chất mô mềm của một tổn thương lách chưa rõ trên siêu âm/CT mà không dùng tia X.\n- Câu hỏi D: Xác định chính xác nhánh động mạch nào đang chảy máu/bất thường (có thể kết hợp can thiệp).\nCâu 1. Chọn phương pháp phù hợp nhất cho từng câu hỏi A–D và nêu lý do ngắn gọn.\nCâu 2. Nếu ở Câu hỏi A, bệnh nhân chướng hơi đại tràng góc lách nhiều che khuất lách, kết quả siêu âm có còn đáng tin cậy không? Cần thay đổi tư thế/đường cắt hay phương tiện gì?\nCâu 3. Giải thích vì sao đo chiều dài lách ở mặt cắt *chéo* không đi qua hai cực sẽ dẫn tới sai lệch kích thước theo chiều nào (cao giả hay thấp giả)?",
+    "answer_key": "Câu 1. A: Siêu âm (và Doppler) — sàng lọc đầu tay, không dùng tia X, nhanh. B: CT có cản quang — thấy từng lớp toàn bụng, đánh giá hạch sâu, rách lách và tưới máu (có tia X). C: MRI — phân giải mô mềm tốt, không dùng tia X. D: Chụp mạch qua ống thông — xâm lấn, xác định trực tiếp nhánh mạch bất thường/đang chảy máu.\nCâu 2. Kết quả siêu âm sẽ bị hạn chế/khó quan sát do hơi cản âm. Cần thay đổi tư thế (nghiêng phải), cắt qua khoảng liên sườn IX–XI song song xương sườn XI, bảo người bệnh hít sâu; nếu vẫn không đánh giá được đầy đủ thì cân nhắc phương tiện khác như CT.\nCâu 3. Mặt cắt chéo không chứa trục dài nhất nối hai cực của lách sẽ cho số đo chiều dài *thấp giả* (đo thiếu), dễ bỏ sót lách to nhẹ.\nDễ nhầm – Cho rằng một phương pháp duy nhất (như siêu âm hay CT) luôn tối ưu cho mọi câu hỏi lâm sàng.\nNguồn cho câu 1–3 – Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 29–35; LEC9_Handout_Chan_doan_hinh_anh_lach_to_hach_to.docx, mục 06–07."
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L11-001 · Bốn đặc tính di truyền cốt lõi của hệ nhóm máu ABO",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 11 (PDF trang 31) tóm tắt bốn đặc tính di truyền chính của hệ nhóm máu ABO:\n1. Trội – lặn\n2. Đồng trội\n3. Đa alen / đa hình di truyền\n4. Át chế lặn (recessive epistasis)\nCâu 1. Nêu cặp alen minh họa cho đặc tính (1) trội – lặn và đặc tính (2) đồng trội.\nCâu 2. Ở mức cơ bản 3 alen (Iᴬ, Iᴮ, i), locus ABO tạo ra bao nhiêu kiểu gen và bao nhiêu kiểu hình?\nCâu 3. Nêu cặp gen/alen minh họa cho đặc tính (4) át chế lặn (liên quan kiểu hình Bombay).",
+    "answer_key": "Câu 1. Trội – lặn: Iᴬ trội hoàn toàn so với i (và Iᴮ trội so với i). Đồng trội: Iᴬ và Iᴮ đồng trội với nhau (cùng biểu hiện → nhóm AB).\nCâu 2. 6 kiểu gen (IᴬIᴬ, Iᴬi, IᴮIᴮ, Iᴮi, IᴬIᴮ, ii) và 4 kiểu hình (A, B, AB, O).\nCâu 3. Kiểu gen đồng hợp lặn hh ở locus H (NST 19) át chế (che dấu) biểu hiện của alen Iᴬ và Iᴮ ở locus ABO (NST 9), tạo kiểu hình Bombay.\nDễ nhầm – Cho rằng Iᴬ và Iᴮ chỉ là hai alen duy nhất hoặc nhầm hiện tượng át chế với trội – lặn thông thường tại cùng 1 locus.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 13, 25, 31."
+  },
+  {
+    "title": "S23-L11-002 · Cơ sở di truyền phân tử phân biệt ba alen Iᴬ, Iᴮ và i",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Đọc số liệu"
+    ],
+    "case_content": "Dựa vào slide LEC 11 (PDF trang 21–22) về sinh học phân tử gen ABO (gồm 7 exon, dài > 18 kb):\n- Alen A và alen B khác nhau 7 nucleotid, trong đó có 4 nucleotid làm thay đổi acid amin.\n- Alen O giống alen A về trình tự DNA, ngoại trừ mất 1 base đơn (guanin) tại vị trí 258.\nCâu 1. Đột biến mất 1 base guanin ở vị trí 258 trong alen O gây kiểu đột biến gì và dẫn đến hậu quả gì lên sản phẩm protein?\nCâu 2. Khác biệt 4 acid amin giữa sản phẩm của alen A và alen B làm thay đổi tính đặc hiệu với chất nền đường nào?\nCâu 3. Kỹ thuật sinh học phân tử nào (1992) được nêu để xác định kiểu gen ABO (và tại sao không dùng RFLP)?",
+    "answer_key": "Câu 1. Gây đột biến *lệch khung*, tạo ra sản phẩm protein ngắn hơn bị phân hủy (không có hoạt tính enzym transferase).\nCâu 2. Cả hai đều là transferase nhưng đặc hiệu chất nền khác nhau: enzym A gắn N-acetylgalactosamin; enzym B gắn galactose.\nCâu 3. Dùng kỹ thuật **PCR sử dụng cặp mồi đặc hiệu alen**. Không dùng RFLP vì không tìm thấy vị trí RFLP tương quan với nhóm máu ABO.\nDễ nhầm – Nghĩ rằng alen O bị mất toàn bộ gen ABO (thực tế chỉ mất 1 nucleotid guanin ở vị trí 258).\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 21–22."
+  },
+  {
+    "title": "S23-L11-003 · So sánh locus gen tiết (Se/se) với người không tiết (sese)",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng tóm tắt locus Se/se nằm trên NST số 19 (liên kết chặt với locus Hh), trích từ slide LEC 11 (PDF trang 29–30, PPTX slide 12):\n| Kiểu gen | Tần suất / tên gọi | Vị trí biểu hiện kháng nguyên ABO |\n|---|---|---|\n| SeSe hoặc Sese | ~80% dân số (người tiết) | Hồng cầu, mô, dịch cơ thể, chất tiết (nước bọt, sữa, dịch vị, tinh dịch) |\n| sese | ~20% dân số (không tiết) | Chỉ có trên hồng cầu |\nCâu 1. Locus Se/se nằm trên nhiễm sắc thể số mấy và liên kết chặt với locus nào?\nCâu 2. Nếu muốn tìm kháng nguyên ABO hòa tan trong nước bọt của một người, người đó phải mang kiểu gen nào tại locus Se/se?\nCâu 3. Một người mang kiểu gen sese, Hh, Iᴬi có kháng nguyên A trên màng hồng cầu không?",
+    "answer_key": "Câu 1. Nằm trên NST số 19, liên kết chặt với locus Hh.\nCâu 2. Phải là người tiết (kiểu gen SeSe hoặc Sese).\nCâu 3. Có. Người không tiết (sese) vẫn biểu hiện đầy đủ kháng nguyên ABO trên màng hồng cầu (với điều kiện có gen H); chỉ là không tiết dạng hòa tan ra nước bọt và các dịch tiết.\nDễ nhầm – Nhầm lẫn người không tiết (sese) với người kiểu hình Bombay (hh).\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 29–30; S2.3 - LEC11 - Di truyền nhóm máu.pptx, slide 4 và 12."
+  },
+  {
+    "title": "S23-L11-004 · Cơ sở di truyền phân tử hệ nhóm máu Rh (RHD và RHCE)",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Đọc số liệu"
+    ],
+    "case_content": "Dựa vào slide LEC 11 (PDF trang 34–35, 38) về hệ Rh trên nhánh ngắn NST số 1:\n- Gồm hai gen tương đồng: gen D (mã hóa polypeptid D, dài 417 acid amin, ~45,5 kDa) và gen CE (mã hóa cặp C/c và E/e).\n- Hai gen giống nhau 92% trình tự (chỉ khác 36 acid amin).\nCâu 1. Kiểu gen Rh(−) ở mức độ phân tử đại diện cho biến đổi gì ở hai gen trên?\nCâu 2. Hai cặp kháng nguyên C/c và E/e khác nhau nhờ thay đổi hai acid amin nào trên vòng ngoài màng của protein CE (slide 35)?\nCâu 3. Kỹ thuật nào có thể dùng để phát hiện trình tự gen D của thai nhi từ DNA sinh thiết nhung mao màng đệm hoặc chọc ối (slide 38)?",
+    "answer_key": "Câu 1. Đại diện cho sự *vắng mặt (mất) của gen D* và chỉ còn hiện diện 1 gen cấu trúc là CE.\nCâu 2. C = Ser, c = Pro; và E = Pro, e = Ala.\nCâu 3. Kỹ thuật PCR.\nDễ nhầm – Nghĩ gen D và gen CE nằm trên hai nhiễm sắc thể khác nhau.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 34–35 và 38."
+  },
+  {
+    "title": "S23-L11-005 · Di truyền hệ nhóm máu Duffy và liên hệ bệnh sốt rét",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng kiểu gen và kiểu hình hệ nhóm máu Duffy (3 alen: Fyᵃ, Fyᵇ đồng trội; Fy lặn) trích từ LEC 11 (PDF trang 40, PPTX slide 17):\n| Kiểu gen | Kiểu hình |\n|---|---|\n| FyᵃFyᵃ, FyᵃFy | Fy(a+ b−) |\n| FyᵃFyᵇ | Fy(a+ b+) |\n| FyᵇFyᵇ, FyᵇFy | Fy(a− b+) |\n| FyFy | Fy(a− b−) |\nCâu 1. Hệ nhóm máu Duffy là hệ nhóm máu đầu tiên được định vị trên nhiễm sắc thể số mấy (PPTX slide 3)?\nCâu 2. Dựa vào PPTX slide 17, vì sao những người mang kiểu hình Fy(a− b−) lại giảm tỷ lệ mắc bệnh sốt rét?\nCâu 3. Một cặp vợ chồng giả lập có kiểu gen FyᵃFy × FyᵇFy có thể sinh con mang tối đa bao nhiêu loại kiểu hình Duffy? (Liệt kê đủ.)",
+    "answer_key": "Câu 1. Nhiễm sắc thể số 1.\nCâu 2. Vì kháng nguyên Duffy (Fy) đóng vai trò là thụ thể (receptor) để ký sinh trùng sốt rét xâm nhập vào hồng cầu; người không có kháng nguyên Fy làm giảm khả năng xâm nhập đó.\nCâu 3. Sơ đồ lai FyᵃFy × FyᵇFy cho 4 kiểu gen với tỷ lệ bằng nhau (1/4 mỗi loại): FyᵃFyᵇ → Fy(a+ b+); FyᵃFy → Fy(a+ b−); FyᵇFy → Fy(a− b+); FyFy → Fy(a− b−). Vậy sinh được tối đa đủ cả 4 loại kiểu hình Duffy.\nDễ nhầm – Nhầm Fyᵃ trội hoàn toàn so với Fyᵇ (thực tế Fyᵃ và Fyᵇ đồng trội).\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 40; S2.3 - LEC11 - Di truyền nhóm máu.pptx, slide 3 và 17."
+  },
+  {
+    "title": "S23-L11-006 · Di truyền hệ nhóm máu MN–MNSs trong y pháp",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Tính toán"
+    ],
+    "case_content": "Hệ nhóm máu MN (slide LEC 11 PDF trang 41) gồm 2 alen đồng trội M và N (liên kết thêm cặp S, s). Số liệu mẫu ghi trên slide: MM (31,53%), MN (46,5%), NN (21,97%).\nCâu 1. Xét một cặp bố mẹ giả lập có kiểu hình **M × MN**, liệt kê các kiểu gen, kiểu hình và xác suất (%) có thể có ở con.\nCâu 2. Xét cặp **M × N**, con có thể mang kiểu hình nào?\nCâu 3. Nếu mẹ nhóm M, con nhóm N, người đàn ông nhóm M có thể là cha ruột không? Giải thích ngắn gọn.",
+    "answer_key": "Câu 1. MM × MN → 1/2 MM (nhóm M, 50%) và 1/2 MN (nhóm MN, 50%).\nCâu 2. MM × NN → 100% MN (nhóm MN).\nCâu 3. Không thể (bình thường). Vì mẹ MM chỉ truyền alen M; con nhóm N (NN) bắt buộc phải nhận 1 alen N từ cha. Người đàn ông nhóm M (MM) không có alen N để truyền.\nDễ nhầm – Quên rằng M và N là hai alen đồng trội nên người nhóm MN có cả hai kháng nguyên và sinh được giao tử M lẫn N.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 41; S2.3 - LEC11 - Di truyền nhóm máu.pptx, slide 3 và 18."
+  },
+  {
+    "title": "S23-L11-007 · Cấu trúc ba lớp của phức hợp HLA trên nhiễm sắc thể 6p21.3",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Đọc bảng"
+    ],
+    "case_content": "Hệ thống kháng nguyên bạch cầu người (HLA) nằm trên nhánh ngắn nhiễm sắc thể số 6 (6p21.3), gồm ba lớp gen (đã chuyển mã Unicode sạch từ LEC 11 PDF trang 42–43):\n- Lớp I: HLA-B, HLA-C, HLA-A (theo thứ tự từ tâm ra ngoài), gồm 8 exon và 7 intron.\n- Lớp II (HLA-D): chia thành DR, DQ, DP, gồm 5 exon và 4 intron.\n- Lớp III: nằm giữa Lớp I và Lớp II, mã hóa các gen của bổ thể (xen giữa có CYP21A và CYP21B).\nCâu 1. Sắp xếp đúng thứ tự ba gen chính Lớp I tính từ tâm ra xa.\nCâu 2. Theo slide, hai loại tế bào có nhân nào *không* biểu hiện kháng nguyên HLA?\nCâu 3. Nêu ba ứng dụng chính của nghiên cứu HLA theo slide trang 43.",
+    "answer_key": "Câu 1. Từ tâm ra xa: HLA-B → HLA-C → HLA-A.\nCâu 2. Tinh trùng và tế bào trophoblast rau thai.\nCâu 3. Ba ứng dụng: (1) cấy ghép mô/cơ quan (nghiên cứu kháng nguyên phù hợp); (2) y pháp (xác định quan hệ huyết thống); (3) nhân chủng học (chỉ số sinh học).\nDễ nhầm – Nhầm lẫn cấu trúc 8 exon/7 intron (Lớp I) với 5 exon/4 intron (Lớp II) hoặc ghi thứ tự Lớp I là A–B–C từ tâm.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 42–43; LEC11_Handout_Di_Truyen_Nhom_Mau.docx, mục 2.3 (bảng 5)."
+  },
+  {
+    "title": "S23-L11-008 · Sử dụng bảng loại trừ khả năng bố theo hệ ABO",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng loại trừ khả năng bố theo hệ ABO (dựa trên quy luật di truyền bình thường, LEC 11 PDF trang 23):\nXét ba cặp mẹ – con giả lập:\n- Cặp 1: Mẹ O, Con O.\n- Cặp 2: Mẹ A, Con AB.\n- Cặp 3: Mẹ B, Con A.\nCâu 1. Đối chiếu quy luật alen, xác định nhóm máu nào người bố *không thể* có ở từng cặp 1, 2 và 3.\nCâu 2. Trong Cặp 2, alen nào con bắt buộc phải nhận từ bố?\nCâu 3. Nếu một người đàn ông không bị loại trừ ở bảng trên, có thể khẳng định chắc chắn 100% ông ta là cha ruột chỉ bằng nhóm máu ABO không?",
+    "answer_key": "Câu 1. Cặp 1 (Mẹ O, Con O): bố không thể là AB (vì con OO cần 1 alen i từ bố). Cặp 2 (Mẹ A, Con AB): bố không thể là A hoặc O (bố phải có Iᴮ). Cặp 3 (Mẹ B, Con A): bố không thể là B hoặc O (bố phải có Iᴬ).\nCâu 2. Alen Iᴮ (vì mẹ nhóm A không có alen Iᴮ).\nCâu 3. Không thể khẳng định 100%. Nhóm máu ABO chỉ giúp *loại trừ* người không thể là cha ruột, không đủ để khẳng định huyết thống tuyệt đối (muốn khẳng định cần xét nghiệm DNA).\nDễ nhầm – Nghĩ rằng 'không bị loại trừ' đồng nghĩa 'chắc chắn là cha ruột'.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 23; LEC11_Handout_Di_Truyen_Nhom_Mau.docx, mục 3.1 (bảng 6)."
+  },
+  {
+    "title": "S23-L11-009 · Tính xác suất kiểu hình ABO và Rh từ hai cặp dị hợp",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Tính toán"
+    ],
+    "case_content": "Một cặp vợ chồng giả lập có kiểu gen biết chắc như sau:\n- Chồng: **Iᴬi, Dd** (nhóm A, Rh+)\n- Vợ: **Iᴮi, Dd** (nhóm B, Rh+)\n(Hai locus ABO trên NST 9 và Rh trên NST 1 phân ly độc lập; giả sử đều mang alen H đủ hoạt động.)\nCâu 1. Liệt kê tất cả các kiểu hình (kèm xác suất phân số) ở đời con riêng cho hệ ABO.\nCâu 2. Liệt kê các kiểu hình (kèm xác suất phân số) ở đời con riêng cho hệ Rh(D).\nCâu 3. Tính xác suất cặp vợ chồng này sinh một người con mang nhóm máu **O, Rh(−)** và một người con mang nhóm máu **AB, Rh(+)**.",
+    "answer_key": "Câu 1. Iᴬi × Iᴮi → 1/4 IᴬIᴮ (AB), 1/4 Iᴬi (A), 1/4 Iᴮi (B), 1/4 ii (O).\nCâu 2. Dd × Dd → 1/4 DD + 2/4 Dd = 3/4 Rh(+); 1/4 dd = 1/4 Rh(−).\nCâu 3. Vì hai gen phân ly độc lập, ta nhân xác suất:\n- P(O, Rh−) = P(O) × P(Rh−) = (1/4) × (1/4) = 1/16 (= 6,25%).\n- P(AB, Rh+) = P(AB) × P(Rh+) = (1/4) × (3/4) = 3/16 (= 18,75%).\nDễ nhầm – Cộng hai xác suất thay vì nhân khi tính xác suất đồng thời hai tính trạng độc lập.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 13, 34, 37; Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 10 và 17. Cặp vợ chồng là giả lập."
+  },
+  {
+    "title": "S23-L11-010 · Suy luận kiểu gen bố mẹ từ các con có nhóm O và AB",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Suy luận phả hệ"
+    ],
+    "case_content": "Một gia đình giả lập (giả định không có đột biến hay kiểu hình Bombay):\n- Bố nhóm máu A.\n- Mẹ nhóm máu B.\n- Người con thứ nhất nhóm máu O.\nCâu 1. Xác định chính xác kiểu gen ABO của bố và mẹ. Giải thích từng bước từ dữ kiện con nhóm O.\nCâu 2. Cặp bố mẹ này có thể sinh người con thứ hai nhóm máu AB không? Tính xác suất.\nCâu 3. Nêu điều kiện giả định quan trọng ta đã dùng khi kết luận chắc chắn kiểu gen bố là Iᴬi và mẹ là Iᴮi.",
+    "answer_key": "Câu 1. Bố là **Iᴬi**, mẹ là **Iᴮi**. Vì con nhóm O (kiểu gen ii) phải nhận 1 alen i từ bố và 1 alen i từ mẹ; kết hợp kiểu hình bố là A (có Iᴬ) và mẹ là B (có Iᴮ) nên suy ra duy nhất Iᴬi và Iᴮi.\nCâu 2. Có thể. Từ Iᴬi × Iᴮi, xác suất sinh con IᴬIᴮ (nhóm AB) = 1/4 (= 25%).\nCâu 3. Giả định không có đột biến mới, không phải kiểu hình Bombay (hh che lấp gen A/B làm biểu hiện giả O) và quan hệ huyết thống bố mẹ sinh học là đúng.\nDễ nhầm – Nghĩ rằng bố A và mẹ B chỉ có thể sinh con A, B hoặc AB mà không thể sinh con O.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 13, 25; Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 10. Gia đình là giả lập."
+  },
+  {
+    "title": "S23-L11-011 · Giải thích phả hệ gia đình có kiểu hình hiếm Bombay",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Suy luận phả hệ"
+    ],
+    "case_content": "Dựa trên phả hệ gia đình Bombay trong tài liệu LEC 11 (PDF trang 30):\n- Mẹ (II-5): biểu hiện kiểu hình giả 'O', kiểu gen `(hh, Iᴮi, Sese)`.\n- Bố (giả định Hh, Iᴬi) sinh được người con (III-1) mang kiểu gen `(Hh, IᴬIᴮ, sese)`.\nCâu 1. Vì sao mẹ II-5 mang alen Iᴮ nhưng xét nghiệm ABO thông thường lại biểu hiện giả nhóm 'O'?\nCâu 2. Người con III-1 có kiểu hình nhóm máu ABO gì và là người tiết hay không tiết?\nCâu 3. Giải thích cơ chế tương tác gen nào giúp alen Iᴮ từ mẹ bỗng 'hiện hình' trở lại ở đời con III-1.",
+    "answer_key": "Câu 1. Mẹ II-5 mang kiểu gen đồng hợp lặn **hh** ở locus H (NST 19) nên không tổng hợp được kháng nguyên H (tiền chất bắt buộc). Do đó enzym của alen Iᴮ không có chất nền để gắn thêm đường tạo kháng nguyên B → biểu hiện giả nhóm 'O' (áp chế/át chế lặn).\nCâu 2. Con III-1 có kiểu hình nhóm máu **AB** (vì có mặt H, lại có cả Iᴬ và Iᴮ). Do mang kiểu gen **sese**, con là người *không tiết* (kháng nguyên AB chỉ có trên hồng cầu).\nCâu 3. Con III-1 nhận được alen trội **H** từ bố nên tái lập khả năng tạo tiền chất H; khi kết hợp với alen Iᴮ nhận từ mẹ và Iᴬ từ bố, cả hai kháng nguyên A và B đều được biểu hiện đầy đủ (nhóm AB).\nDễ nhầm – Nhìn mẹ giả 'O' sinh con AB liền vội kết luận sai quan hệ huyết thống mẹ – con.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 25–26, 29–30; LEC11_Handout_Di_Truyen_Nhom_Mau.docx, mục 1.4 (hình 2)."
+  },
+  {
+    "title": "S23-L11-012 · Tính xác suất sinh con nhóm máu khác biệt ở cặp lai A₁/A₂",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Tính toán"
+    ],
+    "case_content": "Dựa vào bảng 10 kiểu gen – 6 kiểu hình mở rộng A₁, A₂ trên slide LEC 11 (PDF trang 14):\n- `Iᴬ¹` trội so với `Iᴬ²` và `i`; `Iᴬ²` trội so với `i`; cả hai đồng trội với `Iᴮ`.\nXét một cặp vợ chồng giả lập: chồng `Iᴬ¹Iᴬ²` (nhóm A₁) × vợ `Iᴬ²Iᴮ` (nhóm A₂B).\nCâu 1. Liệt kê tất cả các kiểu gen có thể có ở đời con (kèm tỷ lệ phân số).\nCâu 2. Xác định kiểu hình tương ứng (trong 6 kiểu hình: A₁, A₂, B, A₁B, A₂B, O) cho từng kiểu gen.\nCâu 3. Tính xác suất sinh một người con mang kiểu hình **A₂**.",
+    "answer_key": "Câu 1. Phép lai `Iᴬ¹Iᴬ² × Iᴬ²Iᴮ` tạo 4 tổ hợp bằng nhau (1/4 mỗi loại): `Iᴬ¹Iᴬ²`, `Iᴬ¹Iᴮ`, `Iᴬ²Iᴬ²`, `Iᴬ²Iᴮ`.\nCâu 2. `Iᴬ¹Iᴬ²` → **A₁**; `Iᴬ¹Iᴮ` → **A₁B**; `Iᴬ²Iᴬ²` → **A₂**; `Iᴬ²Iᴮ` → **A₂B**.\nCâu 3. Xác suất sinh con kiểu hình **A₂** là **1/4** (= 25%).\nDễ nhầm – Xếp `Iᴬ¹Iᴬ²` vào kiểu hình A₂ (thực tế A₁ trội so với A₂ nên biểu hiện kiểu hình A₁).\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 14; S2.3 - LEC11 - Di truyền nhóm máu.pptx, slide 7. Cặp vợ chồng là giả lập."
+  },
+  {
+    "title": "S23-L11-013 · So sánh hai kiểu bất đồng mẹ – con ABO và Rh",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "So sánh"
+    ],
+    "case_content": "Slide LEC 11 (PDF trang 36, 39, 48) đối chiếu hai tình huống bất đồng nhóm máu mẹ – con:\n- Tình huống 1: Mẹ A, thai B; hoặc mẹ O, thai A/B.\n- Tình huống 2: Mẹ Rh(−), bố Rh(+), con thứ nhất Rh(+), con thứ hai Rh(+).\nCâu 1. Vì sao trong Tình huống 1, cặp mẹ A – thai B hầu như ít nguy hiểm hơn cặp mẹ O – thai A/B?\nCâu 2. Trong Tình huống 2, giải thích vì sao con thứ nhất Rh(+) thường ít tai biến nhưng con thứ hai Rh(+) lại nguy cơ rất cao.\nCâu 3. Kể tên ít nhất ba dấu hiệu ở thai nhi hoặc trẻ sơ sinh bị tan máu do bất đồng Rh theo slide PDF trang 36.",
+    "answer_key": "Câu 1. Ở cặp mẹ A – thai B, kháng thể anti-B thường thuộc loại IgM, kích thước quá lớn không đi qua được màng nhau thai. Ở cặp mẹ O – thai A/B, một số trường hợp có kháng thể miễn dịch IgG đi qua nhau thai (có thể gây sẩy thai sớm hoặc tan máu nhẹ).\nCâu 2. Lần mang thai đầu, mẹ Rh(−) chưa có sẵn anti-D; lúc mang thai/chuyển dạ, hồng cầu con Rh(+) kích thích mẹ sinh kháng thể IgG anti-D. Sang lần mang thai thứ hai với thai Rh(+), IgG anti-D đã có sẵn qua nhau thai làm ngưng kết và phá hủy hồng cầu thai.\nCâu 3. Theo slide PDF trang 36: trên thai nhi có gan lách to, tim to, dịch ổ bụng; ở trẻ sơ sinh có thiếu máu, vàng da (tăng bilirubin), gan lách to, phù nề toàn thân nặng, khó thở.\nDễ nhầm – Nghĩ rằng bất đồng mẹ – con ABO luôn nặng tương đương bất đồng Rh.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 36, 39, 48."
+  },
+  {
+    "title": "S23-L11-014 · Xác suất thai nhi Rh(+) ở cặp bố Rh(+) dị hợp và mẹ Rh(−)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Tính toán"
+    ],
+    "case_content": "Xét hai gia đình giả lập có nguy cơ bất đồng hệ Rh(D):\n- Gia đình 1: Bố có kiểu gen **DD** (Rh+), mẹ **dd** (Rh−).\n- Gia đình 2: Bố có kiểu gen **Dd** (Rh+), mẹ **dd** (Rh−).\nCâu 1. Tính xác suất mang thai con **Rh(+)** ở mỗi lần sinh tại Gia đình 1 và Gia đình 2.\nCâu 2. Ở Gia đình 2, nếu đã sinh 2 người con, tính xác suất để *cả hai người con đều là Rh(−)* (biến cố độc lập).\nCâu 3. Tại sao khi chỉ biết kiểu hình 'bố Rh(+)', ta chưa thể tính chính xác ngay 100% hay 50% nếu chưa biết kiểu gen DD hay Dd của bố?",
+    "answer_key": "Câu 1. Gia đình 1 (DD × dd): 100% con Dd → Rh(+). Gia đình 2 (Dd × dd): 1/2 Dd (Rh+) và 1/2 dd (Rh−) → xác suất con Rh(+) là 50% (1/2).\nCâu 2. Ở Gia đình 2, mỗi lần sinh con Rh(−) có xác suất 1/2. Xác suất cả hai con đều Rh(−) = (1/2) × (1/2) = 1/4 (= 25%).\nCâu 3. Vì kiểu hình Rh(+) ứng với cả hai kiểu gen **DD** (sinh 100% con Rh+) và **Dd** (sinh 50% con Rh+). Cần xét nghiệm di truyền/phả hệ để phân biệt DD và Dd (nhưng với thai nhi có thể xác định gen RHD bằng PCR theo slide 38).\nDễ nhầm – Mặc định mọi người bố Rh(+) đều mang kiểu gen đồng hợp trội DD.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 37–38, 48. Hai gia đình là giả lập."
+  },
+  {
+    "title": "S23-L11-015 · Ứng dụng liên kết gen của hệ HLA vùng Lớp III (CYP21A/B)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Slide LEC 11 (PDF trang 42–43) mô tả vùng gen HLA nằm trên 6p21.3 gồm ba lớp:\n- Lớp I (HLA-B, C, A): chi phối biểu hiện kháng nguyên trên tế bào T (và tế bào có nhân).\n- Lớp II (HLA-D: DR, DQ, DP): chi phối biểu hiện kháng nguyên trên tế bào B (tế bào trình diện kháng nguyên).\n- Lớp III: nằm giữa Lớp I và II, chứa gen bổ thể và xen giữa có **CYP21A** và **CYP21B** mã hóa enzym tổng hợp hormon thượng thận.\nCâu 1. Nêu điểm khác nhau về vị trí tế bào biểu hiện chính giữa sản phẩm Lớp I và Lớp II theo slide trang 42.\nCâu 2. Vì sao tinh trùng và tế bào trophoblast rau thai *không* biểu hiện HLA lại mang ý nghĩa bảo vệ sinh học quan trọng (liên hệ handout)?\nCâu 3. Kể tên hai hệ nhóm máu phụ ở PPTX slide 3 có *liên kết* với hệ thống HLA.",
+    "answer_key": "Câu 1. Theo slide trang 42, gen Lớp I biểu hiện trên hầu hết tế bào có nhân (tế bào T); gen Lớp II (HLA-D) biểu hiện trên tế bào B (và tế bào trình diện kháng nguyên).\nCâu 2. Giúp bảo vệ phôi/thai (mang một nửa vật liệu di truyền từ cha) tránh bị hệ miễn dịch của mẹ nhận diện là lạ và thải loại trong thai kỳ.\nCâu 3. Hệ nhóm máu **Chido** (Harris, 1967) và **Rodgers** (Longster & Giles, 1976).\nDễ nhầm – Cho rằng mọi gen trong vùng HLA 6p21.3 đều chỉ mã hóa kháng nguyên trên màng bạch cầu.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 42–43; S2.3 - LEC11 - Di truyền nhóm máu.pptx, slide 3 và 19–20; LEC11_Handout_Di_Truyen_Nhom_Mau.docx, mục 2.3."
+  },
+  {
+    "title": "S23-L11-016 · Giải thích số lượng tổ hợp haplotyp và kiểu gen phức hợp Rh",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Tính toán"
+    ],
+    "case_content": "Slide LEC 11 (PDF trang 34, PPTX slide 16) liệt kê 8 tổ hợp haplotyp cơ bản của ba cặp kháng nguyên liên kết chặt D/d, C/c, E/e: `DCE, DCe, DcE, dCE, Dce, dce, dCe, dcE`.\nCâu 1. Kiểm chứng bằng công thức tổ hợp lặp `n(n+1)/2` với `n = 8` để ra con số **36 kiểu gen** ghi trên slide.\nCâu 2. Tại sao trên thực tế, khi tính thêm các biến thể alen yếu/hiếm (Dᵘ, Dʷ; Cʷ, Cˣ, Cᵘ, Cᵍ; Eʷ, Eᵘ, Eᵀ...), số lượng kiểu gen có thể lên tới khoảng 100?\nCâu 3. Trong 8 tổ hợp haplotyp trên, có bao nhiêu tổ hợp quy định kiểu hình **Rh(D) dương tính** nếu đứng ở trạng thái đồng hợp hoặc kết hợp với d?",
+    "answer_key": "Câu 1. Với n = 8 haplotyp, số kiểu gen lưỡng bội (không phân biệt thứ tự bố/mẹ) = 8 × (8 + 1) / 2 = 8 × 9 / 2 = 36 kiểu gen — khớp chính xác với con số 36 trên slide.\nCâu 2. Do locus phức hợp có thêm nhiều biến thể alen của D, C, E làm tăng số tổ hợp haplotyp (n tăng lên), kéo theo số kiểu gen tăng nhanh.\nCâu 3. Có 4 tổ hợp mang gen **D**: `DCE`, `DCe`, `DcE` và `Dce` (4 tổ hợp còn lại `dCE, dCe, dcE, dce` không có D nên là d).\nDễ nhầm – Tính 8 × 8 = 64 mà quên gộp các cặp giống nhau về thành phần (như DCe/dce và dce/DCe là cùng 1 kiểu gen).\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 34; S2.3 - LEC11 - Di truyền nhóm máu.pptx, slide 16."
+  },
+  {
+    "title": "S23-L11-017 · Bài toán phả hệ tích hợp hai hệ ABO và Rh(D)",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Suy luận phả hệ"
+    ],
+    "case_content": "Xét một phả hệ gia đình giả lập qua 3 thế hệ (giả định không có đột biến và tất cả đều mang ít nhất một alen H):\n- Ông nội: nhóm A, Rh(+); Bà nội: nhóm O, Rh(+).\n- Bố (con của ông bà nội): nhóm A, Rh(−).\n- Mẹ: nhóm AB, Rh(+); biết bố ruột của mẹ có nhóm máu Rh(−).\nCâu 1. Liệt kê chính xác kiểu gen (cả ABO và Rh) của **Bố** và **Mẹ** từ các dữ kiện phả hệ trên.\nCâu 2. Tính xác suất để cặp Bố × Mẹ này sinh một người con mang nhóm máu **B, Rh(−)**.\nCâu 3. Cặp Bố × Mẹ này có thể sinh con nhóm máu **O** hay không? Giải thích ngắn gọn.",
+    "answer_key": "Câu 1. **Bố**: do bà nội nhóm O (ii) nên bố (nhóm A) bắt buộc có kiểu gen **Iᴬi**; bố Rh(−) nên kiểu gen **dd**. Vậy bố: **Iᴬi, dd**.\n**Mẹ**: nhóm AB nên kiểu gen **IᴬIᴮ**; mẹ Rh(+) nhưng nhận 1 alen d từ bố ruột của mẹ (dd) nên mẹ có kiểu gen **Dd**. Vậy mẹ: **IᴬIᴮ, Dd**.\nCâu 2. Riêng hệ ABO (`Iᴬi × IᴬIᴮ`): các kiểu gen con là `IᴬIᴬ` (A), `IᴬIᴮ` (AB), `Iᴬi` (A), `Iᴮi` (B) → P(B) = 1/4.\nRiêng hệ Rh (`dd × Dd`): `Dd` (Rh+) và `dd` (Rh−) → P(Rh−) = 1/2.\nXác suất con **B, Rh(−)** = (1/4) × (1/2) = **1/8 (= 12,5%)**.\nCâu 3. Không thể sinh con nhóm O. Vì mẹ là `IᴬIᴮ` không có alen `i` để truyền cho con.\nDễ nhầm – Quên khai thác dữ kiện 'bà nội nhóm O' và 'bố của mẹ Rh(−)' để xác định trạng thái dị hợp của bố và mẹ.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 13, 34, 37; Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 10 và 17. Phả hệ là giả lập."
+  },
+  {
+    "title": "S23-L11-018 · Giám định y pháp kết hợp cả hai hệ ABO và MN",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Trong một tình huống giám định huyết thống giả lập (không xét đột biến hay Bombay):\n- Mẹ: nhóm máu **A, M**.\n- Đứa trẻ: nhóm máu **O, MN**.\n- Hai người đàn ông bị nghi ngờ: Ông X (**B, M**) và Ông Y (**O, MN**).\nCâu 1. Nếu chỉ dùng *duy nhất* hệ ABO (bảng loại trừ bố trang 23), có loại trừ được Ông X hay Ông Y không? Giải thích.\nCâu 2. Khi phối hợp thêm hệ **MN** (alen đồng trội M, N), kết luận loại trừ thay đổi như thế nào?\nCâu 3. Ngay cả khi Ông Y không bị loại trừ ở cả hai hệ ABO và MN, có thể khẳng định 100% Ông Y là cha ruột không? Nêu giới hạn và xét nghiệm hiện đại hơn (kết nối LEC 11).",
+    "answer_key": "Câu 1. Riêng hệ ABO: Mẹ A, Con O → bố có thể là A, B hoặc O (chỉ loại AB). Cả Ông X (nhóm B, có thể Iᴮi) và Ông Y (nhóm O, ii) đều *không bị loại trừ*.\nCâu 2. Phối hợp hệ MN: Mẹ M (MM) chỉ truyền alen M; con MN phải nhận alen **N** từ cha. Ông X (MM) *không có alen N* nên bị **loại trừ**. Ông Y (MN) có alen N nên không bị loại trừ.\nCâu 3. Vẫn *chưa thể khẳng định 100%* Ông Y là cha ruột, vì nhiều người đàn ông khác trong quần thể cũng mang nhóm O, MN (hoặc B, MN; A, MN...). Các hệ nhóm máu kinh điển dùng để loại trừ; muốn khẳng định huyết thống cần phân tích dấu ấn đa hình cao hơn như HLA hoặc xét nghiệm DNA phân tử.\nDễ nhầm – Kết luận quá sớm chỉ từ một hệ ABO hoặc xem 'không bị loại trừ' là 'khẳng định 100%'.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 23, 41, 43. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L11-019 · Phát hiện giả định ẩn khi con nhóm AB xuất hiện ở cặp B × O",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Bảng loại trừ bố trên slide LEC 11 (PDF trang 23) ghi: nếu con nhóm **AB** và mẹ nhóm **O** thì bình thường không xảy ra. Xét một tình huống giả lập: Mẹ được ghi trên phiếu là nhóm **O**, bố nhóm **A**, con sinh ra nhóm **AB**.\nCâu 1. Nếu chấp nhận hai giả định cổ điển (phiếu định nhóm ABO thường quy đúng hoàn toàn và không có tương tác gen khác), tại sao cặp Mẹ O × Bố A lại không giải thích được con nhóm AB?\nCâu 2. Dựa vào kiến thức tương tác gen Hh (LEC 11 PDF trang 25–30), nêu một giả thuyết di truyền hợp lý giúp chính người mẹ sinh học đó 'trông như nhóm O' nhưng thực tế vẫn truyền alen **Iᴮ** cho con.\nCâu 3. Nêu xét nghiệm huyết thanh học bổ sung (trên huyết tương mẹ) để kiểm chứng giả thuyết trên.",
+    "answer_key": "Câu 1. Theo di truyền cổ điển 1 locus, mẹ O (ii) không có alen Iᴮ và bố A (IᴬIᴬ hoặc Iᴬi) cũng không có alen Iᴮ, nên con không có nguồn nhận alen Iᴮ để tạo nhóm AB.\nCâu 2. Giả thuyết kiểu hình **Bombay** ở mẹ: mẹ mang kiểu gen đồng hợp lặn **hh** (NST 19) kèm mang alen **Iᴮ** (ví dụ hh, Iᴮi hoặc hh, IᴬIᴮ). Vì thiếu H nên mẹ biểu hiện giả nhóm 'O' khi định nhóm ABO thường quy; khi kết hợp với bố (H_, Iᴬ_), con nhận được alen **H** từ bố, **Iᴬ** từ bố và **Iᴮ** từ mẹ → biểu hiện nhóm **AB** bình thường.\nCâu 3. Thử phản ứng huyết thanh mẹ với **hồng cầu mẫu O** (mang kháng nguyên H): nếu mẹ thuộc kiểu hình Bombay sẽ xuất hiện *ngưng kết dương tính* do có kháng thể anti-H (ngoài anti-A và anti-B). Ngoài ra có thể kiểm tra di truyền phân tử locus Hh và ABO.\nDễ nhầm – Vội quy kết sai huyết thống hoặc nhầm mẫu mà bỏ quên cơ chế át chế lặn Bombay.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 23, 25–26, 30. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L11-020 · Dự đoán xác suất mắc và liên hệ di truyền bệnh từ hai alen liên kết",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC11",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Xét một tình huống giả lập kết hợp hai hệ gen được nêu trong LEC 11:\n- Cặp vợ chồng có kiểu gen **FyᵃFy × FyᵃFyᵇ** (hệ Duffy trên NST 1) và **Iᴬi × ii** (hệ ABO trên NST 9).\n- Giả sử cả hai cùng có Hh đủ hoạt động và bố mẹ có kiểu hình **H_**. Tuy nhiên ở một kịch bản biến đổi đơn lẻ, cả bố và mẹ đều mang kiểu gen **Hh**.\nCâu 1. Trong điều kiện mặc định (đủ H), tính xác suất để cặp vợ chồng sinh một người con mang **kiểu hình A, Fy(a− b+)**.\nCâu 2. Trong kịch bản cả bố và mẹ đều là **Hh** (hai locus Hh và ABO phân ly độc lập), tính xác suất sinh con mang **kiểu hình Bombay (hh)**.\nCâu 3. Từ xác suất đó, tính lại xác suất con biểu hiện đồng thời **nhóm máu A (có H) và Fy(a− b+)** khi cả bố và mẹ đều là Hh.",
+    "answer_key": "Câu 1. Riêng hệ ABO (`Iᴬi × ii`): 1/2 Iᴬi (A), 1/2 ii (O) → P(A) = 1/2.\nRiêng hệ Duffy (`FyᵃFy × FyᵃFyᵇ`): các tổ hợp con là `FyᵃFyᵃ` (a+b−), `FyᵃFyᵇ` (a+b+), `FyᵃFy` (a+b−), `FyᵇFy` (a−b+) → P(Fy(a−b+)) = 1/4.\nNhân xác suất (độc lập NST 9 và NST 1): P(A, Fy(a−b+)) = (1/2) × (1/4) = **1/8 (= 12,5%)**.\nCâu 2. `Hh × Hh` → 1/4 HH + 2/4 Hh (= 3/4 có H) và **1/4 hh** (kiểu hình Bombay = 25%).\nCâu 3. Để biểu hiện nhóm A thật (không bị át chế Bombay), con cần cả `H_` (3/4), `Iᴬi` (1/2) và `FyᵇFy` (1/4):\nP = (3/4) × (1/2) × (1/4) = **3/32 (= 9,375%)**.\nDễ nhầm – Quên nhân thêm yếu tố P(H_) = 3/4 khi bài chuyển sang kịch bản bố mẹ dị hợp Hh × Hh.\nNguồn cho câu 1–3 – LEC 11. Sinh học di truyền nhóm máu.pdf, trang 13, 25, 31, 40; S2.3 - LEC11 - Di truyền nhóm máu.pptx, slide 4 và 17. Tình huống lai là giả lập."
+  }
+]

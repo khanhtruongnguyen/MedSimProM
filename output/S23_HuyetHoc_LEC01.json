@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L01-001 · Thay đổi vị trí sinh máu qua các lứa tuổi",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Đọc bảng"
+    ],
+    "case_content": "Sinh viên Y2 quan sát biểu đồ vị trí sinh máu theo tuổi (mốc 0 là lúc sinh) và ghi lại ba thời điểm giả lập dưới đây.\n| Thời điểm | Cơ quan tạo máu nổi bật |\n|---|---|\n| Tháng thứ 2 thai kỳ | Túi noãn hoàng đang giảm nhanh, gan bắt đầu tăng mạnh |\n| Tháng thứ 5 thai kỳ | Gan đạt đỉnh khoảng 75–80%, lách đạt đỉnh khoảng 20–25%, tủy xương bắt đầu tăng |\n| Người 35 tuổi | Chủ yếu ở xương sống, xương ức, xương sườn; xương chày và xương đùi đã giảm về 0 |\nCâu 1. Xác định giai đoạn sinh máu nổi bật ở từng thời điểm trên.\nCâu 2. Ở người 35 tuổi, vì sao lấy mẫu tủy ở thân xương chày lại không phản ánh tốt khả năng tạo máu bình thường?\nCâu 3. Kể tên hai vị trí xương dẹt hoặc xương trục còn duy trì tủy đỏ ở người trưởng thành.",
+    "answer_key": "Câu 1. Ba thời điểm tương ứng lần lượt với: giai đoạn phôi sớm (chuyển từ túi noãn hoàng sang gan), giai đoạn giữa thai kỳ (gan và lách chiếm ưu thế, tủy xương bắt đầu tham gia) và giai đoạn trưởng thành (tủy xương trục đảm nhiệm).\nDựa trên biểu đồ, tháng thứ 2 là lúc hoạt động của túi noãn hoàng đi xuống còn gan đi lên; tháng thứ 5 gan và lách đạt đỉnh trước khi nhường dần cho tủy xương; đến 35 tuổi, các xương dài như xương chày và xương đùi không còn tạo máu đáng kể.\nCâu 2. Vì ở người trưởng thành, tủy đỏ ở thân các xương dài đã dần bị thay thế bởi tủy vàng (mô mỡ), không còn chức năng tạo máu chính.\nTheo sách, khi trẻ lớn lên, chỉ có tủy đỏ giữ vai trò sinh máu; nếu lấy mẫu ở thân xương chày của người 35 tuổi sẽ chủ yếu gặp mô mỡ và không đại diện cho khoang tạo máu đang hoạt động.\nCâu 3. Các vị trí còn duy trì tủy đỏ ở người trưởng thành gồm đốt sống (xương sống), xương ức, xương sườn (ngoài ra còn xương sọ, xương chậu theo sách).\nDễ nhầm – Nghĩ rằng mọi xương ở người lớn đều còn tủy đỏ như trẻ sơ sinh.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 3 (biểu đồ vị trí sinh máu theo tuổi); sách/Bai-07-Sinh-ly-mau.md, dòng 96–98 (mục 3.3.1); Handout_LEC1_Sinh_mau_binh_thuong.docx, mục 1. Dữ kiện ba mốc thời điểm là tóm tắt minh họa."
+  },
+  {
+    "title": "S23-L01-002 · Phân tầng bốn loại tế bào nguồn sinh máu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Phân loại"
+    ],
+    "case_content": "Trong bài thực hành về tế bào gốc tạo máu, giảng viên đưa danh sách bốn mẫu tế bào giả lập kèm khả năng tạo dòng:\n| Mẫu | Khả năng biệt hóa ghi nhận |\n|---|---|\n| X | Chỉ tạo được hồng cầu trưởng thành (BFU-E, CFU-E) |\n| Y | Tạo được cả hai dòng bạch cầu hạt và đại thực bào (CFU-GM) |\n| Z | Bao quát tất cả các dòng tế bào máu, có dấu ấn CD34 |\n| T | Định hướng nhánh tủy, tạo bạch cầu hạt, hồng cầu, mono và mẫu tiểu cầu (CFU-GEMM) |\nCâu 1. Xếp mỗi mẫu X, Y, Z, T vào đúng một trong bốn loại tế bào nguồn sinh máu theo bài giảng.\nCâu 2. Sắp xếp bốn mẫu theo thứ tự từ kém biệt hóa nhất (sớm nhất) đến biệt hóa sâu nhất.\nCâu 3. Theo bài giảng, tế bào nguồn sinh máu chiếm tỷ lệ bao nhiêu trong tủy xương và so với máu ngoại vi thì khác nhau thế nào?",
+    "answer_key": "Câu 1. Phân loại đúng gồm: Z là tế bào nguồn vạn năng (pluripotential stem cell); T là tế bào nguồn đa năng (multipotential stem cell); Y là tế bào nguồn hai dòng (bipotential stem cell); X là tế bào nguồn một dòng (unipotential stem cell).\nMỗi nhóm được phân biệt dựa trên số lượng dòng tế bào mà tế bào đó còn khả năng sinh ra.\nCâu 2. Thứ tự từ sớm nhất đến biệt hóa sâu nhất là: Z → T → Y → X.\nCàng đi sâu vào quá trình phát triển, tế bào gốc càng thu hẹp phạm vi biệt hóa (từ tất cả các dòng máu xuống nhóm tủy, xuống hai dòng, rồi một dòng duy nhất).\nCâu 3. Trong tủy xương, tế bào nguồn sinh máu chỉ chiếm khoảng 0,01–0,05% tổng số tế bào tủy. Ở máu ngoại vi, tỷ lệ này rất ít, chỉ bằng khoảng 1/100 số lượng tế bào nguồn trong tủy xương.\nDễ nhầm – Nhầm CFU-GEMM là tế bào vạn năng; thực tế CFU-GEMM đã định hướng nhánh tủy nên không tạo dòng lympho (CFU-L).\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 5–6. Dữ kiện bốn ký hiệu mẫu X, Y, Z, T là giả lập."
+  },
+  {
+    "title": "S23-L01-003 · Sắp thứ tự trưởng thành dòng hồng cầu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Sắp thứ tự"
+    ],
+    "case_content": "Một sinh viên xáo trộn các thẻ mô tả hình thái tế bào dòng hồng cầu (kèm ký hiệu A–E) như sau:\n| Thẻ | Mô tả đặc điểm |\n|---|---|\n| A | Không còn nhân, còn vết tích lưới (ARN ribosom), tổng hợp rất ít hemoglobin |\n| B | Bào tương rất ưa base (xanh tím đậm) do nhiều ribosom |\n| C | Hình đĩa lõm hai mặt, không nhân, gần như không còn bào quan |\n| D | Bào tương màu pha trộn giữa xanh tím và hồng (đa sắc), vẫn còn phân bào |\n| E | Bào tương ưa acid (hồng rõ), nhân cô đặc chuẩn bị bị đẩy ra ngoài |\nCâu 1. Sắp xếp các thẻ A–E theo đúng trình tự trưởng thành từ sớm đến muộn.\nCâu 2. Trong chuỗi trên, thẻ nào đánh dấu giai đoạn cuối cùng tế bào còn phân bào?\nCâu 3. Giải thích vì sao bào tương đổi màu từ ưa base (thẻ B) sang ưa acid (thẻ E).",
+    "answer_key": "Câu 1. Thứ tự đúng là: B → D → E → A → C (tương ứng nguyên hồng cầu ưa base → nguyên hồng cầu đa sắc → nguyên hồng cầu ưa acid → hồng cầu lưới → hồng cầu trưởng thành).\nKích thước tế bào giảm dần, nhân cô đặc rồi bị đẩy ra ngoài ở giai đoạn ưa acid, sau đó vết tích nhân/bào quan biến mất dần để thành hồng cầu chín.\nCâu 2. Thẻ D (nguyên hồng cầu đa sắc) là giai đoạn cuối cùng tế bào còn khả năng phân bào.\nTừ giai đoạn ưa acid trở đi, tế bào không phân bào nữa mà chỉ hoàn tất quá trình chín và đẩy nhân.\nCâu 3. Bào tương đổi từ xanh tím sang hồng do giảm dần ribosom (chứa ARN bắt màu ưa base) và tăng dần lượng hemoglobin (bắt màu ưa acid/hồng).\nỞ giai đoạn đa sắc (D), hai thành phần cùng hiện diện tạo màu pha trộn; đến ưa acid (E), hemoglobin chiếm ưu thế nên bào tương ngả hồng rõ.\nDễ nhầm – Cho rằng hồng cầu lưới đã hoàn toàn ngừng tổng hợp hemoglobin; thực tế hồng cầu lưới vẫn còn ít ribosom và ti thể nên tổng hợp một lượng rất ít Hb.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 8; sách/Bai-07-Sinh-ly-mau.md, dòng 112–120 (mục 3.3.3); Handout_LEC1_Sinh_mau_binh_thuong.docx, mục 04."
+  },
+  {
+    "title": "S23-L01-004 · Nhận diện đặc điểm mẫu tiểu cầu trong tủy xương",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Nhận diện hình thái"
+    ],
+    "case_content": "Bảng sau ghi lại số liệu quan sát giả lập của ba loại mẫu tiểu cầu trong một tiêu bản tủy xương bình thường:\n| Loại tế bào | Tỷ lệ trong nhóm mẫu tiểu cầu | Tỷ lệ nhân/bào tương | Đặc điểm bào tương |\n|---|---|---|---|\n| 1 | 5% | > 1 | Rất ưa base, chưa có hạt |\n| 2 | 15% | ≈ 1 | Ưa base nhẹ hơn, chưa có hạt |\n| 3 | Nhóm còn lại | Nhỏ hơn nhiều | Ưa acid, nhiều hạt tím, nhân chia nhiều múi |\nCâu 1. Gọi tên đúng ba giai đoạn mẫu tiểu cầu 1, 2 và 3 theo bài giảng.\nCâu 2. Làm thế nào để phân biệt mẫu tiểu cầu có hạt chưa sinh tiểu cầu với mẫu tiểu cầu có hạt đang sinh tiểu cầu?\nCâu 3. Trung bình một mẫu tiểu cầu trưởng thành giải phóng bao nhiêu tiểu cầu và đời sống tiểu cầu là bao lâu?",
+    "answer_key": "Câu 1. Theo đúng thứ tự phát triển: loại 1 là nguyên mẫu tiểu cầu (megakaryoblast); loại 2 là mẫu tiểu cầu ưa base; loại 3 là mẫu tiểu cầu có hạt.\nNguyên mẫu tiểu cầu kích thước 20–50 µm, chiếm khoảng 5%, nhân lớn (>1) và bào tương chưa hạt. Sang mẫu tiểu cầu ưa base (15%), tế bào to hơn và tỷ lệ nhân/bào tương giảm về xấp xỉ 1. Sau đó xuất hiện hạt tím và nhân chia nhiều múi ở giai đoạn có hạt.\nCâu 2. Dựa vào sự nguyên vẹn của màng bào tương.\nMẫu tiểu cầu có hạt chưa sinh tiểu cầu có màng bào tương còn nguyên vẹn. Khi bước sang giai đoạn đang sinh tiểu cầu, màng bào tương rách nhiều đoạn để giải phóng tiểu cầu ra ngoài; phóng thích hết chỉ còn nhân trơ thoái hóa.\nCâu 3. Theo bài giảng LEC 1, trung bình một mẫu tiểu cầu phóng thích khoảng 3.000–4.000 tiểu cầu (đường kính 2–5 µm), và đời sống tiểu cầu khoảng 8–10 ngày.\nGhi chú đối chiếu: sách Sinh lý máu (mục 6.2) nêu khoảng 6.000 tiểu cầu/mẫu tiểu cầu; khi ôn theo bài giảng LEC 1 dùng mốc 3.000–4.000.\nDễ nhầm – Nghĩ tiểu cầu có nhân nhỏ; thực tế tiểu cầu là mảnh bào tương không có nhân, còn nhân mẫu tiểu cầu ở lại tủy và thoái hóa.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 11–13; sách/Bai-07-Sinh-ly-mau.md, dòng 576–584 (mục 6.2). Bảng trình bày là tóm tắt minh họa."
+  },
+  {
+    "title": "S23-L01-005 · Phân bố tiểu cầu giữa máu ngoại vi và lách",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Tính toán"
+    ],
+    "case_content": "Một mẫu máu tĩnh mạch giả lập của người trưởng thành có số lượng tiểu cầu (PLT) đo được là 240 × 10⁹/L và thể tích máu toàn phần giả định là 5 L.\nTheo bài giảng, bình thường chỉ có 2/3 tổng lượng tiểu cầu lưu hành ở máu ngoại vi, còn 1/3 tích tụ ở lách.\nCâu 1. Tính tổng số tiểu cầu đang lưu hành trong toàn bộ 5 L máu ngoại vi.\nCâu 2. Ước tính số tiểu cầu đang được tích tụ trong lách và tổng lượng tiểu cầu trong hai khoang (máu + lách).\nCâu 3. Đối chiếu nồng độ PLT = 240 × 10⁹/L với khoảng tham chiếu trong bài giảng LEC 1.",
+    "answer_key": "Câu 1. Tổng số tiểu cầu lưu hành trong máu ngoại vi = Nồng độ PLT × Thể tích máu = (240 × 10⁹/L) × 5 L = 1.200 × 10⁹ tiểu cầu (= 1,2 × 10¹² tiểu cầu).\nCâu 2. Vì máu ngoại vi chiếm 2/3 tổng lượng tiểu cầu và lách chiếm 1/3, nên số tiểu cầu ở lách bằng một nửa số tiểu cầu trong máu ngoại vi: (1.200 × 10⁹) ÷ 2 = 600 × 10⁹ tiểu cầu (= 0,6 × 10¹²).\nTổng lượng tiểu cầu ở cả hai khoang = 1.200 × 10⁹ + 600 × 10⁹ = 1.800 × 10⁹ tiểu cầu (= 1,8 × 10¹²). Kiểm tra lại: 1.200 / 1.800 = 2/3 và 600 / 1.800 = 1/3.\nCâu 3. Nồng độ PLT 240 × 10⁹/L nằm trong khoảng bình thường nêu ở bài giảng LEC 1 (150–500 × 10⁹/L).\nKết quả xét nghiệm máu ngoại vi chỉ phản ánh phần 2/3 đang lưu hành, không đếm trực tiếp 1/3 dự trữ tại lách.\nDễ nhầm – Lấy 1/3 của 1.200 × 10⁹ thay vì nhận ra 1.200 × 10⁹ đã là 2/3 của tổng.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 13 (lưu ý slide ghi OCR '150-500 X 109/1', đơn vị đúng là × 10⁹/L). Số liệu PLT 240 × 10⁹/L và thể tích máu 5 L là giả lập."
+  },
+  {
+    "title": "S23-L01-006 · Nhận diện các nhóm tế bào lympho và dấu ấn bề mặt",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng sau tóm tắt kết quả phân tích tỷ lệ phần trăm giả lập của các nhóm lympho bào theo chức năng ở một mẫu máu người khỏe mạnh:\n| Nhóm chức năng | Tỷ lệ (%) |\n|---|---|\n| Lympho T | 80 |\n| Lympho B | 12 |\n| Tế bào NK (Natural Killer) | 8 |\nCâu 1. Đối chiếu tỷ lệ từng nhóm trên với số liệu ước lượng trong bài giảng LEC 1.\nCâu 2. Chữ viết tắt CD (Cluster of Differentiation) mang ý nghĩa gì trong quá trình biệt hóa bạch cầu?\nCâu 3. Mô tả ngắn gọn đặc điểm hình thái chung của lympho bào trên tiêu bản máu.",
+    "answer_key": "Câu 1. Kết quả giả lập gần sát với tỷ lệ tham khảo trong LEC 1: lympho T khoảng 85%, lympho B khoảng 10%, và tế bào NK khoảng 5–10%.\nTổng ba tỷ lệ giả lập là 80 + 12 + 8 = 100%. Lympho T vẫn chiếm đa số tuyệt đối.\nCâu 2. CD (Cluster of Differentiation) là các kháng nguyên bề mặt tế bào.\nTrong quá trình biệt hóa, các tế bào dòng lympho (và các dòng bạch cầu khác) sẽ thêm vào hoặc mất đi hàng loạt kháng nguyên bề mặt CD, nhờ đó có thể nhận diện loại và giai đoạn biệt hóa của tế bào.\nCâu 3. Lympho bào có nhân tròn, chiếm gần hết bào tương, không thấy hạt nhân rõ.\nVề kích thước, bài giảng chia thành lympho nhỏ (giống kích thước hồng cầu trưởng thành, chiếm phần lớn) và lympho lớn (đường kính khoảng 9–12 µm).\nDễ nhầm – Nghĩ rằng chỉ nhìn hình thái kính hiển vi thường là phân biệt được lympho T và lympho B; thực tế chúng rất giống nhau nên phải dựa vào dấu ấn CD hoặc vị trí mô.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 9–10. Bảng tỷ lệ 80/12/8 là số liệu giả lập."
+  },
+  {
+    "title": "S23-L01-007 · Phân biệt yếu tố kích thích tạo cụm đa dòng và đơn dòng",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Phân loại"
+    ],
+    "case_content": "Trong phòng thí nghiệm nuôi cấy tế bào tủy giả lập, sinh viên được phát danh sách sáu protein điều hòa sinh máu: IL-3, CSF-GM, CSF-G, CSF-M, EPO, TPO.\n(Ghi chú: CSF là yếu tố kích thích tạo cụm – Colony Stimulating Factor; EPO là erythropoietin; TPO là thrombopoietin; IL là interleukin.)\nCâu 1. Xếp sáu yếu tố trên vào hai nhóm: không đặc hiệu (tác động nhiều dòng) và đặc hiệu đơn dòng.\nCâu 2. Nêu tên các dòng tế bào mà IL-3 và CSF-GM tác động.\nCâu 3. Những loại tế bào nào trong cơ thể sản xuất các yếu tố phát triển sinh máu này (nêu ít nhất ba loại)?",
+    "answer_key": "Câu 1. Nhóm không đặc hiệu gồm: IL-3 và CSF-GM. Nhóm đặc hiệu đơn dòng gồm: CSF-G, CSF-M, EPO và TPO.\nCâu 2. IL-3 (Multi-CSF) kích thích tạo cụm nhiều dòng gồm bạch cầu hạt, đại thực bào, dưỡng bào, dòng hồng cầu và dòng mẫu tiểu cầu. CSF-GM kích thích tế bào mẹ tạo dòng bạch cầu hạt và đại thực bào.\nSo với các yếu tố đơn dòng (CSF-G chỉ dòng hạt trung tính, CSF-M dòng mono, EPO dòng hồng cầu, TPO dòng mẫu tiểu cầu), phạm vi của IL-3 rộng nhất.\nCâu 3. Các yếu tố phát triển này do lympho, bạch cầu mono, đại thực bào, tế bào nội mạch (nội mô), nguyên bào xơ và các tế bào khác sản xuất (ngoài ra thận sản xuất chủ yếu EPO theo sách).\nDễ nhầm – Xếp CSF-GM vào nhóm đặc hiệu đơn dòng; thực tế GM đại diện cho hai dòng Granulocyte (hạt) và Macrophage (đại thực bào).\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 14–15; sách/Bai-07-Sinh-ly-mau.md, dòng 138–140 (nguồn gốc EPO)."
+  },
+  {
+    "title": "S23-L01-008 · Tính Hct và so sánh hai mẫu thực hành",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Tính toán"
+    ],
+    "case_content": "Trong buổi học thực hành, sinh viên ly tâm hai ống máu giả lập của hai tình nguyện viên trưởng thành (cùng phương pháp) và thu được số liệu sau:\n| Mẫu | Giới | Máu toàn phần (mL) | Thể tích khối hồng cầu (mL) |\n|---|---|---|---|\n| 1 | Nam | 6,0 | 2,7 |\n| 2 | Nữ | 5,0 | 1,6 |\nCâu 1. Tính hematocrit (Hct) theo phần trăm của mẫu 1 và mẫu 2.\nCâu 2. Đối chiếu từng kết quả với khoảng tham chiếu người trưởng thành trong sách Sinh lý máu (nam 44% ± 3%, nữ 41% ± 3%).\nCâu 3. Nhận xét xu hướng thay đổi (bình thường, tăng hay giảm) ở từng mẫu và nêu giới hạn nếu chỉ dựa vào Hct để chẩn đoán nguyên nhân.",
+    "answer_key": "Câu 1. Công thức: Hct (%) = (thể tích hồng cầu / thể tích máu toàn phần) × 100.\nMẫu 1: 2,7 / 6,0 × 100 = 45%. Mẫu 2: 1,6 / 5,0 × 100 = 32%.\nĐơn vị mL ở tử số và mẫu số triệt tiêu.\nCâu 2. Theo sách Sinh lý máu, khoảng tham chiếu nam là 44% ± 3% (41–47%) và nữ là 41% ± 3% (38–44%).\nMẫu 1 (45%) nằm trong khoảng bình thường của nam giới. Mẫu 2 (32%) thấp hơn giới hạn dưới của nữ giới (38%) là 6 điểm phần trăm.\nCâu 3. Mẫu 1 có Hct bình thường, còn mẫu 2 có Hct giảm (gợi ý thiếu máu theo định nghĩa chung). Tuy nhiên, riêng chỉ số Hct không thể kết luận nguyên nhân (mất máu, thiếu sắt, thiếu B12 hay tan máu) và cũng chưa loại trừ ảnh hưởng của pha loãng máu do thừa dịch.\nDễ nhầm – Quên dùng khoảng tham chiếu khác nhau giữa nam và nữ hoặc quên kiểm tra tình trạng thể tích huyết tương.\nNguồn cho câu 1–3 – sách/Bai-07-Sinh-ly-mau.md, dòng 52–60 (mục 2, định nghĩa và giá trị Hct). Số liệu hai mẫu là giả lập."
+  },
+  {
+    "title": "S23-L01-009 · Tương tác trong vi môi trường tủy xương",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Một mô hình giả lập mô tả hai biến cố tại tủy xương:\n- Biến cố A: Tổn thương lớp tế bào 'vỏ khoang' (tế bào nội mô mạch máu và tế bào liên võng ngoại mạc).\n- Biến cố B: Thiếu hụt các protein gian bào như fibronectin, collagen và laminin.\nCâu 1. Trong điều kiện bình thường, lớp tế bào 'vỏ khoang' đảm nhiệm hai chức năng chính nào?\nCâu 2. Nếu biến cố A xảy ra, việc phóng thích tế bào máu ra ngoại vi và hàng rào bảo vệ tủy sẽ thay đổi như thế nào?\nCâu 3. Vì sao biến cố B vẫn có thể làm rối loạn sinh máu ngay cả khi tế bào gốc ban đầu không bị đột biến?",
+    "answer_key": "Câu 1. Lớp tế bào 'vỏ khoang' (nội mô mạch máu + liên võng ngoại mạc) tạo hàng rào ngăn cách tương đối giữa tế bào sinh máu và tuần hoàn tủy xương. Hai chức năng chính là: (1) kiểm soát sự xâm nhập của tế bào lạ từ máu vào tủy xương và điều hòa việc phóng thích tế bào trưởng thành từ tủy ra máu; (2) tế bào liên võng ngoại mạc tỏa tua bào tương vào khoang sinh máu làm khung đỡ cho tế bào máu cư trú.\nCâu 2. Khi hàng rào vỏ khoang tổn thương, sự kiểm soát lỏng lẻo khiến tế bào máu chưa trưởng thành có thể thoát sớm ra máu ngoại vi, đồng thời tế bào lạ từ tuần hoàn dễ xâm nhập vào tủy xương hơn; khung đỡ cơ học cho tế bào non cũng suy yếu.\nCâu 3. Các protein gian bào (proteoglycan, fibronectin, collagen, laminin, osteonectin...) đóng vai trò dẫn truyền thông tin điều hòa sinh máu trong tương tác giữa tế bào gốc và tế bào đệm. Khi thiếu các protein này, tế bào gốc mất chỗ bám và mất tín hiệu điều hòa tại chỗ nên khả năng tăng sinh, biệt hóa bị rối loạn dù bản thân tế bào gốc bình thường.\nDễ nhầm – Nghĩ tủy xương chỉ là nơi chứa tế bào gốc thụ động; thực tế cả tế bào đệm lẫn chất gian bào đều chủ động điều hòa sinh máu.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 4. Hai biến cố A, B là tình huống giả lập."
+  },
+  {
+    "title": "S23-L01-010 · So sánh hai giai đoạn ngừng phân bào của hồng cầu và bạch cầu hạt",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "So sánh"
+    ],
+    "case_content": "Bảng sau theo dõi khả năng phân bào và biến đổi hình thái của hai dòng tế bào trong tủy xương:\n| Dòng tế bào | Giai đoạn cuối còn phân bào | Biến đổi chính sau khi ngừng phân bào |\n|---|---|---|\n| Hồng cầu | ? (1) | Đẩy nhân ra ngoài, mất dần bào quan |\n| Bạch cầu hạt trung tính | ? (2) | ? (3) |\nCâu 1. Điền đúng tên các giai đoạn (1), (2) và mô tả (3).\nCâu 2. Chỉ ra điểm khác nhau cốt lõi về số phận của nhân tế bào giữa hai dòng sau khi trưởng thành.\nCâu 3. Nếu một tác nhân làm ngừng phân bào đúng ở giai đoạn hậu tủy bào, số lượng bạch cầu trung tính trưởng thành có giảm ngay lập tức không? Giải thích từ dữ kiện.",
+    "answer_key": "Câu 1. (1) Nguyên hồng cầu đa sắc. (2) Tủy bào. (3) Nhân lõm dần thành hình hạt đậu (hậu tủy bào), kéo dài dạng que cong (bạch cầu đũa) rồi thắt nhiều múi (bạch cầu đoạn) nhưng vẫn tiếp tục trưởng thành về chức năng.\nCâu 2. Dòng hồng cầu mất nhân hoàn toàn (nhân cô đặc và bị đẩy ra ngoài ở giai đoạn ưa acid → hồng cầu lưới và hồng cầu chín không nhân). Ngược lại, bạch cầu hạt trung tính giữ lại nhân suốt đời, chỉ biến đổi hình dạng nhân thành nhiều múi nối nhau.\nCâu 3. Không nhất thiết làm ngừng quá trình trưởng thành của các hậu tủy bào đã có sẵn. Vì hậu tủy bào vốn đã ngừng phân bào tự nhiên; chúng vẫn có thể tiếp tục biến đổi nhân thành bạch cầu đũa và đoạn để thực hiện chức năng. Tuy nhiên, nếu tác nhân chặn luôn các giai đoạn sớm hơn (nguyên/tiền/tủy bào), nguồn bổ sung lâu dài sẽ bị cạn.\nDễ nhầm – Đồng nhất 'tăng sinh' (phân bào) với 'biệt hóa' (trưởng thành hình thái và chức năng).\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 8–9; Handout_LEC1_Sinh_mau_binh_thuong.docx, mục 02, 04, 06."
+  },
+  {
+    "title": "S23-L01-011 · Tác động chọn lọc của chất ức chế sinh máu",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Suy luận cơ chế"
+    ],
+    "case_content": "Trong thí nghiệm nuôi cấy tủy giả lập, sinh viên thêm hai chất ức chế sinh máu vào hai đĩa khác nhau (cùng điều kiện nền):\n- Đĩa 1: thêm Prostaglandin E₂ (PGE₂).\n- Đĩa 2: thêm Tiểu đơn vị ferritin (subunit ferritin).\nCâu 1. Dựa vào bài giảng LEC 1, xác định các tiền thân (CFU/BFU) bị ức chế ở Đĩa 1 và Đĩa 2.\nCâu 2. Nếu chỉ xét đích tác động trực tiếp được nêu trong bài, đĩa nào ít ảnh hưởng trực tiếp tới tiền thân hồng cầu hơn? Giải thích.\nCâu 3. Cơ chế nào giải thích việc tiểu đơn vị ferritin làm giảm bạch cầu đoạn trung tính ở máu ngoại vi?",
+    "answer_key": "Câu 1. Đĩa 1 (PGE₂): ức chế trực tiếp CFU-M, CFU-GM và CFU-G, không ức chế CFU-E. Đĩa 2 (subunit ferritin): ức chế BFU-E, CFU-GEMM và CFU-GM.\nCâu 2. Đĩa 1 (PGE₂) ít ảnh hưởng trực tiếp tới dòng hồng cầu hơn. Bài giảng nêu rõ PGE₁ và PGE₂ ức chế dòng hạt – mono (CFU-M, CFU-GM, CFU-G) nhưng không ức chế CFU-E. Ngược lại, subunit ferritin ức chế cả tiền thân hồng cầu sớm (BFU-E) lẫn tiền thân đa năng nhánh tủy (CFU-GEMM).\nCâu 3. Subunit ferritin ức chế CFU-GM bằng cách làm giảm số tế bào bước vào chu kỳ phân bào, dẫn đến giảm số lượng tế bào con ở tủy xương và lách, cuối cùng làm giảm số bạch cầu đoạn trung tính ở máu ngoại vi.\nDễ nhầm – Nghĩ rằng mọi chất ức chế sinh máu đều ức chế đồng đều cả ba dòng hồng cầu, bạch cầu và tiểu cầu.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 16. Thiết kế hai đĩa thí nghiệm là giả lập."
+  },
+  {
+    "title": "S23-L01-012 · Phản hồi âm EPO khi thay đổi độ cao sống",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Chuỗi nguyên nhân"
+    ],
+    "case_content": "Một tình nguyện viên khỏe mạnh chuyển từ đồng bằng lên sống dài ngày ở vùng núi cao (áp suất riêng phần oxy trong khí thở giảm). Giả sử chức năng thận, tủy xương và nguồn nguyên liệu tạo máu đều bình thường.\nCâu 1. Tại sao ngay trong ngày đầu lên núi cao, nồng độ EPO trong máu có xu hướng tăng dù số lượng hồng cầu chưa giảm?\nCâu 2. Kể theo thứ tự chuỗi đáp ứng từ lúc EPO tăng đến khi số hồng cầu ngoại vi tăng lên. Vì sao hồng cầu lưới không tăng đột biến ngay sau 1 giờ?\nCâu 3. Giải thích cơ chế phản hồi âm giúp số hồng cầu không tăng vô hạn khi người đó sống ổn định ở vùng núi cao.",
+    "answer_key": "Câu 1. Yếu tố chính điều hòa tiết EPO là lượng oxy cung cấp cho mô (đặc biệt là thận), không phải chỉ riêng số lượng hồng cầu. Ở vùng núi cao, phân áp oxy thấp làm giảm oxy tới mô thận dù số hồng cầu ban đầu bình thường, kích thích thận tăng tiết EPO.\nCâu 2. Chuỗi đáp ứng: thiếu oxy mô thận → thận tăng tiết EPO → EPO theo máu tới tủy xương → kích thích tiền thân dòng hồng cầu (như CFU-E) tăng sinh, trưởng thành và giải phóng hồng cầu lưới → hồng cầu lưới chín sau 1–2 ngày thành hồng cầu trưởng thành làm tăng số lượng hồng cầu ngoại vi.\nHồng cầu lưới không tăng sau 1 giờ vì các tế bào tiền thân cần thời gian nhiều ngày để phân chia, tổng hợp hemoglobin và đẩy nhân trước khi ra máu.\nCâu 3. Khi số hồng cầu tăng lên, khả năng vận chuyển oxy của máu tăng trở lại, cải thiện lượng oxy cung cấp cho mô thận. Tín hiệu kích thích giảm đi nên thận giảm tiết EPO; tốc độ sinh hồng cầu trở lại mức cân bằng mới (phản hồi âm).\nDễ nhầm – Cho rằng chỉ mất máu hoặc thiếu máu mới làm tăng EPO.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 14–15; sách/Bai-07-Sinh-ly-mau.md, dòng 128–140 (mục 3.4); Handout_LEC1_Sinh_mau_binh_thuong.docx, mục 05 và 09."
+  },
+  {
+    "title": "S23-L01-013 · Đọc tỷ lệ hồng cầu lưới trong hai mẫu thiếu máu",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Tính toán"
+    ],
+    "case_content": "Bảng dưới ghi số liệu máu ngoại vi giả lập của hai người trưởng thành cùng giới nam có giảm hồng cầu:\n| Mẫu | Số lượng hồng cầu (T/L) | Hồng cầu lưới (%) |\n|---|---|---|\n| A | 2,5 | 4,0 |\n| B | 5,0 | 2,0 |\n(Chú thích: 1 T/L = 10¹²/L. Số lượng hồng cầu lưới tuyệt đối = Số lượng HC × Tỷ lệ HC lưới / 100. Bình thường tỷ lệ HC lưới khoảng 1–2% theo sách Sinh lý máu.)\nCâu 1. Tính số lượng hồng cầu lưới tuyệt đối (đơn vị G/L, với 1 G/L = 10⁹/L) ở mẫu A và mẫu B.\nCâu 2. Một sinh viên kết luận mẫu A có tủy đáp ứng mạnh gấp đôi mẫu B vì 4,0% gấp đôi 2,0%. Nhận định này đúng hay sai? Giải thích.\nCâu 3. Nếu muốn biết tủy của mẫu A có thực sự bù trừ tốt khi thiếu máu hay không, cần theo dõi thêm điều kiện gì?",
+    "answer_key": "Câu 1. Quy đổi: 1 T/L = 1.000 G/L.\nMẫu A: 2,5 × 1.000 × (4,0 / 100) = 100 G/L (= 0,10 × 10¹²/L).\nMẫu B: 5,0 × 1.000 × (2,0 / 100) = 100 G/L (= 0,10 × 10¹²/L).\nHai mẫu có cùng số lượng hồng cầu lưới tuyệt đối là 100 G/L.\nCâu 2. Nhận định đó sai. Tỷ lệ phần trăm phụ thuộc vào mẫu số là tổng số hồng cầu. Mẫu A có số lượng hồng cầu giảm một nửa (2,5 so với 5,0 T/L) nên dù số hồng cầu lưới tuyệt đối bằng nhau (100 G/L), tỷ lệ phần trăm của A vẫn bị đẩy lên gấp đôi (4,0% so với 2,0%).\nCâu 3. Cần phối hợp số lượng hồng cầu lưới tuyệt đối (hoặc chỉ số hiệu chỉnh), mức độ thiếu máu (Hb, Hct), diễn biến thời gian sau biến cố (vì tủy cần vài ngày để đáp ứng) và đánh giá đủ nguyên liệu tạo máu (sắt, vitamin B12, acid folic).\nDễ nhầm – So sánh trực tiếp phần trăm hồng cầu lưới giữa hai mẫu có tổng số hồng cầu khác nhau.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 8; Handout_LEC1_Sinh_mau_binh_thuong.docx, mục 05 (cảnh báo đọc tỷ lệ % và số tuyệt đối). Số liệu mẫu A và B là giả lập."
+  },
+  {
+    "title": "S23-L01-014 · Phân tích hai tác nhân ức chế gián tiếp qua cytokin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Bảng đối chiếu ba chất ức chế sinh máu trích từ bài giảng LEC 1:\n| Chất ức chế | Đích hoặc cơ chế mô tả trong bài |\n|---|---|\n| Lactoferrin | Protein gắn sắt, ức chế giải phóng CSF và IL-1 |\n| Interferon α, β, γ và TNF α, β | Làm giảm nhiều loại cytokin, ức chế IL-4, CFU-GM và CFU-G |\n| Pentapeptid, seraspenid | Chuỗi peptid nhỏ, ức chế CFU-S, pre CFU-S và CFU-GM do ức chế phân bào |\nCâu 1. Phân biệt cách thức ức chế của lactoferrin so với pentapeptid/seraspenid.\nCâu 2. Nếu có mặt đồng thời cả interferon/TNF kéo dài, những dòng bạch cầu nào ở nhánh tủy chịu tác động trực tiếp theo bảng trên?\nCâu 3. Giải thích vì sao một chất làm giảm giải phóng IL-1 và CSF lại ảnh hưởng tới nhiều khâu sinh máu dù không trực tiếp phá hủy tế bào gốc.",
+    "answer_key": "Câu 1. Lactoferrin tác động gián tiếp bằng cách ức chế giải phóng các yếu tố kích thích tạo cụm (CSF) và IL-1, làm giảm tín hiệu thúc đẩy tế bào nguồn. Trong khi đó, các chuỗi peptid nhỏ (pentapeptid, seraspenid) tác động lên chu kỳ tế bào, ức chế phân bào của các tiền thân sớm (CFU-S, pre CFU-S, CFU-GM).\nCâu 2. Dựa trên bảng, interferon/TNF ức chế CFU-GM và CFU-G, do đó ảnh hưởng trực tiếp đến dòng bạch cầu hạt (nhất là bạch cầu trung tính) và bạch cầu mono/đại thực bào (do CFU-GM là tiền thân chung của cả hai).\nCâu 3. Tế bào gốc và các tiền thân cần tín hiệu protein kích thích (như CSF, các interleukin) từ vi môi trường để tăng sinh và biệt hóa thành tế bào chín. Khi nguồn CSF và IL-1 bị giảm, tế bào nguồn thiếu tín hiệu kích thích nên chậm tăng sinh và tạo ít tế bào con hơn dù cấu trúc DNA hay màng tế bào gốc vẫn còn nguyên vẹn.\nDễ nhầm – Cho rằng mọi yếu tố ức chế đều gây độc chết trực tiếp tế bào gốc.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 14–16."
+  },
+  {
+    "title": "S23-L01-015 · Truy vết hai nhánh tạo bạch cầu từ tế bào gốc",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Sơ đồ"
+    ],
+    "case_content": "Một sinh viên ghi chép kết quả học tập như sau: 'Tất cả bạch cầu đều sinh ra từ CFU-GM và đều chứa hạt đặc hiệu, trong đó lympho là loại có khả năng thực bào mạnh nhất.'\nCâu 1. Chỉ ra ít nhất ba điểm chưa chính xác trong phát biểu trên.\nCâu 2. Vẽ lại bằng lời hai con đường tạo bạch cầu riêng biệt bắt đầu từ tế bào gốc vạn năng đến các loại bạch cầu trưởng thành (nhánh tủy và nhánh lympho).\nCâu 3. Nếu một rối loạn chỉ ảnh hưởng riêng đến CFU-L, những dòng tế bào máu nào có thể bị giảm và dòng nào ít chịu ảnh hưởng trực tiếp?",
+    "answer_key": "Câu 1. Ba điểm sai: (1) Không phải mọi bạch cầu đều từ CFU-GM — dòng lympho xuất phát từ CFU-L (nhánh lympho); (2) Không phải mọi bạch cầu đều có hạt đặc hiệu — chỉ bạch cầu hạt (trung tính, ưa acid, ưa base) mới có hạt đặc hiệu rõ; mono có ít hạt không đặc hiệu, lympho không thuộc nhóm bạch cầu hạt; (3) Khả năng thực bào mạnh không phải đặc trưng chính của lympho bào (bạch cầu trung tính và mono/đại thực bào đảm nhiệm thực bào chính).\nCâu 2. Nhánh tủy: Tế bào gốc vạn năng → CFU-GEMM → CFU-GM → (a) CFU-G / CFU-Eo / CFU-Ba → bạch cầu hạt trung tính / ưa acid / ưa base; (b) CFU-M → bạch cầu mono → đại thực bào (trong mô).\nNhánh lympho: Tế bào gốc vạn năng → CFU-L → tiền thân dòng T (đến tuyến ức trưởng thành thành lympho T), dòng B (thành lympho B), và tế bào NK.\nCâu 3. Rối loạn riêng CFU-L có thể làm giảm lympho T, lympho B và tế bào NK. Các dòng thuộc nhánh tủy (hồng cầu, tiểu cầu, bạch cầu hạt và bạch cầu mono) phát triển từ CFU-GEMM nên ít chịu ảnh hưởng trực tiếp.\nDễ nhầm – Gộp chung 'bạch cầu' thành một dòng duy nhất nên suy đoán sai về tổn thương định hướng dòng.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 6–7 (sơ đồ phân dòng), 9–10; sách/Bai-07-Sinh-ly-mau.md, dòng 483–525."
+  },
+  {
+    "title": "S23-L01-016 · Phân tích khác biệt số liệu giữa hồng cầu, bạch cầu mono và tiểu cầu",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "So sánh"
+    ],
+    "case_content": "Bảng sau tóm tắt ba loại tế bào trưởng thành ở máu ngoại vi cùng một số đặc điểm nguồn gốc (giả lập phần cột khuyết):\n| Tế bào | Tiền thân gần nhất trong tủy | Nhân tế bào | Đặc điểm bào tương/hạt nổi bật |\n|---|---|---|---|\n| Hồng cầu | CFU-E | ? (1) | Không hạt, giàu hemoglobin |\n| Bạch cầu mono | ? (2) | Còn nhân | Ít hạt, chia 2 nhóm (phổ biến chứa phosphatase acid và peroxydase) |\n| Tiểu cầu | CFU-Meg | ? (3) | Hình tròn nhuộm Giemsa, nhiều hạt dạng chấm, dễ kết đám |\nCâu 1. Điền đúng thông tin vào (1), (2), (3).\nCâu 2. Giải thích mối liên hệ giữa việc hồng cầu không còn nhân/bào quan và thời gian sống hữu hạn (~120 ngày) của nó.\nCâu 3. Khi bạch cầu mono từ máu di chuyển vào mô, nó có thể trở thành tế bào nào và thực hiện chức năng gì nổi bật?",
+    "answer_key": "Câu 1. (1) Không nhân (đã đẩy nhân ở giai đoạn nguyên hồng cầu ưa acid). (2) CFU-GM (hoặc CFU-M theo sơ đồ trang 7). (3) Không nhân (mảnh bào tương tách từ mẫu tiểu cầu có hạt).\nCâu 2. Vì hồng cầu trưởng thành không có nhân và không có các bào quan cần thiết để tự duy trì/sửa chữa protein mới, màng và enzym hồng cầu dần suy yếu theo thời gian. Do đó đời sống hồng cầu chỉ khoảng 120 ngày (~4 tháng) trước khi bị đại thực bào bắt giữ và phá hủy.\nCâu 3. Bạch cầu mono ra khỏi máu vào mô sẽ biệt hóa thành đại thực bào, thực hiện chức năng ẩm bào, thực bào các tác nhân lạ/tế bào già và trình diện kháng nguyên (nhờ các enzym như phosphatase acid, peroxydase trong hạt/lysosom).\nDễ nhầm – Nhầm bạch cầu mono là tế bào không hạt hoàn toàn (slide LEC 1 tr. 9 nêu mono có ít hạt chia làm hai nhóm).\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 7–9, 12–13; sách/Bai-07-Sinh-ly-mau.md, dòng 209 (đời sống hồng cầu) và dòng 517–521 (mono)."
+  },
+  {
+    "title": "S23-L01-017 · So sánh hai giả thuyết gây giảm ba dòng máu ngoại vi",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Một tình huống học tập giả lập ghi nhận cả hồng cầu, bạch cầu hạt trung tính và tiểu cầu ở máu ngoại vi đều giảm, trong khi số lượng lympho bào vẫn tương đối bảo tồn.\nHai sinh viên đưa ra hai giả thuyết khác nhau:\n- Giả thuyết 1: Tổn thương tại tế bào gốc vạn năng (CD34+).\n- Giả thuyết 2: Tổn thương chọn lọc tại tiền thân đa năng dòng tủy (CFU-GEMM).\nCâu 1. Dựa vào sơ đồ phân dòng sinh máu (LEC 1, trang 7), giả thuyết nào phù hợp hơn với kiểu giảm tế bào trên? Giải thích.\nCâu 2. Nếu Giả thuyết 1 là đúng, diễn biến của dòng lympho có thể thay đổi ra sao về lâu dài (dựa vào đời sống tế bào)?\nCâu 3. Nêu thêm một dữ kiện xét nghiệm còn thiếu cần có để phân biệt giữa giảm sản xuất tại tủy xương và tăng phá hủy/bắt giữ ngoài tủy (ví dụ tại lách).",
+    "answer_key": "Câu 1. Giả thuyết 2 (tổn thương CFU-GEMM) phù hợp hơn ở thời điểm hiện tại. Theo sơ đồ phân dòng sinh máu, CFU-GEMM sinh ra cả ba dòng bị giảm gồm hồng cầu (BFU-E/CFU-E), bạch cầu hạt (CFU-GM → CFU-G) và mẫu tiểu cầu/tiểu cầu (CFU-Meg). Trong khi đó, dòng lympho tách nhánh riêng qua CFU-L nên có thể tương đối bảo tồn.\nCâu 2. Nếu tổn thương xảy ra từ tế bào gốc vạn năng, cả CFU-GEMM lẫn CFU-L đều mất nguồn bổ sung. Về lâu dài, dòng lympho cũng sẽ giảm theo (dù có thể biểu hiện muộn hơn nếu các tế bào lympho đã trưởng thành còn tồn tại lâu ở ngoại vi).\nCâu 3. Dữ kiện còn thiếu là đánh giá hoạt động tại tủy xương (ví dụ tủy đồ/sinh thiết tủy xem tủy giàu hay nghèo tế bào tiền thân) và các chỉ số đáp ứng như hồng cầu lưới tuyệt đối. Nếu tủy nghèo tế bào gốc/tiền thân và hồng cầu lưới thấp thì hướng về giảm sản xuất; nếu tủy tăng sinh bù trừ mạnh và hồng cầu lưới cao thì cần nghĩ tới tăng phá hủy hoặc mất tế bào ở ngoại vi (hoặc bắt giữ ở lách).\nDễ nhầm – Loại trừ quá sớm giả thuyết tổn thương tế bào gốc vạn năng chỉ dựa vào một thời điểm đo mà chưa xét đến động học thời gian và khảo sát tủy.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 5–7, 13; Handout_LEC1_Sinh_mau_binh_thuong.docx, mục 03 và 05. Tình huống giả lập."
+  },
+  {
+    "title": "S23-L01-018 · Đánh giá giới hạn của dấu ấn CD34 và định hướng dòng",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Trong một báo cáo thực tập giả lập, sinh viên quan sát một quần thể tế bào tủy xương có biểu hiện CD34 dương tính (CD34+) và kết luận ngay: '100% các tế bào này đều là tế bào gốc vạn năng giống hệt nhau và chắc chắn đang tạo đủ hồng cầu, tiểu cầu bình thường.'\nCâu 1. Chỉ ra hai điểm suy luận vượt quá bằng chứng trong kết luận trên.\nCâu 2. Giải thích vì sao một người vẫn có thể thiếu máu dù có đủ tế bào CD34+ trong tủy xương (nêu ít nhất hai khâu có thể bị tắc nghẽn theo bài giảng).\nCâu 3. Nếu muốn chứng minh một mẫu tủy có đủ cả khả năng sinh dòng tủy và dòng lympho, cần bổ sung loại thông tin nào ngoài CD34?",
+    "answer_key": "Câu 1. Hai điểm vượt quá bằng chứng: (1) Chỉ dựa vào CD34+ chưa thể khẳng định một tế bào là tế bào gốc vạn năng đồng nhất — dấu ấn CD34 xuất hiện trên tế bào gốc vạn năng nhưng cũng còn gặp ở một số tế bào tiền thân sinh máu; (2) Có mặt tế bào CD34+ chưa chứng minh chúng đang biệt hóa hiệu quả thành hồng cầu và tiểu cầu trưởng thành.\nCâu 2. Thiếu máu vẫn xảy ra nếu có tắc nghẽn ở các khâu sau CD34+: (a) rối loạn vi môi trường tủy xương (tế bào đệm, chất gian bào không dẫn truyền tín hiệu điều hòa); (b) thiếu các yếu tố kích thích phát triển đặc hiệu (như EPO, IL-3) hoặc tăng các chất ức chế (như TGF-β, subunit ferritin); (c) thiếu nguyên liệu tổng hợp Hb/DNA (sắt, vitamin B12, acid folic) làm tế bào không trưởng thành được.\nCâu 3. Cần phối hợp thêm các dấu ấn CD đặc hiệu từng dòng/giai đoạn (khi biệt hóa tế bào thêm/mất nhiều kháng nguyên CD), khảo sát hình thái các tế bào tiền thân trên tủy đồ, hoặc theo dõi khả năng tạo cụm chức năng (như CFU-GEMM, CFU-L, BFU-E/CFU-E).\nDễ nhầm – Đồng nhất một dấu ấn bề mặt đơn lẻ (CD34) với toàn bộ năng lực tạo máu chức năng.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 4–6, 9–10, 14–16; Handout_LEC1_Sinh_mau_binh_thuong.docx, mục 02 và 07. Tình huống báo cáo là giả lập."
+  },
+  {
+    "title": "S23-L01-019 · Dự đoán hệ quả khi thay đổi một tín hiệu trong mô hình sinh máu",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Xét một tình huống giả lập mất máu cấp vừa xảy ra ở người trưởng thành khỏe mạnh. Ở ba kịch bản riêng biệt, mỗi kịch bản chỉ thay đổi duy nhất một yếu tố so với bình thường:\n- Kịch bản 1: Thận bị mất khả năng tiết EPO (chức năng tủy và nguyên liệu bình thường).\n- Kịch bản 2: Thận tiết EPO tăng mạnh, tủy bình thường, nhưng dự trữ sắt cạn kiệt.\n- Kịch bản 3: Tăng mạnh nồng độ TGF-β (β1, β2, β3) tại vi môi trường tủy.\nCâu 1. Dự đoán đáp ứng dòng hồng cầu ở từng kịch bản 1, 2 và 3.\nCâu 2. So sánh sự khác nhau về cơ chế hạn chế tạo hồng cầu giữa Kịch bản 1 và Kịch bản 2.\nCâu 3. Ở Kịch bản 3, vì sao dòng hồng cầu bị ảnh hưởng ngay từ sớm? (Liên hệ đích tác động của TGF-β trong bài giảng).",
+    "answer_key": "Câu 1. Kịch bản 1: đáp ứng tăng sinh hồng cầu rất yếu do thiếu hormon kích thích chính từ thận (gan chỉ sản xuất phần nhỏ EPO). Kịch bản 2: tủy nhận tín hiệu kích thích mạnh từ EPO nhưng thiếu sắt để tạo hem nên không thể tổng hợp đủ hemoglobin và phục hồi hiệu quả khối hồng cầu. Kịch bản 3: quá trình tạo hồng cầu bị ức chế ngay từ các tiền thân sớm (BFU-E và CFU-S).\nCâu 2. Kịch bản 1 thiếu 'tín hiệu điều hòa' (EPO) nên tiền thân dòng hồng cầu không được thúc đẩy nhân lên, biệt hóa và giải phóng khỏi tủy. Kịch bản 2 có đủ 'tín hiệu điều hòa' (EPO cao) nhưng thiếu 'nguyên liệu cấu trúc' (sắt để tổng hợp hem của Hb) nên năng lực đáp ứng bị nghẽn ở khâu trưởng thành và tạo Hb.\nCâu 3. Theo bài giảng LEC 1, TGF-β1, β2, β3 tác động trên thụ thể serin-threonin kinase để ức chế BFU-E và CFU-S. Vì BFU-E là tiền thân sớm của dòng hồng cầu, việc chặn tại đây làm giảm nguồn cung cho CFU-E và các nguyên hồng cầu phía sau.\nDễ nhầm – Nghĩ rằng chỉ cần tiêm/tăng EPO thật cao là luôn khắc phục được mọi trường hợp thiếu máu (bỏ quên vai trò của sắt và chất ức chế tại vi môi trường).\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 14–16; sách/Bai-07-Sinh-ly-mau.md, dòng 138–152 (EPO và sắt); Handout_LEC1_Sinh_mau_binh_thuong.docx, mục 11. Ba kịch bản là giả lập."
+  },
+  {
+    "title": "S23-L01-020 · Đọc bảng kết quả giả lập giữa sinh máu trong tủy và ngoài tủy",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC01",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Hai bản ghi giả lập ở hai người trưởng thành đều ghi nhận có sự hiện diện của tế bào tạo máu (tiền thân hồng cầu và mẫu tiểu cầu) tại lách:\n- Bản ghi P: Có tăng sinh mô tạo máu ở lách kèm thiếu máu tan máu mạn tính kéo dài từ nhỏ.\n- Bản ghi Q: Chỉ có một dòng ghi chú ngắn 'siêu âm thấy lách to', không có tủy đồ, không có công thức máu và không có tiền sử bệnh lý.\nCâu 1. Hiện tượng tạo máu tại gan hoặc lách ở người trưởng thành được gọi là gì và liên hệ thế nào với giai đoạn phôi thai?\nCâu 2. Ở Bản ghi P, cơ chế nào giải thích việc lách có thể to lên và chứa mẫu tiểu cầu?\nCâu 3. Với Bản ghi Q, có thể kết luận người này đang có sinh máu ngoài tủy hay không? Nêu ít nhất hai dữ kiện còn thiếu và hai nguyên nhân khác cũng có thể làm lách to.",
+    "answer_key": "Câu 1. Gọi là sinh máu ngoài tủy (extramedullary hematopoiesis). Trong thời kỳ bào thai, gan và lách từng là những cơ quan tạo máu chính (đạt đỉnh quanh tháng thứ 5 thai kỳ) trước khi tủy xương đảm nhiệm sau sinh. Ở người trưởng thành bình thường, sinh máu ngoài tủy hầu như không xảy ra nhưng có thể tái xuất hiện trong một số bệnh lý về máu (như bài giảng LEC 1 lưu ý mẫu tiểu cầu ngoài tủy là bất thường/bệnh lý).\nCâu 2. Khi thiếu máu tan máu mạn tính kéo dài (nhu cầu bù máu cao vượt khả năng của tủy xương), lách không chỉ tăng loại bỏ hồng cầu bất thường mà còn có thể tham gia sinh máu trở lại (tạo hồng cầu, đôi khi thấy cả mẫu tiểu cầu ngoài tủy), góp phần làm lách to.\nCâu 3. Không thể kết luận có sinh máu ngoài tủy ở Bản ghi Q. Dữ kiện còn thiếu gồm: công thức máu/huyết đồ, tiền sử bệnh máu mạn tính hoặc bệnh gan, xét nghiệm tế bào/mô học khẳng định tế bào tạo máu ở lách. Lách to có thể do nhiều nguyên nhân khác như ứ máu (xơ gan, tăng áp lực tĩnh mạch cửa), nhiễm trùng/đáp ứng miễn dịch, hoặc thâm nhiễm bệnh ác tính (lymphoma, bệnh bạch cầu).\nDễ nhầm – Cho rằng mọi trường hợp lách to ở người trưởng thành đều là do sinh máu ngoài tủy.\nNguồn cho câu 1–3 – LEC 1. Sản sinh máu.pdf, trang 3, 11; sách/Bai-07-Sinh-ly-mau.md, dòng 96–100 (mục 3.3.1); Lec9. S2.3. Kĩ thuật chẩn đoán hình ảnh phát hiện lách to, hạch to (2) - Copy (1).pptx, slide 47 (nguyên nhân lách to). Bản ghi P và Q là giả lập."
+  }
+]

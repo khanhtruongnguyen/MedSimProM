@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L10-001 · Đọc bảng phản ứng ngưng kết định nhóm ABO song song",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng phản ứng ngưng kết giả lập của bốn mẫu máu (1–4) khi thực hiện song song phương pháp huyết thanh mẫu (Beth–Vincent) và hồng cầu mẫu (Simonin):\n| Mẫu | Anti-A | Anti-B | HC mẫu A | HC mẫu B |\n|---|---|---|---|---|\n| 1 | + | − | − | + |\n| 2 | − | + | + | − |\n| 3 | + | + | − | − |\n| 4 | − | − | + | + |\n(Ghi chú: `+` là có ngưng kết; `−` là không ngưng kết.)\nCâu 1. Kết luận nhóm máu ABO của từng mẫu 1, 2, 3 và 4.\nCâu 2. Nêu rõ phương pháp Beth–Vincent dùng gì để tìm gì, và phương pháp Simonin dùng gì để tìm gì (slide 11).\nCâu 3. Vì sao trên lâm sàng phải tiến hành song song cả hai phương pháp thay vì chỉ làm một phương pháp?",
+    "answer_key": "Câu 1. Mẫu 1: nhóm A (có KN A, có KT anti-B). Mẫu 2: nhóm B (có KN B, có KT anti-A). Mẫu 3: nhóm AB (có cả KN A và B, không có anti-A/B). Mẫu 4: nhóm O (không có KN A/B, có cả anti-A và anti-B).\nCâu 2. Beth–Vincent (huyết thanh mẫu) dùng huyết thanh mang kháng thể đặc hiệu đã biết để tìm kháng nguyên trên hồng cầu. Simonin (hồng cầu mẫu) dùng hồng cầu mẫu đã biết kháng nguyên để tìm kháng thể trong huyết thanh.\nCâu 3. Tiến hành song song giúp kiểm chứng chéo kháng nguyên và kháng thể, phát hiện sớm sai sót kỹ thuật hoặc bất thường nhóm máu (như kháng nguyên yếu, tự kháng thể...), đảm bảo an toàn truyền máu.\nDễ nhầm – Nhầm lẫn giữa cột huyết thanh mẫu (tìm kháng nguyên) và cột hồng cầu mẫu (tìm kháng thể).\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 11; LEC10_Handout_Sinh_Ly_Nhom_Mau_Hong_Cau.docx, bảng 3. Bốn mẫu là ví dụ minh họa."
+  },
+  {
+    "title": "S23-L10-002 · Phân bố kháng nguyên ABH trong cơ thể và thời điểm xuất hiện",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Phân loại"
+    ],
+    "case_content": "Dựa vào bài giảng LEC 10 trang 5, kháng nguyên hệ ABO (A, B, H) không chỉ có trên hồng cầu.\nCâu 1. Nêu mốc thời gian kháng nguyên A, B, H (a) bắt đầu hiện diện ở phôi thai; (b) thể hiện đầy đủ sau sinh; (c) thay đổi khi về già.\nCâu 2. Kể tên ít nhất bốn loại tế bào/tổ chức khác ngoài hồng cầu cũng có kháng nguyên ABH.\nCâu 3. Kể tên đúng ba tế bào/tổ chức *không có* kháng nguyên ABH được nêu rõ trên slide trang 5.",
+    "answer_key": "Câu 1. (a) Bắt đầu hiện diện ở phôi thai 37 ngày tuổi; (b) thể hiện đầy đủ khi trẻ 3 tuổi; (c) giảm khi về già.\nCâu 2. Tiểu cầu, bạch cầu, biểu bì, tinh trùng, tế bào nội mô mạch máu, tế bào tụy tạng, tế bào ống tiêu hóa...\nCâu 3. Tế bào thần kinh, xương và võng mạc.\nDễ nhầm – Nghĩ rằng kháng nguyên ABO chỉ xuất hiện duy nhất trên màng hồng cầu.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 5."
+  },
+  {
+    "title": "S23-L10-003 · Cơ sở hóa sinh và tương tác hai gen tạo kháng nguyên A, B, H",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Kháng nguyên A, B, H là chuỗi glycoprotein trên màng hồng cầu với đầu tự do gắn các gốc đường monosaccharid quyết định tính đặc hiệu, được tạo thành nhờ tương tác giữa gen H (NST 19) và gen ABO (NST 9).\nCâu 1. Kể tên enzym do gen A và gen B mã hóa (slide trang 7).\nCâu 2. Vì sao gen O không làm thay đổi kháng nguyên H?\nCâu 3. Gốc đường nào được gắn thêm vào chất nền H để tạo kháng nguyên A và gốc đường nào tạo kháng nguyên B (theo handout LEC 10)?",
+    "answer_key": "Câu 1. Gen A mã hóa enzym N-acetylgalactosaminyltransferase. Gen B mã hóa enzym D-galactosyltransferase.\nCâu 2. Gen O không mã hóa cho một enzym chức năng nào nên giữ nguyên kháng nguyên H không bị biến đổi.\nCâu 3. Gắn thêm N-acetyl-D-galactosamin tạo kháng nguyên A; gắn thêm D-galactose tạo kháng nguyên B (chất nền H có L-fucose).\nDễ nhầm – Đảo ngược tên hai enzym hoặc hai gốc đường giữa nhóm A và nhóm B.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 6–7; LEC10_Handout_Sinh_Ly_Nhom_Mau_Hong_Cau.docx, mục 1.1–1.2."
+  },
+  {
+    "title": "S23-L10-004 · So sánh kháng thể tự nhiên (IgM) và kháng thể miễn dịch (IgG)",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "So sánh"
+    ],
+    "case_content": "Bảng đối chiếu hai loại kháng thể anti-A, anti-B trong slide LEC 10 trang 9:\n| Đặc điểm | Kháng thể tự nhiên | Kháng thể miễn dịch |\n|---|---|---|\n| Bản chất miễn dịch | IgM | IgG |\n| Khả năng qua rau thai | ? (1) | Qua được rau thai |\n| Bị bất hoạt ở 70 °C? | Bị bất hoạt | ? (2) |\n| Mức độ gây vỡ hồng cầu | Yếu hơn (ngưng kết là chính) | Gây vỡ hồng cầu mạnh |\nCâu 1. Điền đúng nội dung vào (1) và (2).\nCâu 2. Kháng thể tự nhiên bắt đầu sinh ra từ lúc nào và đạt mức tối đa ở độ tuổi nào (slide trang 9)?\nCâu 3. Ngoài máu, kháng thể tự nhiên anti-A/anti-B còn có trong những dịch tiết nào?",
+    "answer_key": "Câu 1. (1) Không qua rau thai. (2) Không bị bất hoạt ở 70 °C.\nCâu 2. Sinh ra khi 6–8 tháng tuổi, đạt tối đa khi 8–10 tuổi, sau đó giảm dần.\nCâu 3. Có trong sữa, nước bọt, nước mắt.\nDễ nhầm – Nghĩ rằng cả hai loại kháng thể anti-A/anti-B đều là IgM và đều bị bất hoạt ở 70 °C.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 9."
+  },
+  {
+    "title": "S23-L10-005 · Đọc bảng phân bố nhóm máu ABO ở người Việt Nam và người da trắng",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng phân bố nhóm máu ABO trích từ slide LEC 10 trang 12:\n| Nhóm máu | Người da trắng (%) | Việt Nam (%) |\n|---|---|---|\n| A | 41 | 21,5 |\n| B | 10 | 29 |\n| O | 45 | 45 |\n| AB | 4 | 4,5 |\nCâu 1. Kiểm tra tổng tỷ lệ phần trăm ở mỗi cột.\nCâu 2. So sánh hai nhóm máu A và B giữa người da trắng và người Việt Nam (nhóm nào cao hơn gần gấp 3 lần ở người Việt Nam?).\nCâu 3. Nếu giả sử chọn ngẫu nhiên 1.000 người Việt Nam theo đúng tỷ lệ trên bảng của slide, ước tính có bao nhiêu người thuộc nhóm máu O và bao nhiêu người nhóm AB?",
+    "answer_key": "Câu 1. Người da trắng: 41 + 10 + 45 + 4 = 100%. Việt Nam: 21,5 + 29 + 45 + 4,5 = 100%.\nCâu 2. Ở người Việt Nam, nhóm B cao hơn (29% so với 10% ở người da trắng — gấp 2,9 lần, gần gấp 3 lần), còn nhóm A thấp hơn (21,5% so với 41%).\nCâu 3. Nhóm O: 1.000 × 45% = 450 người. Nhóm AB: 1.000 × 4,5% = 45 người.\n(Ghi chú đối chiếu: Bài 7 Sinh lý máu ghi tỷ lệ VN hơi khác: O 45%, B 28,3%, A 21,2%, AB 5,5%.)\nDễ nhầm – Nghĩ rằng ở mọi quần thể người nhóm A đều nhiều hơn nhóm B.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 12; đối chiếu sách/Bai-07-Sinh-ly-mau.md, dòng 328."
+  },
+  {
+    "title": "S23-L10-006 · Nguyên tắc truyền máu ABO theo sơ đồ Ottenberg (1913)",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Đọc sơ đồ"
+    ],
+    "case_content": "Sơ đồ truyền máu Ottenberg (1913) trên slide LEC 10 trang 14 có các mũi tên chỉ chiều truyền hồng cầu về mặt lý thuyết ABO: O → O, A, B, AB; A → A, AB; B → B, AB; AB → AB.\nCâu 1. Nêu nguyên tắc truyền máu cốt lõi trên slide trang 13.\nCâu 2. Vì sao theo lý thuyết ABO, hồng cầu người nhóm O không bị ngưng kết bởi kháng thể anti-A hay anti-B trong máu người nhận nhóm A, B hay AB?\nCâu 3. Tại sao thực hành hiện nay vẫn *ưu tiên truyền cùng nhóm máu* và không khuyến khích gọi máu toàn phần O là 'người cho chung' (đối chiếu LEC 11/handout)?",
+    "answer_key": "Câu 1. Không được để hồng cầu người cho bị ngưng kết bởi kháng thể có trong máu người nhận.\nCâu 2. Vì màng hồng cầu nhóm O không có kháng nguyên A và không có kháng nguyên B, nên anti-A/anti-B trong máu người nhận không gắn lên hồng cầu người cho để gây ngưng kết.\nCâu 3. Huyết tương của máu toàn phần nhóm O vẫn chứa sẵn anti-A và anti-B (thậm chí một số người có kháng thể miễn dịch IgG hiệu giá cao) có thể làm tổn thương hồng cầu người nhận nhóm A, B hoặc AB. Ngoài ra còn phải xét hệ Rh(D) và các hệ nhóm máu khác.\nDễ nhầm – Nghĩ rằng có thể truyền thoải mái máu toàn phần nhóm O cho mọi bệnh nhân trong mọi hoàn cảnh.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 13–14; LEC 11. Sinh học di truyền nhóm máu.pdf, trang 20; LEC10_Handout_Sinh_Ly_Nhom_Mau_Hong_Cau.docx, mục 1.5."
+  },
+  {
+    "title": "S23-L10-007 · Đặc điểm kháng nguyên, kiểu gen và phân bố hệ nhóm máu Rh(D)",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng phân bố nhóm máu Rh(D) trích từ slide LEC 10 trang 17–18:\n| Quần thể | Rh(D) dương tính (%) | Rh(D) âm tính (%) |\n|---|---|---|\n| Da trắng | 86 | 14 |\n| Mỹ gốc Phi | 95 | 5 |\n| Phương Đông | > 99 | < 1 |\n| Việt Nam (slide 17) | 99,93 | 0,07 |\nCâu 1. Nêu các kiểu gen tương ứng với kiểu hình Rh(D) dương tính và Rh(D) âm tính (slide 17).\nCâu 2. Bản chất miễn dịch của kháng thể anti-Rh (anti-D) là kháng thể tự nhiên IgM hay kháng thể miễn dịch IgG?\nCâu 3. Nếu một quần thể có 10.000 người Việt Nam theo tỷ lệ slide 17, ước tính có bao nhiêu người mang nhóm Rh(D) âm tính?",
+    "answer_key": "Câu 1. Gen D trội, gen d lặn. Kiểu gen DD, Dd (hoặc dD) biểu hiện Rh(D) dương tính (+). Chỉ kiểu gen dd mới biểu hiện Rh(D) âm tính (−).\nCâu 2. Là kháng thể *miễn dịch*, bản chất IgG (bình thường không có sẵn, chỉ sinh ra sau khi người Rh(−) tiếp xúc với kháng nguyên Rh(+)).\nCâu 3. 10.000 × 0,07% = 10.000 × 0,0007 = 7 người Rh(D) âm tính.\n(Đối chiếu: Bài 7 Sinh lý máu ghi Rh⁺ ở người VN là 99,92%, tức Rh⁻ ~0,08%.)\nDễ nhầm – Nghĩ rằng người Rh(−) bẩm sinh đã luôn có sẵn kháng thể anti-D trong máu giống hệ ABO.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 17–18; sách/Bai-07-Sinh-ly-mau.md, dòng 406."
+  },
+  {
+    "title": "S23-L10-008 · Xác định kiểu hình và kiểu gen con từ bảng lai ABO đơn giản",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Đọc bảng"
+    ],
+    "case_content": "Dựa vào bảng di truyền ABO trên slide LEC 10 trang 10, xét ba cặp kiểu hình bố × mẹ:\n- Cặp 1: AB × O\n- Cặp 2: O × O\n- Cặp 3: AB × AB\nCâu 1. Liệt kê tất cả các kiểu hình (kèm kiểu gen) có thể có ở con của từng cặp 1, 2 và 3.\nCâu 2. Cặp nào trong ba cặp trên *không thể* sinh con nhóm O (bình thường, không xét đột biến/Bombay)?\nCâu 3. Cặp nào có thể sinh con mang nhóm máu A (AA), B (BB) hoặc AB (AB)?",
+    "answer_key": "Câu 1. Cặp 1 (AB × OO): con chỉ có thể là A (AO) hoặc B (BO). Cặp 2 (OO × OO): con chỉ có thể là O (OO). Cặp 3 (AB × AB): con có thể là AB (AB), A (AA) hoặc B (BB).\nCâu 2. Cặp 1 (AB × O) và Cặp 3 (AB × AB) đều không thể sinh con nhóm O.\nCâu 3. Cặp 3 (AB × AB).\nDễ nhầm – Nghĩ rằng bố mẹ AB × O vẫn có thể sinh con giống hệt bố (AB) hoặc mẹ (O).\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 10."
+  },
+  {
+    "title": "S23-L10-009 · Phát hiện kết quả bất thường giữa định nhóm xuôi và ngược",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Phân tích sai số"
+    ],
+    "case_content": "Bảng định nhóm máu ABO giả lập cho một bệnh nhân:\n| Anti-A | Anti-B | HC mẫu A | HC mẫu B |\n|---|---|---|---|\n| + (rất yếu) | − | + | + |\nCâu 1. Đọc kết quả phần định nhóm xuôi (Beth–Vincent) và phần định nhóm ngược (Simonin) riêng rẽ.\nCâu 2. Chỉ ra điểm không phù hợp (bất đồng) giữa hai phương pháp.\nCâu 3. Dựa vào slide LEC 10 trang 8, nếu nghi ngờ nhóm A yếu (kháng nguyên ít, phân bố không đều), phòng xét nghiệm có thể sử dụng phương pháp gì để xác định chắc chắn hơn?",
+    "answer_key": "Câu 1. Định nhóm xuôi (Anti-A +, rất yếu; Anti-B −) gợi ý có kháng nguyên A rất yếu trên hồng cầu (nhóm A yếu). Định nhóm ngược (HC mẫu A +; HC mẫu B +) gợi ý trong huyết thanh có cả anti-A lẫn anti-B (giống nhóm O).\nCâu 2. Bất đồng ở phản ứng với HC mẫu A: nếu bệnh nhân thực sự mang kháng nguyên A bình thường thì bình thường không nên có anti-A làm ngưng kết HC mẫu A. Hoặc đây là kháng nguyên A rất yếu (như phân nhóm A₂/A yếu có thể kèm anti-A₁), hoặc nhầm mẫu/nhiễu phản ứng.\nCâu 3. Theo slide 8, dùng *phương pháp cố định và tách kháng thể* (hấp phụ – tách): trộn kháng thể với hồng cầu thử, rửa bỏ phần kháng thể thừa ở trên, rồi tách kháng thể đã cố định trên hồng cầu xem có kháng thể đó không.\nDễ nhầm – Bỏ qua định nhóm ngược hoặc cố gắng chọn đại một nhóm máu khi hai chiều mâu thuẫn nhau.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 8 và 11. Dữ liệu bảng là giả lập."
+  },
+  {
+    "title": "S23-L10-010 · Phân biệt phân nhóm A₁, A₂ và ý nghĩa lâm sàng",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Phân biệt"
+    ],
+    "case_content": "Slide LEC 10 trang 8 nêu hai alen A₁ và A₂ tạo hai phân nhóm A₁, A₂ (và A₁B, A₂B) với mật độ kháng nguyên A₁ >> A₂.\nCâu 1. Khi mở rộng thêm phân nhóm A₁ và A₂ (kết nối LEC 11 PDF trang 14), hệ ABO có bao nhiêu kiểu gen và bao nhiêu kiểu hình?\nCâu 2. So sánh phản ứng của nhóm A₁ và nhóm A₂ với huyết thanh kháng A₁ và huyết thanh kháng A₁, A₂.\nCâu 3. Nếu một mẫu A₂ yếu khó phát hiện kháng nguyên trên hồng cầu trong phản ứng thường quy, nó có nguy cơ bị định nhầm sang nhóm máu nào (nếu chỉ nhìn định nhóm xuôi)?",
+    "answer_key": "Câu 1. 10 kiểu gen và 6 kiểu hình (A₁, A₂, B, A₁B, A₂B, O).\nCâu 2. A₁ (Iᴬ¹Iᴬ¹, Iᴬ¹Iᴬ², Iᴬ¹i) ngưng kết với cả kháng A₁ và kháng A₁,A₂. A₂ (Iᴬ²Iᴬ², Iᴬ²i) *không* ngưng kết với kháng A₁, nhưng có phản ứng với kháng A₁,A₂.\nCâu 3. Nếu kháng nguyên A quá yếu và bị bỏ sót trên phản ứng định nhóm xuôi, mẫu A₂/A yếu có thể bị nhầm là nhóm O (hoặc mẫu A₂B bị nhầm là nhóm B).\nDễ nhầm – Cho rằng mọi người nhóm máu A đều có mật độ kháng nguyên A giống hệt nhau trên màng hồng cầu.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 8; LEC 11. Sinh học di truyền nhóm máu.pdf, trang 14."
+  },
+  {
+    "title": "S23-L10-011 · Đính chính ví dụ bất đồng mẹ – con ABO trên slide LEC 10",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Phân tích sai số"
+    ],
+    "case_content": "Slide LEC 10 trang 9 viết: 'Một số người có kháng thể miễn dịch IgG do truyền máu khác nhóm hoặc khác nhóm máu mẹ/con (VD mẹ nhóm A, con nhóm O).'\nCâu 1. Giải thích vì sao ví dụ '(mẹ nhóm A, con nhóm O)' lại bị ghi *ngược chiều* về mặt miễn dịch.\nCâu 2. Viết lại một cặp mẹ – con đúng có khả năng kích thích mẹ tạo kháng thể miễn dịch IgG anti-A hoặc anti-B qua nhau thai.\nCâu 3. Vì sao kháng thể IgG này lại nguy hiểm hơn IgM đối với thai nhi/trẻ sơ sinh?",
+    "answer_key": "Câu 1. Hồng cầu con nhóm O không mang kháng nguyên A hay B trên bề mặt nên khi lọt vào máu mẹ nhóm A sẽ không thể kích thích mẹ sinh kháng thể miễn dịch anti-A hay anti-B chống lại hồng cầu con.\nCâu 2. Ví dụ đúng là *mẹ nhóm O, con nhóm A (hoặc B)* (theo LEC 11 PDF trang 39 và handout LEC 10). Lúc này hồng cầu con có kháng nguyên A (hoặc B) có thể kích thích mẹ nhóm O sinh kháng thể miễn dịch IgG anti-A (hoặc anti-B).\nCâu 3. IgG có kích thước nhỏ hơn nên đi qua được hàng rào rau thai vào tuần hoàn thai nhi, hoạt động mạnh ở 37 °C và có khả năng gây vỡ hồng cầu mạnh; còn IgM tự nhiên quá lớn không qua được nhau thai.\nDễ nhầm – Ghi nhớ máy móc ví dụ sai trên slide mà không kiểm tra xem hồng cầu con có mang kháng nguyên lạ với mẹ hay không.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 9; LEC 11. Sinh học di truyền nhóm máu.pdf, trang 39; LEC10_Handout_Sinh_Ly_Nhom_Mau_Hong_Cau.docx, mục 1.3 (hộp đính chính slide 9)."
+  },
+  {
+    "title": "S23-L10-012 · Cơ chế tai biến truyền máu khác nhóm Rh(D) ở lần thứ hai",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Chuỗi nguyên nhân"
+    ],
+    "case_content": "Một người nhóm máu Rh(D) âm tính giả lập chưa từng tiếp xúc máu Rh(+) trước đây. Do bỏ sót định nhóm Rh, người này được truyền máu Rh(D) dương tính trong hai đợt cách nhau nhiều tháng.\nCâu 1. Giải thích vì sao trong *lần đầu tiên* nhận máu Rh(+), người này thường không xảy ra tai biến tan máu cấp ngay lập tức.\nCâu 2. Điều gì xảy ra trong hệ miễn dịch của người nhận sau lần đầu? Tỷ lệ người Rh(−) tạo anti-D khi tiếp xúc máu Rh(+) theo slide LEC 10 trang 19 là bao nhiêu?\nCâu 3. Điều gì xảy ra ở *lần thứ hai* truyền máu Rh(+) và vì sao cần cẩn trọng ngay cả khi Rh(−) rất hiếm ở người Việt Nam (0,07%)?",
+    "answer_key": "Câu 1. Vì trong máu người Rh(−) bình thường *không có sẵn* kháng thể anti-D tự nhiên, nên hồng cầu Rh(+) không bị ngưng kết tức thì ở lần tiếp xúc đầu tiên.\nCâu 2. Tiếp xúc với kháng nguyên D trên hồng cầu Rh(+) kích thích hệ miễn dịch người Rh(−) sản xuất kháng thể miễn dịch IgG anti-D. Theo slide LEC 10 trang 19 là khoảng 80% (lưu ý sách Truyền máu SĐH nêu khoảng 50% — đều rất cao).\nCâu 3. Ở lần thứ hai, lượng anti-D đã có sẵn và cao sẽ tấn công, gây ngưng kết và tai biến tan máu nặng. Tuy Rh(−) hiếm ở Việt Nam (0,07%) nhưng càng hiếm lại càng dễ chủ quan bỏ sót nếu không định nhóm Rh bắt buộc trước truyền máu.\nDễ nhầm – Cho rằng truyền nhầm Rh lần đầu cũng gây tan máu cấp giống truyền nhầm ABO, hoặc nghĩ vì người Việt ít Rh(−) nên không cần xét nghiệm Rh.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 17 và 19; LEC 11. Sinh học di truyền nhóm máu.pdf, trang 47."
+  },
+  {
+    "title": "S23-L10-013 · Đọc kết quả phản ứng truyền máu giả lập theo cả ABO lẫn Rh(D)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng sau ghi các đơn vị *khối hồng cầu* có sẵn trong tủ máu giả lập và thông tin một người nhận:\n- Người nhận: nhóm máu **B, Rh(−)**.\n- Các túi hồng cầu dự kiến: (1) O, Rh(−); (2) B, Rh(+); (3) A, Rh(−); (4) AB, Rh(−); (5) B, Rh(−).\nCâu 1. Túi nào là lựa chọn *ưu tiên số một*?\nCâu 2. Phân tích từng túi còn lại (1, 2, 3, 4) có được phép truyền cho người nhận này hay không (ghi rõ lý do theo hệ ABO và Rh).\nCâu 3. Ngoài định nhóm ABO và Rh, cần thực hiện bước kiểm tra bắt buộc nào trước khi truyền thực tế?",
+    "answer_key": "Câu 1. Túi (5) B, Rh(−) là ưu tiên số một vì cùng cả hệ ABO lẫn hệ Rh(D).\nCâu 2. Túi (1) O, Rh(−): có thể dùng trong tình huống cấp cứu/thiếu máu cùng nhóm (vì là *khối hồng cầu* không có KN A, B và Rh(−) không có D). Túi (2) B, Rh(+): không được vì người nhận Rh(−) sẽ có nguy cơ sinh anti-D/tan máu. Túi (3) A, Rh(−): chống chỉ định vì người nhận nhóm B có anti-A sẽ ngưng kết hồng cầu A. Túi (4) AB, Rh(−): chống chỉ định vì có kháng nguyên A bị anti-A người nhận ngưng kết.\nCâu 3. Cần sàng lọc kháng thể bất thường và làm phản ứng hòa hợp (phản ứng chéo) giữa máu người nhận và đơn vị máu dự kiến truyền.\nDễ nhầm – Nhầm lẫn chiều truyền ngược của hệ Rh (lấy túi Rh(+) truyền cho người nhận Rh(−)).\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 13–14, 19; LEC 11. Sinh học di truyền nhóm máu.pdf, trang 20, 45, 47. Bối cảnh túi máu là giả lập."
+  },
+  {
+    "title": "S23-L10-014 · Vì sao độ tuổi ảnh hưởng tới cường độ phản ứng Simonin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "So sánh mẫu máu giả lập của hai cá thể cùng nhóm máu A:\n- Cá thể 1: Trẻ sơ sinh 2 tháng tuổi.\n- Cá thể 2: Trẻ em 9 tuổi khỏe mạnh.\nCâu 1. Dựa vào slide LEC 10 trang 5 và trang 9, so sánh mức độ biểu hiện kháng nguyên A trên hồng cầu và kháng thể tự nhiên anti-B trong huyết thanh của hai cá thể.\nCâu 2. Nếu thực hiện định nhóm ngược (Simonin) với HC mẫu B, mẫu nào có nguy cơ cho phản ứng yếu hoặc âm tính giả?\nCâu 3. Ở người cao tuổi, cả kháng nguyên ABH lẫn kháng thể tự nhiên biến đổi theo xu hướng nào?",
+    "answer_key": "Câu 1. Cá thể 1 (2 tháng tuổi): kháng nguyên A đã có nhưng chưa đầy đủ (đầy đủ lúc 3 tuổi); kháng thể tự nhiên anti-B *chưa hình thành đầy đủ* (chỉ sinh ra khi 6–8 tháng tuổi). Cá thể 2 (9 tuổi): kháng nguyên A đã đầy đủ và kháng thể tự nhiên anti-B đạt mức *tối đa* (đỉnh 8–10 tuổi).\nCâu 2. Cá thể 1 (2 tháng tuổi) dễ có phản ứng Simonin yếu hoặc âm tính giả do chưa tự tạo đủ IgM anti-B.\nCâu 3. Khi về già, cả mật độ kháng nguyên ABH lẫn hiệu giá kháng thể tự nhiên đều giảm dần.\nDễ nhầm – Nghĩ rằng trẻ sơ sinh đã có đầy đủ anti-A/anti-B tự nhiên ngay khi chào đời.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 5 và 9. Hai cá thể là giả lập."
+  },
+  {
+    "title": "S23-L10-015 · Dự phòng bất đồng Rh(D) trong thai kỳ bằng anti-D immunoglobulin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Slide LEC 10 trang 19 nêu: 'Anti-D được tạo ra trong khi mang thai với thai nhi có Rh(D) dương tính. Mức độ nhạy cảm có thể được bảo vệ khi sử dụng anti-D immunoglobulin trước và sau sinh.'\nCâu 1. Điều kiện nhóm máu của mẹ và thai nhi để có nguy cơ tạo anti-D là gì?\nCâu 2. Giải thích cơ chế vì sao tiêm anti-D immunoglobulin (trong vòng 72 giờ sau sinh theo handout) lại bảo vệ được *các lần mang thai sau*.\nCâu 3. Nêu lưu ý đối với phụ nữ Rh(D) âm tính trong độ tuổi sinh đẻ nếu cần truyền các chế phẩm máu.",
+    "answer_key": "Câu 1. Mẹ Rh(D) âm tính (dd) mang thai con Rh(D) dương tính (DD hoặc Dd).\nCâu 2. Khi hồng cầu Rh(+) của thai tràn vào máu mẹ (nhất là lúc chuyển dạ), anti-D immunoglobulin được tiêm vào sẽ gắn và trung hòa/loại bỏ sớm các hồng cầu Rh(+) này trước khi hệ miễn dịch của mẹ kịp nhận diện và tự sinh ra kháng thể miễn dịch IgG anti-D bền vững. Nhờ đó thai Rh(+) lần sau không bị anti-D của mẹ tấn công.\nCâu 3. Theo slide 19, phụ nữ Rh(D) âm tính (nhất là đang mang thai) không nên tiếp xúc với các sản phẩm từ máu có nhóm máu Rh(D) dương tính.\nDễ nhầm – Nghĩ rằng tiêm anti-D nhằm phá hủy kháng thể của đứa con hiện tại hoặc phải truyền máu Rh(+) cho mẹ.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 19; LEC10_Handout_Sinh_Ly_Nhom_Mau_Hong_Cau.docx, mục 2.2."
+  },
+  {
+    "title": "S23-L10-016 · Thí nghiệm cổ điển Landsteiner – Wiener phát hiện hệ Rh (1940)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Đọc sơ đồ"
+    ],
+    "case_content": "Đọc tóm tắt thí nghiệm năm 1940 trên slide LEC 10 trang 16: lấy hồng cầu của khỉ *Macacus Rhesus* tiêm cho thỏ → sau đó lấy huyết thanh thỏ trộn với hồng cầu người → một số mẫu bị ngưng kết, một số mẫu không ngưng kết.\nCâu 1. Trong thí nghiệm trên, thỏ đóng vai trò tạo ra thành phần miễn dịch gì trong huyết thanh?\nCâu 2. Nhóm người có hồng cầu bị huyết thanh thỏ làm ngưng kết được gọi là nhóm nào và nhóm không bị ngưng kết là nhóm nào?\nCâu 3. Vì sao hệ Rh được gọi là hệ phức tạp (trên slide 16 ghi bao nhiêu loại kháng thể)?",
+    "answer_key": "Câu 1. Thỏ được gây miễn dịch bởi hồng cầu khỉ Rhesus nên tạo ra *kháng thể chống lại kháng nguyên Rhesus (anti-Rh)* trong huyết thanh.\nCâu 2. Hồng cầu bị ngưng kết: Rh(+). Hồng cầu không bị ngưng kết: Rh(−).\nCâu 3. Vì hệ Rh có trên 45 loại kháng nguyên/kháng thể khác nhau (lưu ý slide gốc trang 16 gõ thiếu chữ h thành 'R', tên đúng là Rh).\nDễ nhầm – Cho rằng thí nghiệm lấy trực tiếp hồng cầu người trộn với hồng cầu khỉ mà không qua bước gây miễn dịch ở thỏ.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 16."
+  },
+  {
+    "title": "S23-L10-017 · Phát hiện kiểu hình hiếm Bombay từ bảng phản ứng ngưng kết",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Một bảng phản ứng ngưng kết giả lập mở rộng thêm cột **HC mẫu O** (mang kháng nguyên H):\n| Anti-A | Anti-B | HC mẫu A | HC mẫu B | HC mẫu O |\n|---|---|---|---|---|\n| − | − | + | + | + |\nCâu 1. Nếu chỉ làm bốn cột đầu (không có HC mẫu O), mẫu này sẽ bị định nhầm thành nhóm máu nào?\nCâu 2. Phản ứng dương tính (+) với HC mẫu O chứng tỏ trong huyết tương người này có thêm kháng thể gì? Kháng nguyên H có trên hồng cầu người này không?\nCâu 3. Nếu giả sử truyền khối hồng cầu nhóm O thông thường cho người này thì điều gì sẽ xảy ra? Nêu tên kiểu hình và kiểu gen ở locus Hh.",
+    "answer_key": "Câu 1. Sẽ bị định nhầm thành nhóm máu **O thông thường** (vì Anti-A −, Anti-B −, HC mẫu A +, HC mẫu B +).\nCâu 2. Phản ứng ngưng kết (+) với HC mẫu O chứng tỏ huyết tương có thêm kháng thể *anti-H*. Điều này suy ra trên hồng cầu người này *không có* kháng nguyên H.\nCâu 3. Nếu truyền hồng cầu nhóm O thông thường (có mang kháng nguyên H), anti-H trong huyết tương người nhận sẽ ngưng kết và phá hủy hồng cầu nhóm O đó (tai biến tan máu). Đây là kiểu hình **Bombay**, mang kiểu gen **hh** (đồng hợp lặn tại locus H trên NST 19).\nDễ nhầm – Tin rằng mọi mẫu âm tính với anti-A/anti-B đều an toàn khi nhận khối hồng cầu nhóm O.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 7; LEC 11. Sinh học di truyền nhóm máu.pdf, trang 25–26 (bảng so sánh O và Bombay); LEC10_Handout_Sinh_Ly_Nhom_Mau_Hong_Cau.docx, mục 1.2. Bảng giả lập."
+  },
+  {
+    "title": "S23-L10-018 · Nhận diện giới hạn kết luận và kiểm tra nhiệt độ bất hoạt IgM/IgG",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Trong phòng thí nghiệm giả lập, sinh viên có hai mẫu huyết thanh đều ngưng kết hồng cầu mẫu A:\n- Mẫu X: sau khi gia nhiệt ở 70 °C (theo điều kiện mô tả trong bài giảng), *mất hoàn toàn* khả năng ngưng kết.\n- Mẫu Y: sau khi gia nhiệt ở 70 °C, *vẫn còn* khả năng ngưng kết rõ.\nCâu 1. Dự đoán bản chất lớp kháng thể (IgM tự nhiên hay IgG miễn dịch) chiếm ưu thế ở Mẫu X và Mẫu Y. Giải thích từ dữ kiện.\nCâu 2. Trong thai kỳ, mẫu nào có nguy cơ cao hơn gây tan máu cho thai nhi mang kháng nguyên A?\nCâu 3. Nếu bệnh nhân mang Mẫu Y cần truyền máu, tại sao việc chỉ dựa vào kết quả định nhóm xuôi thường quy vẫn chưa đủ an toàn?",
+    "answer_key": "Câu 1. Mẫu X chủ yếu là kháng thể tự nhiên **IgM** (kháng thể lạnh, bị bất hoạt ở 70 °C theo slide trang 9). Mẫu Y có kháng thể miễn dịch **IgG** (không bị bất hoạt ở 70 °C).\nCâu 2. Mẫu Y nguy hiểm hơn vì kháng thể IgG qua được rau thai và gây vỡ hồng cầu mạnh; IgM tự nhiên không qua được rau thai.\nCâu 3. Định nhóm xuôi chỉ kiểm tra kháng nguyên trên hồng cầu người bệnh, không phát hiện được kháng thể miễn dịch IgG lưu hành trong huyết thanh (nguy cơ 'người cho nguy hiểm' hoặc kháng thể bất thường). Cần làm đủ định nhóm ngược, sàng lọc kháng thể bất thường và phản ứng hòa hợp.\nDễ nhầm – Đánh đồng mọi phản ứng ngưng kết kháng A đều chỉ do kháng thể IgM lạnh.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 9, 11, 13; LEC10_Handout_Sinh_Ly_Nhom_Mau_Hong_Cau.docx, bảng 1 và mục 1.5. Thí nghiệm X, Y là giả lập."
+  },
+  {
+    "title": "S23-L10-019 · So sánh giả thuyết khi phát hiện người Việt Nam nhóm A Rh(−) hiếm",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Tính toán"
+    ],
+    "case_content": "Dựa vào tỷ lệ phân bố độc lập trong slide LEC 10 (trang 12 và 17) ở người Việt Nam:\n- Nhóm A = 21,5%; Rh(D) âm tính = 0,07%.\nCâu 1. Ước tính xác suất một người Việt Nam chọn ngẫu nhiên đồng thời có nhóm máu **A, Rh(−)** (giả định hai hệ di truyền độc lập).\nCâu 2. Đổi xác suất đó ra tỷ lệ 'khoảng 1 người trên bao nhiêu người' (làm tròn đến hàng nghìn).\nCâu 3. Nêu một ứng dụng trong an toàn truyền máu và một ứng dụng trong quản lý thai kỳ khi phát hiện phụ nữ mang kiểu hình hiếm này.",
+    "answer_key": "Câu 1. Xác suất = P(A) × P(Rh−) = 0,215 × 0,0007 = 0,0001505 (= 0,01505%).\nCâu 2. Nghịch đảo: 1 / 0,0001505 ≈ 6.645 ≈ khoảng 1 người trong 6.600–7.000 người (nếu làm tròn hàng nghìn là khoảng 1/7.000).\nCâu 3. Trong truyền máu: ưu tiên truyền nhóm A, Rh(−) (tuyệt đối không truyền Rh(+) lặp lại để tránh sinh anti-D và tan máu nặng). Trong thai kỳ: nếu chồng Rh(+), cần theo dõi sát nguy cơ bất đồng Rh và dự phòng tiêm anti-D immunoglobulin trước/sau sinh (trong 72 giờ) để bảo vệ các lần mang thai sau.\nDễ nhầm – Nhầm phần trăm 0,07% thành số thập phân 0,07 (tính nhầm thành 7%).\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 12, 17, 19; LEC 11. Sinh học di truyền nhóm máu.pdf, trang 34 (NST 1) và 4 (NST 9, độc lập)."
+  },
+  {
+    "title": "S23-L10-020 · Liên hệ biểu hiện kháng nguyên ABH trong ghép cơ quan",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC10",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Slide LEC 10 trang 5 nêu kháng nguyên A, B, H còn có trên *tế bào nội mô mạch máu*. Sách Bài 7 và handout LEC 10 liên hệ điều này với ghép cơ quan (ví dụ ghép thận).\nXét một cặp giả lập: người cho thận nhóm máu **A**, người nhận thận nhóm máu **O**.\nCâu 1. Vì sao dù không truyền hồng cầu, việc ghép thận nhóm A cho người nhóm O vẫn có nguy cơ phản ứng miễn dịch tức thì dữ dội?\nCâu 2. Dựa vào danh sách mô không có kháng nguyên ABH (slide trang 5), nêu ba mô/tổ chức không mang ABH.\nCâu 3. Vì sao quy luật ghép cơ quan và truyền máu không chỉ phụ thuộc duy nhất vào ABO (gợi ý kết nối LEC 11 về HLA)?",
+    "answer_key": "Câu 1. Tế bào nội mô mạch máu của quả thận người cho mang kháng nguyên A. Khi nối mạch máu, kháng thể tự nhiên *anti-A* có sẵn trong huyết tương người nhận nhóm O sẽ tấn công trực tiếp lên nội mô mạch thận, có thể gây phản ứng thải ghép tức thì.\nCâu 2. Tế bào thần kinh, xương và võng mạc (slide trang 5).\nCâu 3. Ngoài hệ ABO (trên hồng cầu và nội mô), cơ thể còn có hệ thống kháng nguyên bạch cầu người (**HLA**, nằm trên NST 6p21.3) có tính đa hình rất cao trên hầu hết tế bào có nhân, giữ vai trò chủ yếu trong đánh giá phù hợp mô/cơ quan khi cấy ghép.\nDễ nhầm – Cho rằng chỉ cần rửa sạch hồng cầu trong thận hiến là loại bỏ được hoàn toàn kháng nguyên ABO.\nNguồn cho câu 1–3 – Lec10S2.3MD_NhomMauHongCau_N.pptx (1).pdf, trang 5; LEC10_Handout_Sinh_Ly_Nhom_Mau_Hong_Cau.docx, mục 1.5; LEC 11. Sinh học di truyền nhóm máu.pdf, trang 42–43."
+  }
+]

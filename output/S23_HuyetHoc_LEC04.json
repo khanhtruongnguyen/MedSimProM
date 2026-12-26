@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L04-001 · Ba giai đoạn liên hoàn sau tổn thương thành mạch",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Sắp thứ tự"
+    ],
+    "case_content": "Sau khi một mạch máu nhỏ bị rách, sinh viên ghi lại sáu hiện tượng sinh lý theo thứ tự xáo trộn:\nA. Plasmin làm tan sợi fibrin để trả lại sự thông thoáng lòng mạch\nB. Co mạch tức thời tại chỗ tổn thương\nC. Tiểu cầu dính vào collagen dưới nội mạc nhờ vWF và GPIb\nD. Thrombin chuyển fibrinogen thành sợi fibrin\nE. Giải phóng ADP, thromboxan A₂ gây ngưng tập tạo nút tiểu cầu\nF. Yếu tố XIIIa cùng Ca²⁺ làm mạng lưới fibrin bền vững không hòa tan\nCâu 1. Sắp xếp sáu hiện tượng A–F theo đúng trình tự thời gian từ lúc mạch bị tổn thương.\nCâu 2. Xếp mỗi hiện tượng vào đúng một trong ba giai đoạn lớn trên slide LEC 4 trang 3: cầm máu thì đầu, đông máu huyết tương, hay tiêu sợi huyết.\nCâu 3. Nêu ba cơ chế phối hợp gây co mạch tức thời ngay sau tổn thương mạch.",
+    "answer_key": "Câu 1. Thứ tự đúng: B → C → E → D → F → A.\nCâu 2. Cầm máu thì đầu gồm B, C, E. Đông máu huyết tương gồm D, F. Tiêu sợi huyết gồm A.\nCâu 3. Theo slide LEC 4 trang 4, ba cơ chế gây co mạch là: (1) phản xạ thần kinh do đau; (2) co cơ trơn thành mạch tại chỗ do chính tổn thương khởi phát; (3) các yếu tố thể dịch từ mô tổn thương và tiểu cầu (thromboxan A₂, serotonin và epinephrin).\nDễ nhầm – Nhầm lẫn rằng mạng lưới fibrin hình thành trước nút tiểu cầu.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 3–4, 6–9."
+  },
+  {
+    "title": "S23-L04-002 · Phân biệt hai loại hạt trong tiểu cầu và vai trò co rút",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng sau tóm tắt các thành phần cấu tạo bên trong tiểu cầu (LEC 4, trang 5):\n| Thành phần | Các chất chính chứa bên trong |\n|---|---|\n| Hạt alpha (α) | PDGF (yếu tố tăng trưởng nguồn tiểu cầu) |\n| Hạt đặc | ADP, ATP, Ca²⁺, serotonin, epinephrin |\n| Phân tử co rút | Actin, myosin, thrombosthenin |\n| Màng tiểu cầu | Giàu phospholipid (PF₃) và lớp glycoprotein bề mặt |\nCâu 1. Nêu chức năng của PDGF trong hạt alpha sau khi mạch máu tổn thương.\nCâu 2. Các chất trong hạt đặc (ADP, serotonin, epinephrin) tham gia hỗ trợ hai quá trình nào của cầm máu ban đầu?\nCâu 3. Nếu thiếu các phân tử actin, myosin và thrombosthenin thì hiện tượng nào sau khi cục máu đông hình thành sẽ bị rối loạn?",
+    "answer_key": "Câu 1. PDGF (platelet-derived growth factor) giúp làm liền vết thương (hỗ trợ phục hồi thành mạch).\nCâu 2. Hỗ trợ co mạch (serotonin, epinephrin) và ngưng tập tiểu cầu để chiêu mộ thêm tiểu cầu tạo nút tiểu cầu (ADP, cùng thromboxan A₂ do enzym tiểu cầu tổng hợp).\nCâu 3. Quá trình co cục máu đông (và ép tiết huyết thanh) sẽ bị rối loạn vì actin, myosin và thrombosthenin là bộ máy protein co rút giúp co cục máu đông và kéo sát mép vết thương.\nDễ nhầm – Nhầm lẫn PF₃ nằm trong hạt đặc (thực tế PF₃ là phospholipid trên màng tiểu cầu được bộc lộ khi hoạt hóa).\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 5–6; sách/Bai-07-Sinh-ly-mau.md, dòng 670–676 (co cục máu đông)."
+  },
+  {
+    "title": "S23-L04-003 · Phân nhóm ba loại yếu tố đông máu theo tính chất hóa sinh",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 4 trang 8 chia các yếu tố đông máu thành ba nhóm lớn:\n- Nhóm tiếp xúc\n- Nhóm prothrombin\n- Nhóm fibrinogen\nDanh sách yếu tố: I, II, V, VII, VIII, IX, X, XI, XII, XIII, prekallikrein, kininogen (HMWK).\nCâu 1. Xếp đủ 12 yếu tố trên vào đúng ba nhóm.\nCâu 2. Nhóm nào bắt buộc phụ thuộc vitamin K khi tổng hợp tại gan và cần Ca²⁺ khi hoạt hóa?\nCâu 3. Nhóm nào bị tiêu thụ hoàn toàn trong quá trình đông máu (không có mặt trong huyết thanh)?",
+    "answer_key": "Câu 1. Nhóm tiếp xúc: XI, XII, prekallikrein, kininogen (HMWK). Nhóm prothrombin: II, VII, IX, X. Nhóm fibrinogen: I, V, VIII, XIII.\nCâu 2. Nhóm prothrombin (II, VII, IX, X) phụ thuộc vitamin K khi tổng hợp tại gan và cần Ca²⁺ khi hoạt hóa.\nCâu 3. Nhóm fibrinogen (I, V, VIII, XIII) bị tiêu thụ trong quá trình đông máu nên không còn mặt trong huyết thanh (ngoài ra yếu tố II trong nhóm prothrombin cũng bị tiêu thụ).\nDễ nhầm – Xếp yếu tố VIII hoặc V vào nhóm phụ thuộc vitamin K (thực tế chúng thuộc nhóm fibrinogen và không bền trong huyết tương lưu trữ).\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 8."
+  },
+  {
+    "title": "S23-L04-004 · Thời gian bán hủy và nơi tổng hợp của một số yếu tố đông máu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng trích từ LEC 4 trang 7 (cột nồng độ huyết tương mg/L theo chuẩn handout):\n| Yếu tố | Nơi tổng hợp | Thời gian bán hủy (T½) |\n|---|---|---|\n| I – Fibrinogen | Gan | 4–5 ngày |\n| II – Prothrombin | Gan (có vitamin K) | 3 ngày |\n| VII – Proconvertin | Gan (có vitamin K) | 4–7 giờ |\n| VIII – Chống hemophilia A | Gan | 8–10 giờ |\n| IX – Christmas | Gan (có vitamin K) | 24 giờ |\n| X – Stuart-Prower | Gan (có vitamin K) | 2 ngày |\nCâu 1. Trong bốn yếu tố phụ thuộc vitamin K (II, VII, IX, X), yếu tố nào có thời gian bán hủy ngắn nhất và yếu tố nào dài nhất?\nCâu 2. Dựa vào T½, khi gan ngừng tổng hợp các yếu tố phụ thuộc vitamin K đột ngột, xét nghiệm nào (PT hay aPTT) có xu hướng biến đổi sớm hơn?\nCâu 3. Kể tên yếu tố đông máu có thời gian bán hủy dài nhất trong bảng trên.",
+    "answer_key": "Câu 1. Yếu tố VII có T½ ngắn nhất (4–7 giờ). Yếu tố II (prothrombin) có T½ dài nhất trong bốn yếu tố phụ thuộc vitamin K (3 ngày).\nCâu 2. PT (thăm dò đường ngoại sinh và đường chung) có xu hướng kéo dài sớm hơn vì phụ thuộc trực tiếp vào yếu tố VII — yếu tố có T½ rất ngắn (4–7 giờ) nên giảm hoạt tính trước tiên.\nCâu 3. Fibrinogen (yếu tố I) có thời gian bán hủy dài nhất trong bảng đã cho (4–5 ngày).\nDễ nhầm – Nghĩ cả bốn yếu tố II, VII, IX, X đều giảm với tốc độ như nhau ngay sau khi thiếu vitamin K.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 7; LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, bảng 1."
+  },
+  {
+    "title": "S23-L04-005 · Phân biệt con đường nội sinh, ngoại sinh và đường chung",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Đọc sơ đồ"
+    ],
+    "case_content": "Dựa vào sơ đồ đông máu huyết tương (LEC 4, trang 8), hai con đường khởi phát riêng biệt trước khi gặp nhau ở con đường chung.\nCâu 1. Kể tên yếu tố khởi phát và các yếu tố chính thuộc con đường ngoại sinh.\nCâu 2. Kể tên các yếu tố chính thuộc con đường nội sinh trước khi tạo Xa.\nCâu 3. Hai con đường hội tụ tại yếu tố nào, và những thành phần nào tạo nên phức hợp prothrombinase?",
+    "answer_key": "Câu 1. Con đường ngoại sinh khởi phát từ yếu tố tổ chức (TF / yếu tố III) kết hợp yếu tố VII và Ca²⁺ tạo phức hợp VIIa–TF, hoạt hóa trực tiếp X thành Xa (và theo sơ đồ hiện đại còn hoạt hóa yếu tố IX → IXa).\nCâu 2. Con đường nội sinh gồm các yếu tố tiếp xúc (XII, prekallikrein, kininogen/HMWK, XI) → XIa hoạt hóa IX → IXa cùng VIIIa, Ca²⁺ và phospholipid (PL/PF₃) hoạt hóa X thành Xa.\nCâu 3. Hai con đường hội tụ tại yếu tố X/Xa (con đường chung). Phức hợp prothrombinase gồm: Xa + Va + Ca²⁺ + phospholipid (PL/PF₃), giúp chuyển prothrombin (II) thành thrombin (IIa).\nDễ nhầm – Xếp yếu tố VII vào con đường nội sinh hoặc quên vai trò của Ca²⁺ và phospholipid.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 7–8."
+  },
+  {
+    "title": "S23-L04-006 · Cơ chế tạo huyết khối (thrombus) và cục thuyên tắc (embolus)",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Phân biệt"
+    ],
+    "case_content": "Slide LEC 4 trang 9 phân biệt hai khái niệm của đông máu bệnh lý:\n- Thrombus (huyết khối)\n- Embolus (cục thuyên tắc)\nCâu 1. Phân biệt sự khác nhau về vị trí và tính di động giữa thrombus và embolus.\nCâu 2. Nêu hậu quả chính đối với vùng mô được cấp máu khi thrombus gây hẹp hoặc tắc lòng mạch.\nCâu 3. Một cục máu đông hình thành ở thành mạch lớn rồi bong ra, trôi đi gây tắc nhánh động mạch não nhỏ được gọi là gì?",
+    "answer_key": "Câu 1. Thrombus (huyết khối) là cục máu đông hình thành và bám tại chỗ trên thành mạch. Embolus (cục thuyên tắc) là khi thrombus bị ngắt rời khỏi thành mạch và trôi lưu hành theo dòng máu.\nCâu 2. Vùng mô do mạch đó chi phối không được nuôi dưỡng đầy đủ (thiếu máu cục bộ, có thể hoại tử).\nCâu 3. Gọi là embolus (cục thuyên tắc) — trong ví dụ trên gây thuyên tắc động mạch não.\nDễ nhầm – Dùng hai từ thrombus và embolus thay thế tùy tiện cho nhau.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 9."
+  },
+  {
+    "title": "S23-L04-007 · Nhận diện giai đoạn tiêu sợi huyết và sản phẩm thoái giáng fibrin",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Đọc sơ đồ"
+    ],
+    "case_content": "Sơ đồ tiêu sợi huyết trên slide LEC 4 trang 9 mô tả quá trình chuyển plasminogen → plasmin để phân giải fibrin thành các mảnh X → Y+D → E+D.\nCâu 1. Mục đích sinh lý chính của giai đoạn tiêu sợi huyết là gì?\nCâu 2. Kể tên hai chất hoạt hóa nội sinh và hai chất hoạt hóa ngoại sinh của plasminogen theo sơ đồ trang 9.\nCâu 3. Ngoài fibrin, enzym plasmin còn có thể tiêu hủy những yếu tố đông máu nào được ghi trên slide?",
+    "answer_key": "Câu 1. Làm tan mạng lưới fibrin để trả lại sự thông thoáng cho mạch máu sau khi vết thương được bịt kín.\nCâu 2. Hoạt hóa nội sinh: yếu tố XIIa và kallikrein. Hoạt hóa ngoại sinh: tPA (chất hoạt hóa plasminogen mô) và urokinase (ngoài ra còn có thuốc streptokinase).\nCâu 3. Theo slide LEC 4 trang 9, plasmin còn tiêu hủy fibrinogen, yếu tố V, yếu tố VIII và nhiều protein khác.\nDễ nhầm – Nghĩ rằng plasmin chỉ cắt đặc hiệu duy nhất fibrin mà không ảnh hưởng tới fibrinogen hay các yếu tố đông máu khác.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 9."
+  },
+  {
+    "title": "S23-L04-008 · Nhận diện năm chất ức chế serin protease trong lòng mạch",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng nhóm 1 các chất ức chế đông máu sinh lý (LEC 4, trang 10):\n| Chất ức chế serin protease | Nơi tổng hợp | Nồng độ HT (µmol/L) | Men bị ức chế chính |\n|---|---|---|---|\n| Antithrombin III (AT III) | Gan, tế bào nội mô | 4,1 ± 3 | Thrombin, Xa, IXa, XIIa, kallikrein |\n| α₂-macroglobulin | Gan | 2,96 ± 0,15 | Thrombin, kallikrein |\n| α₁-antitrypsin | Gan | 53,7 ± 8,3 | Thrombin, kallikrein, XIa |\n| C1 ức chế | Gan | 2,3 ± 0,3 | Kallikrein, XIIa, XIa |\n| Đồng yếu tố II của heparin | Gan | 1,37 ± 0,4 | Thrombin |\nCâu 1. Chất nào có phạm vi ức chế bao trùm cả thrombin (IIa), Xa, IXa, XIIa và kallikrein?\nCâu 2. Chất nào có nồng độ huyết tương cao nhất trong bảng?\nCâu 3. Hậu quả chung gì có thể xảy ra nếu cơ thể thiếu hụt một trong các chất ức chế sinh lý này?",
+    "answer_key": "Câu 1. Antithrombin III (AT III).\nCâu 2. α₁-antitrypsin (53,7 ± 8,3 µmol/L).\nCâu 3. Cán cân đông – chống đông lệch về phía tăng đông, dẫn tới nguy cơ hình thành huyết khối và tắc mạch.\nDễ nhầm – Nhầm lẫn rằng chỉ cần có heparin thì máu mới không đông (thực tế ngay khi không tiêm thuốc, cơ thể vẫn có sẵn các chất ức chế sinh lý trong huyết tương).\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 10."
+  },
+  {
+    "title": "S23-L04-009 · Vì sao máu bình thường lưu thông trong lòng mạch không đông",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Một sinh viên giải thích: 'Máu không đông trong lòng mạch chỉ vì trong máu bình thường có sẵn antithrombin III.'\nCâu 1. Giải thích vì sao câu trả lời trên còn chưa đầy đủ (nêu đủ ba nhóm yếu tố bảo vệ lớn theo bài giảng và sách).\nCâu 2. Trình bày vai trò riêng biệt của từng thành phần trong hệ ức chế nhóm 2: protein C, thrombomodulin và protein S (slide LEC 4 trang 11).\nCâu 3. Trong hai chất protein C và protein S, điều kiện nào tại gan bắt buộc cần cho quá trình tổng hợp chúng?",
+    "answer_key": "Câu 1. Chưa đầy đủ vì ngoài các chất ức chế serin protease (nhóm 1 như AT III), máu không đông nhờ: (a) đặc tính bề mặt nội mô lành (trơn nhẵn, tích điện âm/glycocalyx đẩy yếu tố đông máu và tiểu cầu, tiết PGI₂); (b) dòng máu chảy liên tục pha loãng các yếu tố vừa hoạt hóa cục bộ và đưa về gan thải trừ; (c) hệ thống ức chế nhóm 2 (protein C – thrombomodulin – protein S).\nCâu 2. Thrombomodulin nằm trên tế bào nội mô, là đồng yếu tố giúp thrombin hoạt hóa protein C (đồng thời gắn thrombin làm mất khả năng gây đông). Protein C (zymogen của serin protease) khi hoạt hóa sẽ thoái hóa yếu tố Va và VIIIa. Protein S là đồng yếu tố hỗ trợ protein C bất hoạt Va và VIIIa.\nCâu 3. Cả protein C và protein S đều được tổng hợp tại tế bào gan với sự có mặt của vitamin K.\nDễ nhầm – Nghĩ vitamin K chỉ liên quan đến các yếu tố gây đông (II, VII, IX, X) mà quên protein C và S cũng phụ thuộc vitamin K.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 10–11; sách/Bai-07-Sinh-ly-mau.md, dòng 696–724; LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, mục 3.2 (bảng 4)."
+  },
+  {
+    "title": "S23-L04-010 · Đọc bảng xét nghiệm đông máu theo giai đoạn",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng kết quả giả lập thăm dò đông máu ở hai bệnh nhân (P và Q):\n| Xét nghiệm | Bệnh nhân P | Bệnh nhân Q | Khoảng tham chiếu (handout) |\n|---|---|---|---|\n| Số lượng tiểu cầu (G/L) | 220 | 240 | 150–300 |\n| PT (giây) | 12,5 | 21,0 | 11–13 |\n| aPTT (giây) | 64,0 | 31,0 | 27–35 |\n| Fibrinogen (g/L) | 3,1 | 3,0 | 2–5 |\n(Chú thích: PT là thời gian prothrombin; aPTT là thời gian thromboplastin từng phần hoạt hóa.)\nCâu 1. Mỗi bệnh nhân P và Q đang có bất thường ở con đường đông máu nào (nội sinh, ngoại sinh hay đường chung)? Dữ kiện nào cho thấy điều đó?\nCâu 2. Nêu các yếu tố đông máu điển hình có thể thiếu hụt phù hợp với kết quả của P và của Q.\nCâu 3. Vì sao kết quả tiểu cầu bình thường ở cả hai không loại trừ rối loạn chảy máu?",
+    "answer_key": "Câu 1. Bệnh nhân P bất thường con đường nội sinh (aPTT kéo dài 64,0 giây > 35 giây, trong khi PT và fibrinogen bình thường). Bệnh nhân Q bất thường con đường ngoại sinh (PT kéo dài 21,0 giây > 13 giây, trong khi aPTT và fibrinogen bình thường).\nCâu 2. Ở P: nghĩ tới thiếu hụt các yếu tố đường nội sinh như VIII (hemophilia A), IX (hemophilia B) hoặc XI, XII (hoặc có kháng đông nội sinh/heparin). Ở Q: nghĩ tới thiếu yếu tố VII (đường ngoại sinh) hoặc giai đoạn sớm của thiếu vitamin K (do VII có T½ rất ngắn 4–7 giờ).\nCâu 3. Quá trình cầm máu gồm cả nút tiểu cầu và đông máu huyết tương. Tiểu cầu bình thường chỉ gợi ý số lượng tiểu cầu đủ, chưa đánh giá được mạng lưới fibrin do đông máu huyết tương tạo ra (và cũng chưa loại trừ rối loạn chức năng tiểu cầu).\nDễ nhầm – Nhầm xét nghiệm PT (đường ngoại sinh) với aPTT (đường nội sinh).\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 7–8, 12; LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, bảng 6. Số liệu P, Q là giả lập."
+  },
+  {
+    "title": "S23-L04-011 · Vai trò phản hồi dương của thrombin và yếu tố XIIIa",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Chuỗi nguyên nhân"
+    ],
+    "case_content": "Khi prothrombinase chuyển prothrombin (II) thành thrombin (IIa), thrombin không chỉ tác động lên fibrinogen (I). Xét hai tình huống giả lập:\n- Tình huống 1: Không còn ion Ca²⁺ tự do trong mẫu máu.\n- Tình huống 2: Thiếu hụt riêng yếu tố XIII (yếu tố ổn định fibrin).\nCâu 1. Mô tả chuỗi biến đổi từ fibrinogen (I) → fibrin đơn phân → fibrin polyme → fibrin không hòa tan bền vững.\nCâu 2. Ở Tình huống 1 (mất Ca²⁺), phản ứng tạo prothrombinase và hoạt hóa XIIIa bị ảnh hưởng như thế nào?\nCâu 3. Ở Tình huống 2 (thiếu XIII), cục máu đông ban đầu có hình thành không và chất lượng cục máu khác bình thường ở điểm nào?",
+    "answer_key": "Câu 1. Thrombin cắt fibrinogen (I) tạo fibrin đơn phân (monome) kèm fibrinopeptid A và B → các đơn phân tự trùng hợp thành fibrin polyme → yếu tố XIIIa (được thrombin hoạt hóa, cần Ca²⁺) tạo liên kết chéo giúp chuyển thành fibrin không hòa tan bền vững.\nCâu 2. Ion Ca²⁺ (yếu tố IV) cần cho cả các phức hợp hoạt hóa ở đường nội sinh, ngoại sinh, phức hợp prothrombinase (Xa + Va + Ca²⁺ + PL) và bước XIIIa ổn định fibrin. Do đó mất Ca²⁺ tự do sẽ chặn quá trình đông máu (đó cũng là nguyên lý của các chất chống đông ống nghiệm như citrat, oxalat, EDTA).\nCâu 3. Cục máu vẫn có thể hình thành tới mức fibrin polyme nhờ thrombin, nhưng thiếu XIIIa làm mạng lưới không được gắn chéo bền vững nên dễ tan/kém ổn định.\nDễ nhầm – Nghĩ rằng cứ có thrombin cắt fibrinogen là mặc nhiên tạo được cục máu đông bền vững mà không cần yếu tố XIIIa và Ca²⁺.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 3, 7–8; LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, mục 2.2.2."
+  },
+  {
+    "title": "S23-L04-012 · So sánh cơ chế đông máu trong ống thủy tinh và ống tráng silicon",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Sinh viên cho hai phần máu vừa lấy (không pha thuốc chống đông) vào hai loại ống khác nhau:\n- Ống 1: Ống thủy tinh thường.\n- Ống 2: Ống đã được tráng silicon ở mặt trong.\nCâu 1. Trong ống nghiệm không có mô tổn thương giải phóng yếu tố tổ chức (TF), máu đông theo con đường nào (nội sinh hay ngoại sinh)?\nCâu 2. So sánh thời gian đông máu tương đối giữa Ống 1 và Ống 2 và giải thích cơ chế.\nCâu 3. Nếu thêm natri citrat đúng tỷ lệ vào Ống 1, máu không đông do cơ chế nào?",
+    "answer_key": "Câu 1. Máu đông theo con đường nội sinh vì trong ống nghiệm không có yếu tố tổ chức (TF) của mô tổn thương để khởi phát đường ngoại sinh.\nCâu 2. Máu trong Ống 1 (thủy tinh) đông nhanh hơn Ống 2 (tráng silicon). Bề mặt thủy tinh tích điện âm kích thích trực tiếp các yếu tố tiếp xúc (như XII) và làm vỡ/hoạt hóa tiểu cầu. Lớp tráng silicon ngăn bề mặt tiếp xúc tích điện âm này nên kéo dài thời gian đông máu rất lâu.\nCâu 3. Natri citrat kết hợp làm mất ion Ca²⁺ tự do trong máu (tạo calci citrat), mà Ca²⁺ bắt buộc cần cho các phức hợp hoạt hóa đông máu nên máu không đông.\nDễ nhầm – Nghĩ rằng máu để ngoài không khí luôn đông qua con đường ngoại sinh.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 8 và 11; sách/Bai-07-Sinh-ly-mau.md, dòng 744–748 (mục 7.6.2); LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, mục 2.2.1."
+  },
+  {
+    "title": "S23-L04-013 · So sánh hai thuốc chống đông heparin và warfarin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "So sánh"
+    ],
+    "case_content": "Bảng đối chiếu khuyết ô trích từ slide LEC 4 trang 12:\n| Tính chất | Heparin | Warfarin (dẫn xuất coumarin) |\n|---|---|---|\n| Nơi tác dụng | ? (1) | Chỉ in vivo |\n| Khởi đầu tác dụng | Nhanh | ? (2) |\n| Chất chống độc | Protamin | ? (3) |\n| Dùng cho phụ nữ có thai | ? (4) | Không được sử dụng |\n| Xét nghiệm theo dõi | aPTT | ? (5) |\nCâu 1. Điền đúng nội dung vào (1)–(5).\nCâu 2. Giải thích vì sao warfarin không có tác dụng chống đông in vitro (trong ống nghiệm) còn heparin lại dùng được cả in vivo lẫn in vitro.\nCâu 3. Vì sao warfarin chống chỉ định ở phụ nữ có thai còn heparin được sử dụng?",
+    "answer_key": "Câu 1. (1) Cả in vivo và in vitro. (2) Chậm. (3) Vitamin K. (4) Được sử dụng. (5) PT (INR).\nCâu 2. Heparin gắn và hoạt hóa trực tiếp antithrombin III có sẵn trong huyết tương nên bất hoạt ngay IIa, Xa, IXa cả trong cơ thể lẫn trong ống nghiệm. Ngược lại, warfarin phải tác động tại gan (ức chế cạnh tranh với vitamin K để giảm tổng hợp yếu tố II, VII, IX, X mới) nên hoàn toàn vô tác dụng khi máu đã tách ra ống nghiệm.\nCâu 3. Warfarin là phân tử nhỏ tan trong lipid nên đi qua nhau thai, gây nguy cơ bất thường/chảy máu cho thai. Heparin là chất trùng hợp lớn, mang điện âm nên không qua được nhau thai.\nDễ nhầm – Nhầm xét nghiệm theo dõi giữa hai thuốc (theo dõi warfarin bằng aPTT hoặc heparin bằng INR).\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 12; sách/Bai-07-Sinh-ly-mau.md, dòng 730–738."
+  },
+  {
+    "title": "S23-L04-014 · Vì sao co cục máu đông gắn với chức năng tiểu cầu",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Sau khi đông máu trong ống nghiệm khoảng 20–60 phút, một mẫu máu bình thường co nhỏ cục máu đông lại và ép tiết ra dịch màu vàng nhạt.\nỞ một mẫu bệnh lý giả lập có số lượng tiểu cầu giảm nặng (15 G/L), cục máu đông hình thành nhưng không co lại sau nhiều giờ.\nCâu 1. Dịch màu vàng nhạt tiết ra khi cục máu co lại gọi là huyết thanh hay huyết tương? Khác nhau cơ bản với thành phần còn lại ở điểm nào?\nCâu 2. Giải thích cơ chế vì sao mẫu giảm tiểu cầu nặng lại không co cục máu đông.\nCâu 3. Trong máu lưu thông bình thường, nút tiểu cầu ban đầu đảm bảo cầm máu ở loại mạch nào và vì sao vẫn cần đông máu huyết tương gia cố?",
+    "answer_key": "Câu 1. Gọi là huyết thanh. Khác biệt cơ bản là huyết thanh không còn fibrinogen (và đã mất các yếu tố bị tiêu thụ như I, II, V, VIII, XIII), nên huyết thanh không tự đông lại được nữa; còn huyết tương vẫn còn fibrinogen và các yếu tố đông máu.\nCâu 2. Co cục máu đông phụ thuộc vào tiểu cầu: sau khi được thrombin và Ca²⁺ kích hoạt, protein co rút thrombosthenin (actomyosin) làm co các chân giả tiểu cầu bám vào sợi fibrin để kéo chặt mạng lưới. Khi giảm tiểu cầu quá nặng, lực co rút không đủ nên cục máu không co.\nCâu 3. Theo slide LEC 4 trang 6, nút tiểu cầu ban đầu chỉ đảm bảo cầm máu tạm thời ở những mạch máu nhỏ. Để bịt chắc vết thương và ngăn chảy lại, cần đông máu huyết tương tạo mạng lưới fibrin không hòa tan gia cố.\nDễ nhầm – Gọi lẫn dịch tách từ ống máu đã đông (huyết thanh) là huyết tương.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 5–6, 8; sách/Bai-07-Sinh-ly-mau.md, dòng 670–676."
+  },
+  {
+    "title": "S23-L04-015 · Cầu nối giữa đường ngoại sinh và nội sinh (VIIa–TF → IX)",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Đọc sơ đồ"
+    ],
+    "case_content": "Trong sơ đồ đông máu huyết tương ở LEC 4 trang 8, có một mũi tên đỏ đậm đi từ phức hợp VIIa–TF (đường ngoại sinh) sang hoạt hóa yếu tố IX thành IXa (đường nội sinh).\nCâu 1. Mũi tên này cho thấy hai con đường nội sinh và ngoại sinh có hoàn toàn tách rời nhau trong cơ thể sống (in vivo) không? Giải thích.\nCâu 2. Nếu một người thiếu yếu tố VIII (hemophilia A), tại sao vẫn xảy ra chảy máu nặng dù đường ngoại sinh (VIIa–TF → Xa) vẫn còn nguyên vẹn?\nCâu 3. Khi máu tiếp xúc với mặt dưới nội mạc bị tổn thương, yếu tố nào ở con đường nội sinh được hoạt hóa sớm cùng với kallikrein và HMWK?",
+    "answer_key": "Câu 1. Không hoàn toàn tách rời. Phức hợp VIIa–TF ở đường ngoại sinh không chỉ hoạt hóa trực tiếp X thành Xa mà còn hoạt hóa yếu tố IX thành IXa, liên kết chặt chẽ với nhánh khuếch đại của đường nội sinh.\nCâu 2. Mặc dù VIIa–TF khởi phát tạo một lượng nhỏ Xa và thrombin ban đầu, nhưng để duy trì và khuếch đại đủ lượng thrombin tạo mạng lưới fibrin vững chắc (đặc biệt nhờ phức hợp IXa–VIIIa–Ca²⁺–PL hoạt hóa X mạnh mẽ), cơ thể vẫn cần cả yếu tố VIII và IX. Thiếu VIII làm khâu khuếch đại bị đứt gãy.\nCâu 3. Yếu tố XII (Hageman) được hoạt hóa thành XIIa khi tiếp xúc bề mặt tích điện âm/dưới nội mạc cùng prekallikrein (PK) và kininogen trọng lượng phân tử cao (HMWK).\nDễ nhầm – Cho rằng đường nội sinh và đường ngoại sinh hoạt động như hai hệ thống độc lập hoàn toàn trong cơ thể.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 8; sách/Bai-07-Sinh-ly-mau.md, dòng 656–666 (mục 7.3.3)."
+  },
+  {
+    "title": "S23-L04-016 · Phân biệt ba nhóm yếu tố khi bảo quản huyết tương lưu trữ",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Phân tích"
+    ],
+    "case_content": "Bảng sau tổng hợp độ ổn định trong huyết tương lưu trữ của hai yếu tố trích từ LEC 4 trang 8:\n- Nhóm A (gồm XI, XII, prekallikrein, HMWK): ổn định tốt.\n- Nhóm B (gồm II, VII, IX, X): ổn định tốt.\n- Nhóm C (gồm I, V, VIII, XIII): trong đó V và VIII mất hoạt tính trong huyết tương lưu trữ.\nCâu 1. Dựa vào đặc tính trên, nếu cần đánh giá chính xác hoạt tính yếu tố V và VIII thì bệnh phẩm huyết tương cần được xử lý/bảo quản ra sao về mặt thời gian?\nCâu 2. Trong bốn yếu tố của Nhóm B (II, VII, IX, X), những yếu tố nào còn tồn tại trong huyết thanh sau khi đông máu đã kết thúc?\nCâu 3. Vì sao các yếu tố Nhóm A lại không bị ảnh hưởng khi sử dụng thuốc kháng vitamin K?",
+    "answer_key": "Câu 1. Yếu tố V và VIII là các yếu tố không bền, dễ mất hoạt tính khi để lâu. Do đó huyết tương cần được tách, vận chuyển nhanh và/hoặc thực hiện xét nghiệm sớm (nếu lưu trữ phải cấp đông đúng quy trình chuyên môn thay vì để lâu ở nhiệt độ thường).\nCâu 2. Theo slide LEC 4 trang 8, trừ yếu tố II (bị tiêu thụ để tạo thrombin), ba yếu tố VII, IX và X còn mặt trong huyết thanh.\nCâu 3. Các yếu tố Nhóm tiếp xúc (XI, XII, prekallikrein, kininogen) không phụ thuộc vào vitamin K khi tổng hợp ở gan và cũng không phụ thuộc Ca²⁺ trong quá trình hoạt hóa.\nDễ nhầm – Cho rằng mọi yếu tố đông máu trong huyết tương đều có độ bền lưu trữ như nhau.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 8."
+  },
+  {
+    "title": "S23-L04-017 · So sánh hai giả thuyết kéo dài cả PT lẫn aPTT",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Một tình huống giả lập ghi nhận kết quả xét nghiệm đông máu: PT kéo dài rõ, aPTT kéo dài rõ, số lượng tiểu cầu giảm nhẹ.\nHai sinh viên đưa ra hai giả thuyết:\n- Giả thuyết 1: Thiếu hụt đơn độc yếu tố VIII (hemophilia A).\n- Giả thuyết 2: Thiếu vitamin K nặng hoặc bệnh lý giảm tổng hợp ở gan ảnh hưởng cả đường nội sinh, ngoại sinh và đường chung (hoặc rối loạn tiêu thụ nhiều yếu tố).\nCâu 1. Dựa vào sơ đồ đông máu (LEC 4, trang 8), vì sao Giả thuyết 1 không giải thích được toàn bộ bảng kết quả?\nCâu 2. Chỉ ra các yếu tố đông máu nằm ở vị trí có thể làm kéo dài đồng thời cả PT và aPTT.\nCâu 3. Nêu thêm hai xét nghiệm cần bổ sung để phân biệt giữa thiếu vitamin K/giảm tổng hợp gan với đông máu rải rác trong lòng mạch (DIC).",
+    "answer_key": "Câu 1. Yếu tố VIII chỉ thuộc con đường nội sinh (phức hợp IXa–VIIIa). Thiếu đơn độc yếu tố VIII làm kéo dài aPTT nhưng không làm kéo dài PT (đường ngoại sinh vẫn bình thường) và không gây giảm tiểu cầu.\nCâu 2. Kéo dài cả PT lẫn aPTT xảy ra khi giảm yếu tố ở con đường chung (X, V, II, I/fibrinogen) hoặc giảm đồng thời nhiều yếu tố của cả hai đường (như thiếu vitamin K làm giảm II, VII, IX, X; suy gan nặng giảm hầu hết yếu tố; hoặc tiêu thụ trong DIC).\nCâu 3. Cần bổ sung định lượng fibrinogen và D-dimer (hoặc nghiệm pháp đánh giá tiêu sợi huyết như Von Kaulla/nghiệm pháp rượu), đồng thời đánh giá diễn biến số lượng tiểu cầu. Trong DIC thường có fibrinogen giảm kèm D-dimer tăng mạnh do vừa tạo vừa tiêu fibrin lan tỏa.\nDễ nhầm – Chỉ dựa vào một xét nghiệm aPTT kéo dài mà không nhìn chéo sang PT và tiểu cầu.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 7–9; LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, bảng 6; sách/Bai-07-Sinh-ly-mau.md, dòng 752–784. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L04-018 · Đính chính mô tả sai về cơ chế của dicoumarin và vitamin K",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Phân tích sai số"
+    ],
+    "case_content": "Trong một bản ghi chép, sinh viên chép lại ngắn gọn từ slide LEC 4 trang 11: 'Dicoumarin ức chế tổng hợp vitamin K, nên uống vào là máu loãng ngay lập tức giống heparin.'\nCâu 1. Chỉ ra hai điểm sai trong câu ghi chép trên (về cơ chế và về tốc độ khởi phát).\nCâu 2. Giải thích vì sao dù thuốc đã ức chế enzym ở gan ngay sau khi uống, tác dụng chống đông của warfarin/dicoumarin vẫn cần chờ nhiều giờ đến vài ngày mới rõ.\nCâu 3. Liên hệ bảng T½ (trang 7), yếu tố đông máu nào trong nhóm phụ thuộc vitamin K giảm sớm nhất và yếu tố nào giảm chậm nhất?",
+    "answer_key": "Câu 1. Hai điểm sai: (1) Dicoumarin/warfarin không ức chế tổng hợp vitamin K — thuốc ức chế cạnh tranh với vitamin K tại gan (cản trở enzym khử vitamin K), làm gan không tổng hợp được dạng hoạt động của các yếu tố II, VII, IX, X; (2) Thuốc không có tác dụng ngay lập tức như heparin mà khởi phát chậm.\nCâu 2. Thuốc chỉ ngăn gan tạo thêm yếu tố mới có hoạt tính chứ không bất hoạt các yếu tố II, VII, IX, X đã lưu hành sẵn trong máu. Phải chờ các yếu tố cũ tiêu thụ/phân hủy dần theo thời gian bán hủy của chúng thì tác dụng chống đông mới bộc lộ.\nCâu 3. Theo bảng trang 7, yếu tố VII (T½ = 4–7 giờ) giảm sớm nhất; yếu tố II/prothrombin (T½ = 3 ngày) giảm chậm nhất (IX là 24 giờ, X là 2 ngày).\nDễ nhầm – Nhầm lẫn giữa 'ức chế tổng hợp vitamin K' với 'đối kháng/ức chế cạnh tranh vitamin K tại gan'.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 7, 11–12; LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, mục 4.2 (hộp đính chính slide 22–23); sách/Bai-07-Sinh-ly-mau.md, dòng 738."
+  },
+  {
+    "title": "S23-L04-019 · Dự đoán hệ quả khi thay đổi đơn lẻ thành phần nội mô",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Xét ba kịch bản giả lập tại một đoạn mạch máu, mỗi kịch bản chỉ làm suy giảm duy nhất một hàng rào sinh lý:\n- Kịch bản 1: Mất chức năng thrombomodulin trên màng tế bào nội mô.\n- Kịch bản 2: Mất lớp nội mô lành, bộc lộ trực tiếp collagen dưới nội mạc.\n- Kịch bản 3: Dòng máu bị ứ trệ nặng (chậm hẳn tốc độ lưu thông) trong một đoạn tĩnh mạch.\nCâu 1. Dự đoán xu hướng thay đổi cán cân đông máu (tăng đông hay giảm đông) và cơ chế trực tiếp ở từng kịch bản.\nCâu 2. Ở Kịch bản 1, hai đồng yếu tố đông máu nào sẽ không còn được bất hoạt hiệu quả qua hệ protein C?\nCâu 3. Ở Kịch bản 2, nêu tên hai phân tử cầu nối/thụ thể giúp tiểu cầu bám dính ngay bước đầu vào collagen.",
+    "answer_key": "Câu 1. Cả ba kịch bản đều làm cán cân lệch về phía tăng đông (nguy cơ hình thành huyết khối). Kịch bản 1: thrombin không được gắn/bất hoạt bởi thrombomodulin và không kích hoạt được protein C để phanh lại quá trình đông. Kịch bản 2: mất bề mặt trơn nhẵn/điện tích âm/PGI₂, đồng thời bộc lộ collagen gây bám dính tiểu cầu và hoạt hóa đường nội sinh. Kịch bản 3: các yếu tố đông máu vừa hoạt hóa cục bộ không được pha loãng và đưa về gan thải trừ kịp thời.\nCâu 2. Hai đồng yếu tố Va và VIIIa (theo slide LEC 4 trang 11).\nCâu 3. Yếu tố von Willebrand (vWF) và thụ thể GPIb trên màng tiểu cầu (theo slide LEC 4 trang 6).\nDễ nhầm – Nghĩ rằng huyết khối chỉ do tăng nồng độ các yếu tố đông máu trong huyết tương mà bỏ qua vai trò nội mô và dòng chảy.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 6, 9–11; LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, mục 3.2–3.3. Ba kịch bản là giả lập."
+  },
+  {
+    "title": "S23-L04-020 · Nhận diện giới hạn khi chỉ dùng một xét nghiệm sàng lọc",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC04",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Một mẫu giả lập có kết quả: PT = 12,0 giây (bình thường), aPTT = 30,0 giây (bình thường), số lượng tiểu cầu = 250 G/L (bình thường), nhưng người đó vẫn dễ xuất huyết sau chấn thương nhẹ.\nCâu 1. Dựa vào phạm vi thăm dò của PT, aPTT và số lượng tiểu cầu, nêu ít nhất ba khiếm khuyết trong cơ chế cầm máu vẫn có thể bị bỏ sót bởi bộ ba xét nghiệm trên.\nCâu 2. Giải thích vì sao một bất thường chất lượng tiểu cầu (dù số lượng bình thường) lại không làm thay đổi PT và aPTT.\nCâu 3. Nêu một xét nghiệm trong tài liệu học phần hỗ trợ khảo sát giai đoạn cầm máu ban đầu hoặc giai đoạn tạo fibrin cuối cùng (sau khi có thrombin).",
+    "answer_key": "Câu 1. Ba nhóm có thể bị bỏ sót: (1) bất thường thành mạch (ví dụ viêm mạch, dị dạng/sức bền mao mạch giảm); (2) rối loạn chức năng tiểu cầu (ví dụ bất thường kết dính vWF/GPIb hoặc giảm giải phóng/ngưng tập); (3) thiếu yếu tố ổn định fibrin (XIII) hoặc tăng tiêu sợi huyết (ngoài ra thể nhẹ của thiếu VIII/IX đôi khi cũng có aPTT chưa vượt ngưỡng).\nCâu 2. PT và aPTT đo thời gian tạo cục đông fibrin trong huyết tương đã tách tế bào (có bổ sung phospholipid thuốc thử), nên không khảo sát trực tiếp chức năng kết dính, giải phóng hay ngưng tập của tiểu cầu.\nCâu 3. Hỗ trợ cầm máu ban đầu: thời gian máu chảy (TS), dấu hiệu dây thắt, co cục máu đông (hoặc đo ngưng tập tiểu cầu). Hỗ trợ đánh giá giai đoạn cuối tạo fibrin: thời gian thrombin (TT) và định lượng fibrinogen (hoặc D-dimer/Von Kaulla nếu nghi tiêu sợi huyết).\nDễ nhầm – Kết luận 'hệ thống cầm máu hoàn toàn bình thường' chỉ vì PT, aPTT và số lượng tiểu cầu nằm trong khoảng tham chiếu.\nNguồn cho câu 1–3 – LEC 4. Sinh lý đông cầm máu.pdf, trang 6–9; LEC4_Handout_Sinh_Ly_Dong_Cam_Mau.docx, bảng 6; sách/Chuong-8-Huyet-hoc.md, dòng 3045–3100. Tình huống là giả lập."
+  }
+]

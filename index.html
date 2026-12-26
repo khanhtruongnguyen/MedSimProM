@@ -367,6 +367,456 @@
                 font-size: 16px !important;
             }
         }
+
+        /* ═══ VIRTUAL ASSISTANT WIDGET ═══ */
+        #va-launcher {
+            position: fixed;
+            z-index: 45;
+            width: 56px;
+            height: 56px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg-surface);
+            border: 1.5px solid var(--border-color);
+            box-shadow: 0 8px 24px rgba(31, 30, 28, 0.14), 0 2px 6px rgba(31, 30, 28, 0.08);
+            cursor: grab;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: none;
+            padding: 0;
+            transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+        }
+        @media (hover: hover) {
+            #va-launcher:hover:not(.is-dragging) {
+                transform: translateY(-2px) scale(1.04);
+                border-color: var(--accent);
+            }
+        }
+        #va-launcher.is-dragging {
+            cursor: grabbing;
+            transform: scale(1.08);
+            box-shadow: 0 14px 32px rgba(31, 30, 28, 0.24);
+            transition: none;
+        }
+        #va-launcher.is-open {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-ring), 0 8px 24px rgba(31, 30, 28, 0.16);
+        }
+        #va-launcher:focus-visible {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-ring), 0 8px 24px rgba(31, 30, 28, 0.16);
+        }
+        .va-mascot-svg {
+            width: 36px;
+            height: 23px;
+            pointer-events: none;
+            display: block;
+        }
+        .va-mascot-eyes {
+            transform-origin: center;
+            transform-box: fill-box;
+            animation: vaBlink 4.8s infinite ease-in-out;
+        }
+        @keyframes vaBlink {
+            0%, 92%, 100% { transform: scaleY(1); }
+            95% { transform: scaleY(0.15); }
+        }
+        .va-status-dot {
+            position: absolute;
+            top: 4px;
+            right: 4px;
+            width: 9px;
+            height: 9px;
+            border-radius: 999px;
+            background: #22c55e;
+            border: 2px solid var(--bg-surface);
+            pointer-events: none;
+        }
+
+        #va-panel {
+            position: fixed;
+            z-index: 46;
+            width: 360px;
+            height: 460px;
+            max-width: calc(100vw - 24px);
+            max-height: calc(100dvh - 24px);
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            box-shadow: 0 18px 48px rgba(15, 14, 12, 0.20), 0 4px 14px rgba(15, 14, 12, 0.08);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(8px) scale(0.97);
+            transition: opacity 0.16s ease, transform 0.16s ease;
+        }
+        #va-panel.hidden {
+            display: none !important;
+        }
+        #va-context-bar.hidden {
+            display: none !important;
+        }
+        #va-panel.va-panel-open {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        .va-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 10px 12px;
+            background: var(--bg-surface);
+            border-bottom: 1px solid var(--border-color);
+            flex-shrink: 0;
+        }
+        .va-header-brand {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .va-header-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .va-header-icon svg {
+            width: 24px;
+            height: 15px;
+            display: block;
+        }
+        .va-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-primary);
+            line-height: 1.2;
+        }
+        .va-subtitle {
+            font-size: 11px;
+            color: var(--text-muted);
+            line-height: 1.2;
+            margin-top: 1px;
+        }
+        .va-header-actions {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            flex-shrink: 0;
+        }
+        .va-icon-btn {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--text-muted);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 12px;
+            transition: background-color 0.14s ease, color 0.14s ease;
+        }
+        .va-icon-btn:hover {
+            background: var(--bg-muted);
+            color: var(--text-primary);
+        }
+
+        .va-context-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 6px 12px;
+            background: var(--bg-subtle);
+            border-bottom: 1px solid var(--border-color);
+            flex-shrink: 0;
+        }
+        .va-context-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 9px;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-surface);
+            color: var(--text-secondary);
+            font-size: 11px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.14s ease;
+        }
+        .va-context-toggle:hover {
+            border-color: var(--border-strong);
+            color: var(--text-primary);
+        }
+        .va-context-toggle.is-active {
+            background: var(--accent-soft);
+            border-color: var(--accent-border);
+            color: var(--accent);
+        }
+        .va-context-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: var(--text-muted);
+            flex-shrink: 0;
+        }
+        .va-context-toggle.is-active .va-context-dot {
+            background: var(--accent);
+        }
+
+        .va-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background: var(--bg-subtle);
+            overscroll-behavior: contain;
+        }
+        .va-empty {
+            margin: auto 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 10px;
+            padding: 8px 4px;
+        }
+        .va-empty-mascot {
+            width: 52px;
+            height: 33px;
+            display: block;
+        }
+        .va-empty-title {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        .va-empty-desc {
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.5;
+            max-width: 260px;
+        }
+        .va-chips {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-top: 2px;
+        }
+        .va-chip {
+            width: 100%;
+            text-align: left;
+            padding: 8px 10px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-surface);
+            color: var(--text-secondary);
+            font-size: 11.5px;
+            line-height: 1.4;
+            cursor: pointer;
+            transition: border-color 0.14s ease, color 0.14s ease, background-color 0.14s ease;
+        }
+        .va-chip:hover {
+            border-color: var(--accent-border);
+            background: var(--accent-soft);
+            color: var(--text-primary);
+        }
+
+        .va-msg-row {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            max-width: 90%;
+        }
+        .va-msg-row-user {
+            align-self: flex-end;
+            align-items: flex-end;
+        }
+        .va-msg-row-bot {
+            align-self: flex-start;
+            align-items: flex-start;
+        }
+        .va-msg-user {
+            background: var(--accent);
+            color: #ffffff;
+            padding: 8px 11px;
+            border-radius: 14px 14px 4px 14px;
+            font-size: 12.5px;
+            line-height: 1.5;
+            word-break: break-word;
+            white-space: pre-wrap;
+        }
+        .va-msg-bot {
+            background: var(--bg-surface);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            padding: 9px 11px;
+            border-radius: 14px 14px 14px 4px;
+            font-size: 12.5px;
+            line-height: 1.55;
+            word-break: break-word;
+            overflow-wrap: anywhere;
+        }
+        .va-msg-error {
+            background: rgba(244, 63, 94, 0.10);
+            border-color: rgba(244, 63, 94, 0.35);
+            color: #e11d48;
+        }
+        html[data-theme="dark"] .va-msg-error {
+            color: #fda4af;
+        }
+        .va-md p { margin-bottom: 0.45rem; color: var(--text-primary); line-height: 1.55; }
+        .va-md p:last-child { margin-bottom: 0; }
+        .va-md ul, .va-md ol { padding-left: 1.15rem; margin-bottom: 0.45rem; color: var(--text-primary); }
+        .va-md li { margin-bottom: 0.2rem; line-height: 1.5; }
+        .va-md h1, .va-md h2, .va-md h3 { font-size: 13px; font-weight: 600; margin: 0.5rem 0 0.25rem; color: var(--text-primary); font-family: inherit; }
+        .va-md pre { padding: 0.5rem; margin: 0.4rem 0; font-size: 11px; border-radius: 8px; }
+        .va-md code { font-size: 0.85em; }
+        .va-md table { margin: 0.4rem 0; }
+        .va-md th, .va-md td { padding: 0.25rem 0.45rem; font-size: 11px; }
+
+        .va-typing {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 3px 2px;
+        }
+        .va-typing span {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: var(--text-muted);
+            animation: vaDot 1.1s infinite ease-in-out;
+        }
+        .va-typing span:nth-child(2) { animation-delay: 0.16s; }
+        .va-typing span:nth-child(3) { animation-delay: 0.32s; }
+        @keyframes vaDot {
+            0%, 80%, 100% { opacity: 0.35; transform: translateY(0); }
+            40% { opacity: 1; transform: translateY(-3px); }
+        }
+
+        .va-footer {
+            padding: 9px 10px 8px;
+            background: var(--bg-surface);
+            border-top: 1px solid var(--border-color);
+            flex-shrink: 0;
+        }
+        .va-input-wrap {
+            display: flex;
+            align-items: flex-end;
+            gap: 6px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 5px 6px 5px 10px;
+            transition: border-color 0.14s ease, box-shadow 0.14s ease;
+        }
+        .va-input-wrap:focus-within {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-ring);
+        }
+        .va-textarea {
+            flex: 1;
+            border: 0 !important;
+            background: transparent !important;
+            box-shadow: none !important;
+            outline: none !important;
+            resize: none;
+            padding: 4px 0;
+            font-size: 12.5px;
+            line-height: 1.45;
+            color: var(--text-primary);
+            max-height: 92px;
+            min-height: 24px;
+            font-family: inherit;
+        }
+        .va-textarea::placeholder {
+            color: var(--text-muted);
+        }
+        .va-send-btn {
+            width: 32px;
+            height: 32px;
+            border-radius: 9px;
+            border: 0;
+            background: var(--accent);
+            color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            flex-shrink: 0;
+            font-size: 12px;
+            transition: background-color 0.14s ease, opacity 0.14s ease;
+        }
+        .va-send-btn:hover:not(:disabled) {
+            background: var(--accent-hover);
+        }
+        .va-send-btn:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+        .va-send-spinner {
+            width: 13px;
+            height: 13px;
+            border: 2px solid rgba(255, 255, 255, 0.35);
+            border-top-color: #ffffff;
+            border-radius: 50%;
+            animation: spin 0.75s linear infinite;
+        }
+        .va-hint-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            margin-top: 5px;
+            padding: 0 2px;
+            font-size: 10px;
+            color: var(--text-muted);
+        }
+        @media (max-width: 767px) {
+            #va-launcher {
+                left: auto !important;
+                top: auto !important;
+                right: 16px !important;
+                bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+                width: 52px;
+                height: 52px;
+                border-radius: 16px;
+                cursor: pointer !important;
+                touch-action: manipulation;
+            }
+            #va-panel {
+                left: auto !important;
+                top: auto !important;
+                right: 12px !important;
+                bottom: calc(78px + env(safe-area-inset-bottom, 0px)) !important;
+                width: calc(100vw - 24px) !important;
+                max-width: 380px;
+                height: min(66dvh, 480px) !important;
+            }
+            .va-desktop-only {
+                display: none !important;
+            }
+            .va-textarea {
+                font-size: 16px !important;
+            }
+        }
     </style>
 </head>
 <body class="text-zinc-900 antialiased min-h-[100dvh] flex flex-col">
@@ -1457,6 +1907,112 @@
     <div id="modal-image-lightbox" class="fixed inset-0 bg-black/85 z-[70] hidden flex items-center justify-center p-4">
         <button id="btn-close-lightbox" type="button" class="absolute top-4 right-4 text-white/80 hover:text-white text-3xl leading-none px-3 py-1" title="Đóng">&times;</button>
         <img id="lightbox-img" src="" alt="Xem ảnh phóng to" class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl">
+    </div>
+
+    <!-- ===== FLOATING VIRTUAL ASSISTANT ===== -->
+    <div id="va-root" class="hidden">
+        <button id="va-launcher" type="button" aria-label="Mở trợ lý ảo" aria-expanded="false" aria-controls="va-panel" title="Trợ lý ảo • Nhấn để hỏi, kéo để di chuyển">
+            <svg class="va-mascot-svg" viewBox="0 0 43 27" shape-rendering="crispEdges" aria-hidden="true">
+                <g fill="#D87656">
+                    <rect x="7" y="0" width="29" height="21"/>
+                    <rect x="0" y="7" width="7" height="7"/>
+                    <rect x="36" y="7" width="7" height="7"/>
+                    <rect x="7" y="21" width="3" height="6"/>
+                    <rect x="14" y="21" width="3" height="6"/>
+                    <rect x="26" y="21" width="3" height="6"/>
+                    <rect x="33" y="21" width="3" height="6"/>
+                </g>
+                <g class="va-mascot-eyes" fill="#111111">
+                    <rect x="11" y="3" width="3" height="4"/>
+                    <rect x="29" y="3" width="3" height="4"/>
+                </g>
+            </svg>
+            <span class="va-status-dot" aria-hidden="true"></span>
+        </button>
+
+        <section id="va-panel" class="hidden" role="dialog" aria-label="Trợ lý ảo MedSim">
+            <header class="va-header">
+                <div class="va-header-brand">
+                    <div class="va-header-icon" aria-hidden="true">
+                        <svg viewBox="0 0 43 27" shape-rendering="crispEdges">
+                            <g fill="#D87656">
+                                <rect x="7" y="0" width="29" height="21"/>
+                                <rect x="0" y="7" width="7" height="7"/>
+                                <rect x="36" y="7" width="7" height="7"/>
+                                <rect x="7" y="21" width="3" height="6"/>
+                                <rect x="14" y="21" width="3" height="6"/>
+                                <rect x="26" y="21" width="3" height="6"/>
+                                <rect x="33" y="21" width="3" height="6"/>
+                            </g>
+                            <g fill="#111111">
+                                <rect x="11" y="3" width="3" height="4"/>
+                                <rect x="29" y="3" width="3" height="4"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="va-title">Trợ lý ảo</div>
+                        <div class="va-subtitle">Hỏi nhanh y khoa</div>
+                    </div>
+                </div>
+                <div class="va-header-actions">
+                    <button id="va-clear" type="button" class="va-icon-btn" title="Xóa đoạn chat" aria-label="Xóa đoạn chat">
+                        <i class="fas fa-rotate-left"></i>
+                    </button>
+                    <button id="va-close" type="button" class="va-icon-btn" title="Đóng" aria-label="Đóng cửa sổ trợ lý ảo">
+                        <i class="fas fa-xmark"></i>
+                    </button>
+                </div>
+            </header>
+
+            <div id="va-context-bar" class="va-context-bar hidden">
+                <button id="va-context-toggle" type="button" class="va-context-toggle" aria-pressed="false">
+                    <span class="va-context-dot" aria-hidden="true"></span>
+                    <span>Kèm bối cảnh ca đang làm</span>
+                </button>
+            </div>
+
+            <div id="va-messages" class="va-messages" aria-live="polite">
+                <div class="va-empty">
+                    <svg class="va-empty-mascot" viewBox="0 0 43 27" shape-rendering="crispEdges" aria-hidden="true">
+                        <g fill="#D87656">
+                            <rect x="7" y="0" width="29" height="21"/>
+                            <rect x="0" y="7" width="7" height="7"/>
+                            <rect x="36" y="7" width="7" height="7"/>
+                            <rect x="7" y="21" width="3" height="6"/>
+                            <rect x="14" y="21" width="3" height="6"/>
+                            <rect x="26" y="21" width="3" height="6"/>
+                            <rect x="33" y="21" width="3" height="6"/>
+                        </g>
+                        <g class="va-mascot-eyes" fill="#111111">
+                            <rect x="11" y="3" width="3" height="4"/>
+                            <rect x="29" y="3" width="3" height="4"/>
+                        </g>
+                    </svg>
+                    <div class="va-empty-title">Xin chào! Mình có thể giúp gì?</div>
+                    <div class="va-empty-desc">Hỏi nhanh kiến thức lâm sàng, chỉ số xét nghiệm, cơ chế bệnh sinh hoặc dược lý.</div>
+                    <div class="va-chips">
+                        <button type="button" class="va-chip" data-va-prompt="Giải thích nhanh các chỉ số công thức máu cơ bản">Giải thích nhanh các chỉ số công thức máu cơ bản</button>
+                        <button type="button" class="va-chip" data-va-prompt="Cách tiếp cận chẩn đoán phân biệt đau ngực cấp">Cách tiếp cận chẩn đoán phân biệt đau ngực cấp</button>
+                        <button type="button" class="va-chip" data-va-prompt="Nhắc lại cơ chế tác dụng các nhóm thuốc hạ áp chính">Nhắc lại cơ chế tác dụng các nhóm thuốc hạ áp chính</button>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="va-footer">
+                <div class="va-input-wrap">
+                    <textarea id="va-input" class="va-textarea" rows="1" maxlength="1500" placeholder="Nhập câu hỏi nhanh..."></textarea>
+                    <button id="va-send" type="button" class="va-send-btn" aria-label="Gửi câu hỏi">
+                        <i id="va-send-icon" class="fas fa-paper-plane"></i>
+                        <span id="va-send-spinner" class="va-send-spinner hidden"></span>
+                    </button>
+                </div>
+                <div class="va-hint-row">
+                    <span>Mỗi câu hỏi tính 1 lượt AI</span>
+                    <span class="va-desktop-only">Enter gửi · Shift+Enter xuống dòng</span>
+                </div>
+            </footer>
+        </section>
     </div>
 
     <!-- Toast -->
@@ -4989,6 +5545,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             dbCasesError = '';
             selectedDbCaseId = null;
             teardownCommunityChat();
+            virtualAssistant.hide();
             $('login-email').value = '';
             $('login-password').value = '';
         }
@@ -5075,6 +5632,9 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
                 // Khởi tạo Cộng đồng ẩn danh + Realtime + huy hiệu đỏ 9+
                 initCommunityChat();
 
+                // Hiện trợ lý ảo nổi
+                virtualAssistant.show();
+
                 // Model settings — hiển thị cho mọi role (không cần ẩn tên model)
                 // Tên model sẽ được load vào Settings khi mở
 
@@ -5093,6 +5653,7 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             if (event === 'SIGNED_IN' && session) {
                 onUserLoggedIn(session);
             } else if (event === 'SIGNED_OUT') {
+                virtualAssistant.hide();
                 $('login-overlay').classList.remove('hidden');
             } else if (event === 'TOKEN_REFRESHED' && session) {
                 currentSession = session;
@@ -6310,6 +6871,448 @@ Yêu cầu: dữ liệu bệnh nhân chi tiết, dấu hiệu sinh tồn có s�
             for (const id of ['ask','pass','send']) ui(id).onclick = () => oral(id);
             ui('reset').onclick = reset;
             return {reset,sync};
+        })();
+
+        // =========================================================
+        // FLOATING VIRTUAL ASSISTANT
+        // =========================================================
+        const virtualAssistant = (() => {
+            const POS_KEY = 'medsim_va_pos';
+            const MARGIN = 12;
+            const GAP = 10;
+            const DRAG_THRESHOLD = 6;
+            const MOBILE_MQ = window.matchMedia('(max-width: 767px)');
+
+            const root          = $('va-root');
+            const launcher      = $('va-launcher');
+            const panel         = $('va-panel');
+            const messagesEl    = $('va-messages');
+            const inputEl       = $('va-input');
+            const sendBtn       = $('va-send');
+            const sendIcon      = $('va-send-icon');
+            const sendSpinner   = $('va-send-spinner');
+            const clearBtn      = $('va-clear');
+            const closeBtn      = $('va-close');
+            const contextBar    = $('va-context-bar');
+            const contextToggle = $('va-context-toggle');
+
+            const initialEmptyHtml = messagesEl ? messagesEl.innerHTML : '';
+
+            let isOpen = false;
+            let sending = false;
+            let includeCaseContext = false;
+            let history = [];
+            let pos = null;
+            let dragState = null;
+            let suppressClickUntil = 0;
+
+            function isMobile() {
+                return MOBILE_MQ.matches;
+            }
+
+            function getLauncherSize() {
+                const w = launcher.offsetWidth || 56;
+                const h = launcher.offsetHeight || 56;
+                return { w, h };
+            }
+
+            function clampPos(x, y) {
+                const { w, h } = getLauncherSize();
+                const maxX = Math.max(MARGIN, window.innerWidth - w - MARGIN);
+                const maxY = Math.max(MARGIN, window.innerHeight - h - MARGIN);
+                return {
+                    x: Math.min(Math.max(MARGIN, Math.round(x)), maxX),
+                    y: Math.min(Math.max(MARGIN, Math.round(y)), maxY),
+                };
+            }
+
+            function defaultPos() {
+                const { w, h } = getLauncherSize();
+                return clampPos(window.innerWidth - w - 24, window.innerHeight - h - 24);
+            }
+
+            function loadPos() {
+                try {
+                    const raw = localStorage.getItem(POS_KEY);
+                    if (raw) {
+                        const parsed = JSON.parse(raw);
+                        if (Number.isFinite(parsed?.x) && Number.isFinite(parsed?.y)) {
+                            return clampPos(parsed.x, parsed.y);
+                        }
+                    }
+                } catch {}
+                return defaultPos();
+            }
+
+            function savePos(p) {
+                try { localStorage.setItem(POS_KEY, JSON.stringify(p)); } catch {}
+            }
+
+            function applyLauncherPos() {
+                if (!launcher) return;
+                if (isMobile()) {
+                    launcher.style.left = '';
+                    launcher.style.top = '';
+                    return;
+                }
+                pos = pos ? clampPos(pos.x, pos.y) : loadPos();
+                launcher.style.left = `${pos.x}px`;
+                launcher.style.top = `${pos.y}px`;
+            }
+
+            function positionPanel() {
+                if (!panel) return;
+                if (isMobile()) {
+                    panel.style.left = '';
+                    panel.style.top = '';
+                    return;
+                }
+                if (!isOpen || !launcher) return;
+                const vw = window.innerWidth;
+                const vh = window.innerHeight;
+                const panelW = Math.min(360, vw - MARGIN * 2);
+                const panelH = Math.min(460, vh - MARGIN * 2);
+                const rect = launcher.getBoundingClientRect();
+
+                // Horizontal placement: align to right side if icon is in right half
+                let left;
+                if (rect.left + rect.width / 2 >= vw / 2) {
+                    left = rect.right - panelW;
+                } else {
+                    left = rect.left;
+                }
+
+                // Vertical placement: prefer above, else below, else beside icon
+                let top;
+                if (rect.top - GAP - panelH >= MARGIN) {
+                    top = rect.top - GAP - panelH;
+                } else if (rect.bottom + GAP + panelH <= vh - MARGIN) {
+                    top = rect.bottom + GAP;
+                } else {
+                    // Place beside the icon when vertical space above/below is tight
+                    if (rect.right + GAP + panelW <= vw - MARGIN) {
+                        left = rect.right + GAP;
+                    } else if (rect.left - GAP - panelW >= MARGIN) {
+                        left = rect.left - GAP - panelW;
+                    }
+                    top = rect.top + rect.height / 2 - panelH / 2;
+                }
+
+                left = Math.min(Math.max(MARGIN, Math.round(left)), Math.max(MARGIN, vw - panelW - MARGIN));
+                top = Math.min(Math.max(MARGIN, Math.round(top)), Math.max(MARGIN, vh - panelH - MARGIN));
+                panel.style.left = `${left}px`;
+                panel.style.top = `${top}px`;
+            }
+
+            function sanitizeHtml(html) {
+                const tpl = document.createElement('template');
+                tpl.innerHTML = String(html || '');
+                tpl.content.querySelectorAll('script, iframe, object, embed, style, link, meta').forEach(el => el.remove());
+                tpl.content.querySelectorAll('*').forEach(el => {
+                    [...el.attributes].forEach(attr => {
+                        const name = attr.name.toLowerCase();
+                        const val = String(attr.value || '').trim().toLowerCase();
+                        if (name.startsWith('on')) {
+                            el.removeAttribute(attr.name);
+                        } else if ((name === 'href' || name === 'src' || name === 'xlink:href') && (val.startsWith('javascript:') || val.startsWith('vbscript:'))) {
+                            el.removeAttribute(attr.name);
+                        }
+                    });
+                    if (el.tagName === 'A') {
+                        el.setAttribute('target', '_blank');
+                        el.setAttribute('rel', 'noopener noreferrer');
+                    }
+                });
+                return tpl.innerHTML;
+            }
+
+            function hasActiveCase() {
+                return Boolean(currentCaseData && elPatient && !elPatient.classList.contains('hidden'));
+            }
+
+            function syncContextBar() {
+                if (!contextBar || !contextToggle) return;
+                const active = hasActiveCase();
+                contextBar.classList.toggle('hidden', !active);
+                if (!active) {
+                    includeCaseContext = false;
+                }
+                contextToggle.classList.toggle('is-active', includeCaseContext);
+                contextToggle.setAttribute('aria-pressed', includeCaseContext ? 'true' : 'false');
+            }
+
+            function buildSafeCaseSummary() {
+                if (!hasActiveCase()) return '';
+                if (currentCaseSource === 'database' && currentDbCase && currentDbCase.case_content) {
+                    return String(currentDbCase.case_content).slice(0, 2600);
+                }
+                const c = currentCaseData;
+                const parts = [
+                    c.ten_benh_nhan ? `Bệnh nhân: ${c.ten_benh_nhan}` : '',
+                    c.tuoi ? `Tuổi: ${c.tuoi}` : '',
+                    c.gioi_tinh ? `Giới: ${c.gioi_tinh}` : '',
+                    c.nghe_nghiep ? `Nghề nghiệp: ${c.nghe_nghiep}` : '',
+                    c.ly_do_nhap_vien ? `Lý do vào viện: ${c.ly_do_nhap_vien}` : '',
+                    c.benh_su ? `Bệnh sử: ${c.benh_su}` : '',
+                    c.tien_su ? `Tiền sử: ${c.tien_su}` : '',
+                    c.kham_lam_sang ? `Khám lâm sàng: ${c.kham_lam_sang}` : '',
+                    c.can_lam_sang_co_ban ? `CLS cơ bản: ${c.can_lam_sang_co_ban}` : '',
+                ].filter(Boolean);
+                return parts.join('\n').slice(0, 2600);
+            }
+
+            function clearEmptyState() {
+                const empty = messagesEl.querySelector('.va-empty');
+                if (empty) empty.remove();
+            }
+
+            function scrollToBottom() {
+                messagesEl.scrollTop = messagesEl.scrollHeight;
+            }
+
+            function appendUserMessage(text) {
+                clearEmptyState();
+                const row = document.createElement('div');
+                row.className = 'va-msg-row va-msg-row-user';
+                row.innerHTML = `<div class="va-msg-user">${escapeHtml(text)}</div>`;
+                messagesEl.appendChild(row);
+                scrollToBottom();
+            }
+
+            function appendTypingBubble() {
+                clearEmptyState();
+                const row = document.createElement('div');
+                row.className = 'va-msg-row va-msg-row-bot';
+                row.innerHTML = `<div class="va-msg-bot"><div class="va-typing" aria-label="Đang trả lời"><span></span><span></span><span></span></div></div>`;
+                messagesEl.appendChild(row);
+                scrollToBottom();
+                return row;
+            }
+
+            function appendBotMessage(markdownText, isError = false) {
+                clearEmptyState();
+                const row = document.createElement('div');
+                row.className = 'va-msg-row va-msg-row-bot';
+                if (isError) {
+                    row.innerHTML = `<div class="va-msg-bot va-msg-error">${escapeHtml(markdownText)}</div>`;
+                } else {
+                    const rendered = typeof marked !== 'undefined' ? sanitizeHtml(marked.parse(markdownText)) : escapeHtml(markdownText);
+                    row.innerHTML = `<div class="va-msg-bot markdown-body va-md">${rendered}</div>`;
+                }
+                messagesEl.appendChild(row);
+                scrollToBottom();
+            }
+
+            function setSending(busy) {
+                sending = busy;
+                sendBtn.disabled = busy;
+                inputEl.disabled = busy;
+                sendIcon.classList.toggle('hidden', busy);
+                sendSpinner.classList.toggle('hidden', !busy);
+            }
+
+            function autoResizeInput() {
+                inputEl.style.height = 'auto';
+                inputEl.style.height = `${Math.min(inputEl.scrollHeight, 92)}px`;
+            }
+
+            async function sendMessage(rawText) {
+                const text = String(rawText ?? inputEl.value ?? '').trim();
+                if (!text || sending) return;
+
+                inputEl.value = '';
+                autoResizeInput();
+                appendUserMessage(text);
+                setSending(true);
+                const typingRow = appendTypingBubble();
+
+                const sysParts = [
+                    'Bạn là trợ lý ảo học tập y khoa thân thiện trong MedSim Pro.',
+                    'Hãy trả lời ngắn gọn, súc tích, chính xác bằng tiếng Việt (có thể dùng gạch đầu dòng Markdown dễ đọc).',
+                    'Nếu người dùng đang luyện tập một ca lâm sàng, tuyệt đối không tiết lộ thẳng đáp án chẩn đoán cuối cùng trừ khi họ yêu cầu rõ ràng; ưu tiên gợi mở tư duy và giải thích kiến thức nền.',
+                ];
+                if (includeCaseContext && hasActiveCase()) {
+                    const summary = buildSafeCaseSummary();
+                    if (summary) {
+                        sysParts.push(`Dữ kiện ca bệnh người dùng đang xem (chỉ để tham chiếu ngữ cảnh):\n${summary}`);
+                    }
+                }
+
+                const recent = history.slice(-10);
+                const messages = [
+                    { role: 'system', content: sysParts.join('\n\n') },
+                    ...recent,
+                    { role: 'user', content: text },
+                ];
+
+                try {
+                    const data = await apiCall(messages, { temperature: 0.5 });
+                    const reply = getResponseText(data);
+                    if (!reply) throw new Error('Không nhận được nội dung phản hồi.');
+                    typingRow.remove();
+                    history.push({ role: 'user', content: text });
+                    history.push({ role: 'assistant', content: reply });
+                    appendBotMessage(reply, false);
+                } catch (e) {
+                    typingRow.remove();
+                    appendBotMessage(e?.message || 'Đã có lỗi khi gọi AI. Vui lòng thử lại.', true);
+                } finally {
+                    setSending(false);
+                    if (isOpen && !isMobile()) inputEl.focus();
+                }
+            }
+
+            function bindChips() {
+                messagesEl.querySelectorAll('[data-va-prompt]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const prompt = btn.getAttribute('data-va-prompt') || '';
+                        sendMessage(prompt);
+                    });
+                });
+            }
+
+            function reset() {
+                history = [];
+                if (messagesEl) {
+                    messagesEl.innerHTML = initialEmptyHtml;
+                    bindChips();
+                }
+                if (inputEl) {
+                    inputEl.value = '';
+                    autoResizeInput();
+                }
+                syncContextBar();
+            }
+
+            function open() {
+                if (!panel || !launcher || isOpen) return;
+                isOpen = true;
+                syncContextBar();
+                panel.classList.remove('hidden');
+                launcher.classList.add('is-open');
+                launcher.setAttribute('aria-expanded', 'true');
+                positionPanel();
+                requestAnimationFrame(() => {
+                    panel.classList.add('va-panel-open');
+                    if (!isMobile()) inputEl?.focus();
+                });
+            }
+
+            function close() {
+                if (!panel || !launcher || !isOpen) return;
+                isOpen = false;
+                panel.classList.remove('va-panel-open');
+                panel.classList.add('hidden');
+                launcher.classList.remove('is-open');
+                launcher.setAttribute('aria-expanded', 'false');
+            }
+
+            function toggle() {
+                if (isOpen) close();
+                else open();
+            }
+
+            function show() {
+                if (!root) return;
+                root.classList.remove('hidden');
+                applyLauncherPos();
+                syncContextBar();
+            }
+
+            function hide() {
+                if (!root) return;
+                close();
+                reset();
+                root.classList.add('hidden');
+            }
+
+            if (launcher && panel) {
+                bindChips();
+
+                launcher.addEventListener('pointerdown', e => {
+                    if (isMobile() || e.button !== 0) return;
+                    const rect = launcher.getBoundingClientRect();
+                    pos = { x: rect.left, y: rect.top };
+                    dragState = {
+                        pointerId: e.pointerId,
+                        startX: e.clientX,
+                        startY: e.clientY,
+                        origX: pos.x,
+                        origY: pos.y,
+                        didMove: false,
+                    };
+                    try { launcher.setPointerCapture(e.pointerId); } catch {}
+                });
+
+                launcher.addEventListener('pointermove', e => {
+                    if (!dragState || e.pointerId !== dragState.pointerId) return;
+                    const dx = e.clientX - dragState.startX;
+                    const dy = e.clientY - dragState.startY;
+                    if (!dragState.didMove && Math.hypot(dx, dy) >= DRAG_THRESHOLD) {
+                        dragState.didMove = true;
+                        launcher.classList.add('is-dragging');
+                    }
+                    if (dragState.didMove) {
+                        pos = clampPos(dragState.origX + dx, dragState.origY + dy);
+                        launcher.style.left = `${pos.x}px`;
+                        launcher.style.top = `${pos.y}px`;
+                        if (isOpen) positionPanel();
+                    }
+                });
+
+                const endDrag = e => {
+                    if (!dragState || e.pointerId !== dragState.pointerId) return;
+                    const moved = dragState.didMove;
+                    try { launcher.releasePointerCapture(e.pointerId); } catch {}
+                    launcher.classList.remove('is-dragging');
+                    dragState = null;
+                    if (moved) {
+                        savePos(pos);
+                        suppressClickUntil = Date.now() + 250;
+                    }
+                };
+                launcher.addEventListener('pointerup', endDrag);
+                launcher.addEventListener('pointercancel', endDrag);
+
+                launcher.addEventListener('click', e => {
+                    if (Date.now() < suppressClickUntil) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        return;
+                    }
+                    toggle();
+                });
+
+                closeBtn?.addEventListener('click', close);
+                clearBtn?.addEventListener('click', reset);
+                contextToggle?.addEventListener('click', () => {
+                    includeCaseContext = !includeCaseContext;
+                    syncContextBar();
+                });
+
+                sendBtn?.addEventListener('click', () => sendMessage());
+                inputEl?.addEventListener('input', autoResizeInput);
+                inputEl?.addEventListener('keydown', e => {
+                    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && !isMobile()) {
+                        e.preventDefault();
+                        sendMessage();
+                    }
+                });
+
+                window.addEventListener('resize', () => {
+                    if (root.classList.contains('hidden')) return;
+                    applyLauncherPos();
+                    if (isOpen) positionPanel();
+                });
+
+                document.addEventListener('keydown', e => {
+                    if (e.key === 'Escape' && isOpen) {
+                        close();
+                    }
+                });
+            }
+
+            return { show, hide, open, close, toggle, reset };
         })();
 
         marked.setOptions({ breaks: true, gfm: true });

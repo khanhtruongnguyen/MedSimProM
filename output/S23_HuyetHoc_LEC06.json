@@ -1,0 +1,262 @@
+[
+  {
+    "title": "S23-L06-001 · Tính tan, hấp thu và vai trò của vitamin K",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng sau tóm tắt hai nhóm vitamin K theo slide LEC 6 trang 1–2:\n| Nhóm vitamin K | Tính tan | Điều kiện hấp thu vào máu |\n|---|---|---|\n| Vitamin K tự nhiên (từ thực vật, vi sinh vật) | Tan trong dầu | Cần có mặt acid mật |\n| Vitamin K₃ (muối natri tổng hợp) | Tan trong nước | Hấp thu trực tiếp vào máu |\nCâu 1. Nêu vai trò chính của vitamin K trong quá trình đông máu (liệt kê đủ các yếu tố đông máu liên quan trên slide).\nCâu 2. Vì sao người bị tắc mật dễ bị thiếu vitamin K tự nhiên từ thức ăn?\nCâu 3. Kể tên ít nhất ba dấu hiệu chảy máu khi thiếu vitamin K được ghi trên slide trang 2.",
+    "answer_key": "Câu 1. Vitamin K (ở dạng khử) là coenzym giúp gan hoạt hóa các tiền chất của bốn yếu tố đông máu: II (prothrombin), VII, IX và X.\nCâu 2. Các vitamin K tự nhiên (K₁, K₂) tan trong dầu nên bắt buộc cần có acid mật để hấp thu qua đường tiêu hóa. Khi tắc mật, acid mật không xuống đủ ruột làm giảm hấp thu vitamin K.\nCâu 3. Theo slide LEC 6 trang 2, thiếu vitamin K gây bầm máu dưới da, chảy máu đường tiêu hóa, chảy máu răng miệng, đi tiểu ra máu...\nDễ nhầm – Cho rằng mọi dạng vitamin K đều tan trong dầu và đều cần acid mật để hấp thu.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 1–2."
+  },
+  {
+    "title": "S23-L06-002 · Đọc quy tắc đường dùng của calci clorid (CaCl₂)",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Slide LEC 6 trang 2 và câu hỏi thảo luận trang 10 nhấn mạnh về calci clorid (CaCl₂):\n- Uống 2–4 g/ngày (dùng cách quãng 3–4 ngày rồi nghỉ).\n- Tiêm tĩnh mạch khi chảy máu: 20 mL dung dịch 5%. Cấm tiêm bắp.\nCâu 1. Vai trò của ion Ca²⁺ (yếu tố IV) trong sơ đồ đông máu trên slide LEC 6 là gì?\nCâu 2. Vì sao tuyệt đối cấm tiêm bắp CaCl₂?\nCâu 3. Nêu ít nhất hai thuốc làm đông máu toàn thân khác giúp tăng sức kháng mao mạch, giảm tính thấm thành mạch được liệt kê trên slide trang 2.",
+    "answer_key": "Câu 1. Ion Ca²⁺ là yếu tố cần cho các phản ứng hoạt hóa VIII, IX, X và phức hợp prothrombinase chuyển prothrombin thành thrombin.\nCâu 2. Dung dịch CaCl₂ ưu trương gây kích ứng mạnh, co mạch cục bộ và có thể gây hoại tử mô tại chỗ nếu tiêm bắp (slide trang 2 ghi rõ 'Cấm tiêm bắp').\nCâu 3. Các thuốc nêu trên slide gồm carbazochrom, ethamsylat, dobesilat calci và vitamin P (flavonoid).\nDễ nhầm – Nghĩ rằng thuốc tiêm tĩnh mạch được thì cũng có thể tiêm bắp an toàn.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 2 và 10; LEC6_Handout_Thuoc_Chong_Dong_va_Tieu_Soi_Huyet.docx, bảng 1 và phụ lục câu 2."
+  },
+  {
+    "title": "S23-L06-003 · Phân nhóm bốn đích tác dụng của thuốc chống kết dính tiểu cầu",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Phân loại"
+    ],
+    "case_content": "Danh sách các thuốc chống kết dính tiểu cầu trích từ slide LEC 6 trang 3–4: aspirin, clopidogrel, ticlopidin, abciximab, eptifibatid, tirofiban, dipyridamol, cilostazol.\nCâu 1. Xếp tám thuốc trên vào đúng bốn nhóm cơ chế đích: (1) ức chế COX-1; (2) ức chế thụ thể ADP; (3) ức chế GPIIb/IIIa; (4) ức chế phosphodiesterase (PDE).\nCâu 2. Nhóm thuốc nào trong bốn nhóm trên được nêu dùng đường tiêm trong cấp cứu?\nCâu 3. Vì sao aspirin lại kéo dài thời gian chảy máu?",
+    "answer_key": "Câu 1. (1) Ức chế COX-1: aspirin. (2) Ức chế thụ thể ADP: clopidogrel, ticlopidin. (3) Ức chế GPIIb/IIIa: abciximab, eptifibatid, tirofiban. (4) Ức chế phosphodiesterase: dipyridamol, cilostazol.\nCâu 2. Nhóm ức chế GPIIb/IIIa (abciximab, eptifibatid, tirofiban) dùng đường tiêm.\nCâu 3. Aspirin ức chế COX-1 của tiểu cầu làm giảm tạo thromboxan A₂, ổn định màng tiểu cầu và hạn chế giải phóng ADP, phospholipid → giảm kết dính tiểu cầu nên kéo dài thời gian chảy máu.\nDễ nhầm – Nhầm lẫn clopidogrel là thuốc ức chế COX-1 giống aspirin (thực tế clopidogrel là tiền thuốc kháng thụ thể ADP).\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 3–4."
+  },
+  {
+    "title": "S23-L06-004 · Nhận diện đặc điểm dược động học và thuốc giải độc của heparin",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Đọc số liệu"
+    ],
+    "case_content": "Sinh viên tóm tắt các đặc điểm chính của heparin từ slide LEC 6 trang 5–6:\n- Đường dùng: tiêm dưới da, tiêm tĩnh mạch; không tiêm bắp, không uống.\n- Bị phân hủy bởi heparinase, thải trừ qua nước tiểu, không qua rau thai.\n- Thuốc giải độc đặc hiệu (antidote): protamin.\nCâu 1. Vì sao heparin không dùng được bằng đường uống?\nCâu 2. Đặc tính 'không qua rau thai' của heparin có ý nghĩa gì đối với phụ nữ có thai?\nCâu 3. Kể tên ít nhất ba tác dụng không mong muốn của heparin được nêu trên slide trang 6.",
+    "answer_key": "Câu 1. Heparin không hấp thu và bị phân hủy ở đường tiêu hóa nên phải dùng đường tiêm (dưới da hoặc tĩnh mạch).\nCâu 2. Có thể sử dụng cho phụ nữ có thai khi có chỉ định vì thuốc không đi qua nhau thai gây hại trực tiếp cho thai nhi (khác với coumarin/warfarin).\nCâu 3. Theo slide LEC 6 trang 6: chảy máu, giảm tiểu cầu, dị ứng, nhức đầu/nôn, nốt đau hoặc hoại tử nếu tiêm dưới da dài ngày, loãng xương (nếu dùng kéo dài > 15.000 đơn vị/ngày) và tăng AST/ALT.\nDễ nhầm – Quên theo dõi số lượng tiểu cầu khi dùng heparin hoặc nhầm vitamin K là thuốc giải độc của heparin.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 5–6."
+  },
+  {
+    "title": "S23-L06-005 · Phân biệt các thuốc kháng Xa và kháng thrombin trực tiếp",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Phân biệt"
+    ],
+    "case_content": "Slide LEC 6 trang 7 chia các nhóm thuốc chống đông hiện đại thành:\n- Kháng thrombin trực tiếp (hirudin, argatroban, dabigatran...)\n- Kháng Xa gián tiếp (heparin trọng lượng phân tử thấp, fondaparinux, idraparinux)\n- Kháng Xa trực tiếp đường uống (rivaroxaban, apixaban, betrixaban, edoxaban)\nCâu 1. Điểm khác nhau cơ bản giữa thuốc kháng Xa *gián tiếp* và thuốc kháng Xa *trực tiếp* là có cần trung gian protein nào hay không?\nCâu 2. Phân loại đường dùng (uống hay tiêm) của dabigatran và rivaroxaban.\nCâu 3. Theo slide LEC 6 trang 7, nhóm kháng Xa trực tiếp có ưu điểm gì về tương tác enzym chuyển hóa thuốc so với nhóm cũ?",
+    "answer_key": "Câu 1. Kháng Xa gián tiếp (LMWH, fondaparinux...) tác động gián tiếp qua trung gian antithrombin (AT III). Kháng Xa trực tiếp (rivaroxaban, apixaban...) ức chế trực tiếp yếu tố Xa mà không cần AT III.\nCâu 2. Cả dabigatran (kháng thrombin trực tiếp) và rivaroxaban (kháng Xa trực tiếp) đều dùng đường uống.\nCâu 3. Ít tương tác với hệ enzym CYP hơn (lưu ý trên slide gốc trang 7 gõ nhầm 'út' thay cho 'ít').\nDễ nhầm – Xếp rivaroxaban vào nhóm kháng thrombin trực tiếp giống dabigatran.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 7; LEC6_Handout_Thuoc_Chong_Dong_va_Tieu_Soi_Huyet.docx, bảng 5 và bảng P1."
+  },
+  {
+    "title": "S23-L06-006 · Cơ chế và chống chỉ định của dẫn xuất coumarin",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Dẫn xuất coumarin (warfarin, dicoumarol, acenocoumarol) là nhóm thuốc kháng vitamin K đường uống kinh điển.\nCâu 1. Nêu tên enzym bị các thuốc này ức chế cạnh tranh trong chu trình vitamin K tại gan.\nCâu 2. Kể tên ít nhất ba chống chỉ định của dẫn xuất coumarin theo slide LEC 6 trang 8.\nCâu 3. Trả lời câu hỏi ở slide trang 10: tại sao không dùng dẫn xuất coumarin để chống đông trong ống nghiệm?",
+    "answer_key": "Câu 1. Enzym vitamin K epoxide reductase (cản trở sự khử vitamin K-epoxid về vitamin K dạng khử hoạt động).\nCâu 2. Theo slide LEC 6 trang 8: phụ nữ có thai và cho con bú, tăng huyết áp, viêm tụy cấp, loét dạ dày – tá tràng tiến triển, tai biến mạch máu não và tạng chảy máu.\nCâu 3. Vì coumarin chỉ tác động gián tiếp tại gan bằng cách ngăn tổng hợp dạng hoạt động của các yếu tố II, VII, IX, X; nó không tác dụng trực tiếp lên các yếu tố đông máu đã có sẵn trong máu nên hoàn toàn vô tác dụng khi máu đã tách ra ống nghiệm.\nDễ nhầm – Cho rằng coumarin gắn trực tiếp với ion Ca²⁺ như citrat hoặc oxalat.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 7–8, 10."
+  },
+  {
+    "title": "S23-L06-007 · Nguyên tắc ba nhóm chất chống đông trong phòng thí nghiệm",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 6 trang 9 liệt kê các biện pháp giữ máu không đông trong ống nghiệm (in vitro):\n- Tráng ống nghiệm bằng parafin, phim silicon, hoặc dùng ống pyrex.\n- Natri oxalat, natri fluorid.\n- EDTA, tetracenat.\nCâu 1. Mục đích của việc tráng parafin/silicon lòng ống nghiệm là gì?\nCâu 2. Các muối oxalat/fluorid và EDTA đều ngăn máu đông bằng cách tác động lên yếu tố đông máu nào?\nCâu 3. Điểm khác nhau về cách gắn Ca²⁺ giữa nhóm EDTA và nhóm citrat/oxalat là gì?",
+    "answer_key": "Câu 1. Giảm vỡ tiểu cầu và hạn chế hoạt hóa tiếp xúc trên thành ống.\nCâu 2. Tác động lên ion Ca²⁺ (yếu tố IV) — làm mất Ca²⁺ tự do cần cho các phản ứng đông máu.\nCâu 3. EDTA (và tetracenat) tạo phức càng cua (chelat) bền chặt với Ca²⁺. Natri oxalat/fluorid tạo muối/ngăn tác dụng của Ca²⁺ (slide trang 9 ghi ngắn gọn 'Na+ ngăn tác dụng của Ca2+'; bản chất chuẩn là anion oxalat/fluorid kết tủa hoặc giữ Ca²⁺).\nDễ nhầm – Nghĩ rằng các chất chống đông ống nghiệm như EDTA hay oxalat có thể tiêm vào người để điều trị huyết khối.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 9; sách/Bai-07-Sinh-ly-mau.md, dòng 744–748."
+  },
+  {
+    "title": "S23-L06-008 · So sánh nguồn gốc, T½ và đường dùng các thuốc tiêu fibrin",
+    "specialty": "hematology",
+    "difficulty": "basic",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Đọc bảng"
+    ],
+    "case_content": "Bảng tóm tắt các thuốc tiêu fibrin trích từ slide LEC 6 trang 9:\n| Thuốc | Nguồn gốc | Đặc hiệu với fibrin / T½ | Đường dùng |\n|---|---|---|---|\n| Streptokinase (SK) | Vi khuẩn Streptococci | Thiếu đặc hiệu (gây tiêu fibrinogen) | Toàn thân |\n| Urokinase (UK) | Tổng hợp bởi thận (nước tiểu) | Có tiêu fibrinogen (dùng hạn chế) | — |\n| Alteplase (rtPA) | Tổng hợp từ tPA người | T½ ≈ 5 phút | Bolus trước, sau đó truyền liên tục |\n| Reteplase | Tổng hợp từ gen | Dài hơn rtPA | Tiêm tĩnh mạch |\n| Tenecteplase | Tổng hợp từ gen | Dài hơn rtPA | Bolus tĩnh mạch |\nCâu 1. Cơ chế chung của toàn bộ các thuốc trên trong sơ đồ tiêu sợi huyết là chuyển chất nào thành chất nào?\nCâu 2. So với streptokinase và urokinase, điểm khác biệt về chọn lọc fibrin của nhóm tPA tái tổ hợp (alteplase, tenecteplase) là gì?\nCâu 3. Trong ba thuốc alteplase, reteplase và tenecteplase, thuốc nào có thời gian bán hủy ngắn nhất (~5 phút) nên phải truyền liên tục sau liều bolus?",
+    "answer_key": "Câu 1. Hoạt hóa plasminogen thành plasmin để làm tan sợi fibrin trong cục máu đông.\nCâu 2. Streptokinase và urokinase thiếu đặc hiệu với fibrin nên gây tiêu cả fibrinogen lưu hành trong máu. Nhóm tPA tái tổ hợp (đặc biệt alteplase, tenecteplase) có tính chọn lọc với fibrin tốt hơn.\nCâu 3. Alteplase (rtPA) có T½ ngắn nhất (~5 phút), nên dùng bolus tĩnh mạch trước rồi truyền liên tục để duy trì nồng độ.\nDễ nhầm – Nhầm reteplase/tenecteplase có nguồn gốc từ vi khuẩn giống streptokinase.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 9 (lưu ý sửa lỗi gõ 'Retaplase' thành Reteplase)."
+  },
+  {
+    "title": "S23-L06-009 · So sánh UFH và LMWH về cấu trúc chuỗi và đích ức chế",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "So sánh"
+    ],
+    "case_content": "Dựa vào sơ đồ so sánh trên slide LEC 6 trang 6 (cả hai đều có đoạn pentasaccharid gắn antithrombin):\n- Heparin không phân đoạn (UFH): dược lực học khó xác định, liều tùy từng bệnh nhân, sinh khả dụng thấp hơn, thời gian tác dụng ngắn.\n- Heparin trọng lượng phân tử thấp (LMWH): dược lực học dễ xác định, liều cố định, sinh khả dụng cao hơn, thời gian tác dụng lâu hơn.\nCâu 1. So sánh đích ức chế chính (Xa và IIa/thrombin) giữa UFH và LMWH.\nCâu 2. Vì sao một bệnh nhân thiếu hụt nặng antithrombin III lại giảm đáp ứng với cả UFH lẫn LMWH?\nCâu 3. Khi dùng thuốc chống đông đường tiêm cho phụ nữ mang thai hoặc bệnh nhân cần gây tê tủy sống/ngoài màng cứng, cần lưu ý chống chỉ định nào ở slide trang 6?",
+    "answer_key": "Câu 1. UFH (chuỗi dài) gắn qua AT III và ức chế cả Xa lẫn IIa/thrombin (cùng IXa, XIa, XIIa). LMWH (chuỗi ngắn hơn) gắn AT III qua đoạn pentasaccharid và ức chế chọn lọc mạnh yếu tố Xa (ít tác động lên thrombin hơn).\nCâu 2. Vì cả UFH và LMWH đều là thuốc kháng gián tiếp, bản thân chúng cần gắn vào antithrombin III (AT III) để làm tăng tốc độ bất hoạt yếu tố đông máu. Thiếu nặng AT III làm mất chất trung gian nên thuốc kém hiệu quả.\nCâu 3. Slide trang 6 nhấn mạnh: không bao giờ được thực hiện gây tê ngoài màng cứng hoặc gây tê tủy sống trong lúc đang sử dụng phác đồ heparin ở liều điều trị (nguy cơ tụ máu chèn ép tủy). Còn về thai kỳ, heparin không qua nhau thai nên dùng được khi có chỉ định.\nDễ nhầm – Cho rằng LMWH không cần antithrombin III để ức chế yếu tố Xa.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 5–6; LEC6_Handout_Thuoc_Chong_Dong_va_Tieu_Soi_Huyet.docx, mục 3.2 (bảng 3)."
+  },
+  {
+    "title": "S23-L06-010 · Phân tích tương tác thuốc làm tăng hoặc giảm nồng độ coumarin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Bảng sau tóm tắt ba nhóm tương tác thuốc kinh điển với dẫn xuất coumarin (slide LEC 6, trang 8):\n| Nhóm tương tác | Thuốc minh họa |\n|---|---|\n| Đẩy coumarin khỏi protein huyết tương | Clofibrat, phenylbutazon, sulfamid, tolbutamid |\n| Ức chế chuyển hóa coumarin ở gan | Allopurinol, chloramphenicol, cimetidin, diazepam |\n| Cảm ứng enzym gan (tăng chuyển hóa coumarin) | Barbiturat, rifampicin |\nCâu 1. Trả lời câu hỏi ở slide trang 10: khi dùng đồng thời coumarol và clofibrat, nồng độ coumarol tự do tăng hay giảm? Cần theo dõi xét nghiệm nào và hướng điều chỉnh (tăng hay giảm liều)?\nCâu 2. Khi phối hợp warfarin với rifampicin kéo dài, nguy cơ lâm sàng nghiêng về chảy máu hay huyết khối? Giải thích.\nCâu 3. Tính chất dược động học nào của coumarin khiến nó đặc biệt nhạy với các thuốc đẩy khỏi protein huyết tương?",
+    "answer_key": "Câu 1. Clofibrat đẩy coumarol khỏi phức hợp protein huyết tương làm nồng độ dạng tự do hoạt động tăng lên → nguy cơ chảy máu. Cần *giảm liều* coumarol (đáp án B ở slide trang 10) và theo dõi chặt xét nghiệm PT/INR (thời gian Quick/Howell theo slide).\nCâu 2. Nghiêng về nguy cơ huyết khối (giảm hiệu lực chống đông). Vì rifampicin cảm ứng enzym gan làm tăng tốc độ chuyển hóa và giảm nồng độ coumarin trong huyết tương.\nCâu 3. Coumarin gắn protein huyết tương với tỷ lệ rất cao (slide trang 8). Chỉ cần một tỷ lệ nhỏ bị đẩy ra dạng tự do cũng làm nồng độ thuốc có hoạt tính tăng vọt.\nDễ nhầm – Nghĩ rằng mọi tương tác thuốc với warfarin đều làm tăng nguy cơ chảy máu (quên nhóm cảm ứng enzym như rifampicin, barbiturat).\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 8 và 10."
+  },
+  {
+    "title": "S23-L06-011 · Cơ chế tiền thuốc của clopidogrel và yếu tố chủng tộc",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Slide LEC 6 trang 4 ghi nhận ngắn gọn về clopidogrel và ticlopidin: 'Dạng tiền thuốc, hoạt hóa qua CYP → yếu tố chủng tộc'.\nCâu 1. So sánh bản chất 'tiền thuốc' này với cơ chế tác động trực tiếp lên enzym COX-1 của aspirin.\nCâu 2. Vì sao đa hình di truyền của enzym CYP ở gan (liên quan yếu tố chủng tộc) lại ảnh hưởng tới hiệu quả chống kết tập tiểu cầu của clopidogrel?\nCâu 3. So sánh đích thụ thể của clopidogrel với abciximab trên màng tiểu cầu.",
+    "answer_key": "Câu 1. Clopidogrel và ticlopidin không có hoạt tính ngay khi uống mà cần chuyển hóa hoạt hóa qua hệ enzym CYP tại gan thành chất chuyển hóa có tác dụng. Aspirin tác động trực tiếp lên COX-1 của tiểu cầu.\nCâu 2. Nếu cá thể (hoặc nhóm chủng tộc) mang kiểu gen giảm hoạt tính enzym CYP chịu trách nhiệm hoạt hóa clopidogrel, lượng chất chuyển hóa có hoạt tính tạo ra thấp hơn → giảm hiệu quả ức chế kết tập tiểu cầu.\nCâu 3. Clopidogrel ức chế thụ thể ADP (P2Y₁₂), ngăn sự chiêu mộ và hoạt hóa thêm tiểu cầu. Abciximab là kháng thể đơn dòng ức chế thụ thể GPIIb/IIIa (bước gắn kết cuối cùng tạo cầu nối giữa các tiểu cầu), dùng đường tiêm trong cấp cứu.\nDễ nhầm – Cho rằng clopidogrel có hiệu lực giống hệt nhau ở mọi cá thể bất kể hoạt tính enzym chuyển hóa gan.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 3–4; LEC6_Handout_Thuoc_Chong_Dong_va_Tieu_Soi_Huyet.docx, bảng 2."
+  },
+  {
+    "title": "S23-L06-012 · So sánh hai thuốc chống đông uống: warfarin và dabigatran",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "So sánh"
+    ],
+    "case_content": "Bảng đối chiếu giả lập mô tả hai thuốc chống đông đường uống đều dùng dự phòng huyết khối:\n| Tiêu chí | Warfarin (coumarin) | Dabigatran |\n|---|---|---|\n| Đích tác dụng | Ức chế enzym khử vitamin K ở gan | Ức chế trực tiếp vị trí hoạt động của thrombin |\n| Khởi phát tác dụng | Chậm (24–36 giờ sau uống) | Nhanh hơn (không chờ cạn yếu tố cũ) |\n| Cần trung gian AT III? | Không | Không |\nCâu 1. Giải thích vì sao dabigatran không cần chờ 24–36 giờ như warfarin để tạo tác dụng chống đông.\nCâu 2. Nếu so với heparin không phân đoạn (UFH), dabigatran và UFH giống và khác nhau như thế nào khi cùng ức chế thrombin (IIa)?\nCâu 3. Xét nghiệm nào thường dùng để theo dõi hiệu quả chỉnh liều warfarin theo slide LEC 6 và handout?",
+    "answer_key": "Câu 1. Dabigatran gắn trực tiếp và ức chế ngay vị trí hoạt động của thrombin đã có sẵn trong máu. Warfarin chỉ ngăn gan tổng hợp mới yếu tố II, VII, IX, X nên phải chờ các yếu tố đã lưu hành sẵn trong huyết tương tiêu hao dần (24–36 giờ hoặc lâu hơn).\nCâu 2. Giống nhau: cả hai đều làm giảm hoạt tính thrombin (IIa), cản trở chuyển fibrinogen thành fibrin. Khác nhau: UFH dùng đường tiêm và ức chế thrombin *gián tiếp* qua trung gian antithrombin III (đồng thời ức chế Xa, IXa...); dabigatran dùng đường uống và ức chế *trực tiếp* thrombin (không cần AT III).\nCâu 3. Theo dõi warfarin bằng PT / INR (slide trang 8 nhắc thời gian Quick và thời gian Howell; chuẩn thực hành theo dõi INR).\nDễ nhầm – Nhầm lẫn giữa thuốc kháng thrombin trực tiếp (dabigatran) với kháng thrombin gián tiếp (heparin).\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 5, 7–8; LEC6_Handout_Thuoc_Chong_Dong_va_Tieu_Soi_Huyet.docx, bảng 5 và mục 3.4."
+  },
+  {
+    "title": "S23-L06-013 · Chống chỉ định và nguy cơ khi dùng thuốc tiêu fibrin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Bảng sau tóm tắt ba tình huống giả lập đều có tắc mạch nhưng có kèm yếu tố nguy cơ:\n| Tình huống | Yếu tố kèm theo |\n|---|---|\n| 1 | Vừa phẫu thuật lớn cách đây 4 ngày |\n| 2 | Mới sinh con cách đây 2 ngày |\n| 3 | Tăng huyết áp nghiêm trọng chưa kiểm soát |\nCâu 1. Theo slide LEC 6 trang 9, cả ba tình huống trên đều rơi vào nhóm chống chỉ định nào của thuốc tiêu fibrin (nêu rõ các mốc ngày trong slide)?\nCâu 2. Giải thích cơ chế sinh lý vì sao thuốc tiêu fibrin lại nguy hiểm trong Tình huống 1 và 2.\nCâu 3. Ngoài tác dụng làm tan cục máu đông trong tắc mạch, slide trang 9 còn nêu ứng dụng tại chỗ nào của thuốc tiêu fibrin đối với ổ mủ/dịch đọng?",
+    "answer_key": "Câu 1. Cả ba đều chống chỉ định dùng thuốc tiêu fibrin theo slide trang 9: sau phẫu thuật chưa quá 8 ngày (Tình huống 1 mới 4 ngày); mới đẻ hoặc sảy thai chưa quá 4 ngày (Tình huống 2 mới 2 ngày); cao huyết áp nghiêm trọng (Tình huống 3). Ngoài ra còn chống chỉ định với cầm máu bất thường và cơ địa dị ứng.\nCâu 2. Sau phẫu thuật hoặc sau sinh mới vài ngày, cơ thể đang cần mạng lưới fibrin để bịt kín các mạch máu vừa tổn thương. Thuốc tiêu fibrin kích hoạt plasmin làm tan cả các cục máu đông đang làm nhiệm vụ cầm máu bình thường đó, dẫn tới nguy cơ chảy máu ồ ạt.\nCâu 3. Slide nêu chỉ định: viêm mủ, đọng máu màng phổi hoặc ở các khớp xương, hạch, và bơm vào ống dẫn lưu mủ để tránh tắc.\nDễ nhầm – Nghĩ thuốc tiêu fibrin chỉ hòa tan đúng cục huyết khối bệnh lý mà không phá vỡ cục máu đông cầm máu ở vết mổ.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 9. Ba tình huống là giả lập."
+  },
+  {
+    "title": "S23-L06-014 · So sánh sự khác nhau giữa thuốc chống đông và thuốc tiêu fibrin",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "So sánh"
+    ],
+    "case_content": "Hai nhóm thuốc thường bị sinh viên Y2 nhầm lẫn khi gặp tình huống cục máu đông:\n- Nhóm X: Heparin, warfarin, rivaroxaban.\n- Nhóm Y: Streptokinase, alteplase, tenecteplase.\nCâu 1. Gọi tên đúng hai nhóm thuốc X và Y.\nCâu 2. Phân biệt rõ tác dụng của X và Y lên (a) sự hình thành cục máu đông mới; và (b) cục máu đông fibrin đã hình thành sẵn.\nCâu 3. Nối đúng mỗi nhóm với đích protein trung tâm (các yếu tố đông máu/AT III/vitamin K hay plasminogen/plasmin).",
+    "answer_key": "Câu 1. Nhóm X là thuốc chống đông máu. Nhóm Y là thuốc tiêu fibrin (tiêu sợi huyết).\nCâu 2. Nhóm X (chống đông) *ngăn chặn* tạo thêm fibrin và ngăn cục máu đông mới hình thành/lan rộng, nhưng không trực tiếp hòa tan cục fibrin đã tạo sẵn. Nhóm Y (tiêu fibrin) trực tiếp thúc đẩy *phá hủy/làm tan* cục máu đông fibrin đã hình thành để tái thông mạch.\nCâu 3. Nhóm X tác động lên dòng thác đông máu (AT III với heparin; enzym khử vitamin K với warfarin; yếu tố Xa với rivaroxaban). Nhóm Y tác động lên hệ tiêu sợi huyết (hoạt hóa plasminogen → plasmin để cắt fibrin).\nDễ nhầm – Nói rằng 'heparin làm tan cục máu đông đã có'.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 1, 5–9."
+  },
+  {
+    "title": "S23-L06-015 · Phân tích vai trò vitamin K đường tiêm tĩnh mạch và độc tính",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Giải thích cơ chế"
+    ],
+    "case_content": "Cuối bài giảng LEC 6 có câu hỏi thảo luận: 'Vitamin K có tiêm tĩnh mạch được không?' đồng thời slide trang 2 cảnh báo các độc tính như thiếu máu tan máu và vàng da tan máu ở trẻ sơ sinh.\nCâu 1. Dựa vào handout LEC 6 đối chiếu slide trang 2, vitamin K có thể tiêm tĩnh mạch không và cần lưu ý điều kiện an toàn gì?\nCâu 2. Nhóm người bệnh di truyền thiếu enzym nào trên hồng cầu được slide trang 2 cảnh báo có nguy cơ tan máu khi dùng vitamin K?\nCâu 3. Chỉ ra hai điểm ghi nhận sai/nhầm đơn vị về vitamin K trên slide gốc trang 2 đã được handout đính chính (về lứa tuổi trẻ sơ sinh và mức liều).",
+    "answer_key": "Câu 1. Có thể tiêm tĩnh mạch nhưng phải rất thận trọng, tiêm/truyền chậm và chỉ trong tình huống thật sự cấp cứu (ví dụ quá liều coumarin gây chảy máu nặng) vì nguy cơ phản vệ, tụt huyết áp. Thông thường ưu tiên đường uống hoặc dưới da.\nCâu 2. Người thiếu enzym G6PD (slide trang 2 ghi rõ: tan máu ở người thiếu G6PD).\nCâu 3. Hai đính chính theo handout: (1) Slide ghi 'trẻ sơ sinh < 30 tháng tuổi' — đúng ra trẻ sơ sinh là '< 30 ngày tuổi' (nguy cơ vàng da tan máu cao hơn với vitamin K₃ liều cao); (2) Slide ghi liều '100–200 mg/ngày' — rất cao so với thực hành lâm sàng thông thường của vitamin K₁ (cần thận trọng và tra cứu dược thư chuẩn khi kê đơn).\nDễ nhầm – Nghĩ rằng vitamin K vô hại nên có thể tiêm tĩnh mạch nhanh cho mọi trường hợp chảy máu.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 2 và 10; LEC6_Handout_Thuoc_Chong_Dong_va_Tieu_Soi_Huyet.docx, mục 1.2.1 (hộp đính chính) và phụ lục câu 4."
+  },
+  {
+    "title": "S23-L06-016 · Phân tích thuốc chống đông cầm máu tại chỗ",
+    "specialty": "hematology",
+    "difficulty": "medium",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Phân loại"
+    ],
+    "case_content": "Slide LEC 6 trang 2 liệt kê bốn nhóm thuốc làm đông máu tại chỗ:\n- Enzym làm đông máu: thrombokinase, thrombin.\n- Keo cao phân tử: pectin, albumin...\n- Gelatin, fibrin dạng xốp.\n- Muối kim loại nặng (FeCl₃) và thuốc làm săn (tanin, muối Al, Pb, Zn, KMnO₄ pha loãng).\nCâu 1. Giải thích cơ chế cầm máu của gelatin/fibrin dạng xốp.\nCâu 2. Phân biệt cơ chế tác dụng tại chỗ của FeCl₃ so với nhóm thuốc làm săn như tanin.\nCâu 3. Vì sao các enzym như thrombin hoặc muối FeCl₃ chỉ được dùng tại chỗ mà tuyệt đối không đưa vào lòng mạch toàn thân?",
+    "answer_key": "Câu 1. Gelatin và fibrin dạng xốp làm tăng diện tích tiếp xúc, kích hoạt và hủy tiểu cầu nhiều hơn tại vùng chảy máu, nhờ đó thúc đẩy đông máu nhanh hơn.\nCâu 2. FeCl₃ (muối kim loại nặng) làm biến tính albumin và kết tủa fibrin tại chỗ. Tanin và các thuốc làm săn gây co các mao mạch nhỏ.\nCâu 3. Nếu đưa trực tiếp thrombin hoặc FeCl₃ vào tuần hoàn sẽ gây đông máu/kết tủa protein ồ ạt ngay trong lòng mạch (huyết khối lan tỏa, tắc mạch đe dọa tính mạng).\nDễ nhầm – Cho rằng mọi thuốc gắn nhãn 'cầm máu' đều có thể dùng đường tiêm tĩnh mạch.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 2."
+  },
+  {
+    "title": "S23-L06-017 · Cơ chế tăng đông thoáng qua khi mới khởi trị warfarin",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "So sánh giả thuyết"
+    ],
+    "case_content": "Một tình huống học tập giả lập nhắc lại khái niệm trong handout LEC 6 (trích từ Huyết học SĐH): trong những ngày đầu mới dùng warfarin (kháng vitamin K) đơn độc, có thể xuất hiện biến chứng tắc mao mạch dưới da gây hoại tử da.\nHai sinh viên giải thích:\n- Sinh viên A: 'Vì warfarin trực tiếp kích hoạt tiểu cầu gây tắc mạch.'\n- Sinh viên B: 'Vì chất ức chế sinh lý phụ thuộc vitamin K giảm nhanh hơn các yếu tố gây đông.'\nCâu 1. Lời giải thích nào đúng cơ chế? Giải thích cụ thể vai trò của các protein liên quan (đối chiếu LEC 4).\nCâu 2. Từ đó giải thích vì sao trong thực hành chuyển tiếp, người ta hay dùng gối đầu heparin với coumarin vài ngày đầu (theo handout LEC 6).\nCâu 3. Nêu xét nghiệm và cửa sổ theo dõi đích được nêu trong handout LEC 6 khi duy trì warfarin.",
+    "answer_key": "Câu 1. Sinh viên B đúng. Ngoài các yếu tố gây đông II, VII, IX, X, gan còn cần vitamin K để tổng hợp các chất ức chế đông máu sinh lý là protein C và protein S (như nêu ở LEC 4). Khi mới khởi trị warfarin, protein C và S giảm nhanh hơn so với các yếu tố gây đông T½ dài (như II, IX, X), tạo ra trạng thái tăng đông thoáng qua dẫn đến nguy cơ tắc mao mạch và hoại tử da.\nCâu 2. Dùng gối đầu heparin (~3 ngày theo handout) giúp bảo vệ người bệnh bằng tác dụng chống đông tức thời trong giai đoạn các yếu tố gây đông chưa kịp giảm đủ và protein C/S đang tụt nhanh.\nCâu 3. Theo dõi bằng PT/INR; cửa sổ đích thông thường nêu trong handout là INR = 2,0–3,0 (nếu INR < 2 nguy cơ huyết khối; INR > 3 nguy cơ chảy máu tăng).\nDễ nhầm – Nghĩ thuốc kháng vitamin K chỉ làm giảm yếu tố gây đông nên không bao giờ có nghịch lý tăng đông sớm.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 7–8; LEC6_Handout_Thuoc_Chong_Dong_va_Tieu_Soi_Huyet.docx, mục 3.4 (hộp thực hành) và phụ lục câu 5; LEC 4. Sinh lý đông cầm máu.pdf, trang 11."
+  },
+  {
+    "title": "S23-L06-018 · Đọc biến đổi xét nghiệm trước và sau dùng hai nhóm thuốc",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Dự đoán thay đổi"
+    ],
+    "case_content": "Bảng giả lập ghi kết quả xét nghiệm đông máu của hai người khỏe mạnh trước và sau khi nhận hai thuốc khác nhau (không nêu tên thuốc):\n| Chỉ số | Người 1 (trước → sau) | Người 2 (trước → sau) | Khoảng tham chiếu |\n|---|---|---|---|\n| PT (giây) | 12,0 → 12,4 | 12,1 → 27,5 | 11–13 |\n| aPTT (giây) | 30,0 → 62,0 | 31,0 → 33,0 | 27–35 |\n| Thời gian chảy máu | Không đổi rõ | Không đổi rõ | Bình thường |\n| Thời điểm thay đổi | Nhanh sau khi tiêm | Sau 24–36 giờ uống | — |\nCâu 1. Nối Người 1 và Người 2 với đúng một trong hai nhóm: heparin không phân đoạn (UFH) hay dẫn xuất coumarin (warfarin). Nêu ít nhất ba dữ kiện quyết định.\nCâu 2. Nêu chất giải độc đặc hiệu tương ứng nếu xảy ra quá liều chảy máu ở từng người.\nCâu 3. Nếu giả sử xét nghiệm sau khi tiêm ở Người 1 là một thuốc *kháng kết tập tiểu cầu* như aspirin thay vì UFH, bảng kết quả sẽ thay đổi khác đi như thế nào?",
+    "answer_key": "Câu 1. Người 1 dùng heparin không phân đoạn (UFH): tác dụng nhanh sau tiêm, kéo dài rõ aPTT (62,0 giây > 35 giây) trong khi PT gần như không đổi. Người 2 dùng coumarin/warfarin: khởi phát chậm sau uống (24–36 giờ), kéo dài rõ PT (27,5 giây > 13 giây) trong khi aPTT ít đổi.\nCâu 2. Quá liều UFH (Người 1): dùng protamin. Quá liều warfarin/coumarin (Người 2): dùng vitamin K (trong chảy máu nặng cấp tính trên lâm sàng còn cần bổ sung yếu tố đông máu/huyết tương).\nCâu 3. Nếu dùng aspirin, PT và aPTT thường vẫn bình thường, nhưng *thời gian chảy máu* sẽ kéo dài do aspirin ức chế COX-1 tiểu cầu làm giảm kết dính/ngưng tập tiểu cầu.\nDễ nhầm – Nghĩ rằng cả aspirin, heparin và warfarin đều làm kéo dài đồng loạt PT và aPTT.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 3–8; LEC 4. Sinh lý đông cầm máu.pdf, trang 12. Dữ liệu bảng trước/sau là giả lập."
+  },
+  {
+    "title": "S23-L06-019 · So sánh hai giả thuyết gây tăng chảy máu khi phối hợp thuốc",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Nhận diện giới hạn"
+    ],
+    "case_content": "Một tình huống giả lập mô tả người đang dùng warfarin ổn định nhiều tháng bỗng xuất hiện chảy máu chân răng và bầm da sau khi bắt đầu dùng thêm một loại thuốc mới (chưa rõ tên thuốc) được vài ngày.\nCâu 1. Dựa vào slide LEC 6 trang 8, nêu hai cơ chế tương tác dược động học khác nhau có thể khiến thuốc mới làm tăng nồng độ và độc tính của warfarin (kèm ít nhất 2 ví dụ thuốc cho mỗi cơ chế).\nCâu 2. Vì sao dữ kiện hiện có chưa đủ để chọn giữa hai cơ chế trên và cần hỏi thêm thông tin gì?\nCâu 3. Nêu một tác dụng phụ ngoài xuất huyết liên quan tới dị ứng hoặc huyết học của dẫn xuất coumarin trên slide trang 8.",
+    "answer_key": "Câu 1. Hai cơ chế trên slide trang 8: (1) Đẩy coumarin ra khỏi phức hợp protein – huyết tương (ví dụ clofibrat, phenylbutazon, sulfamid, tolbutamid); (2) Ức chế enzym chuyển hóa coumarin ở gan (ví dụ allopurinol, chloramphenicol, cimetidin, diazepam). Cả hai đều làm tăng nồng độ coumarin có hoạt tính trong máu.\nCâu 2. Chưa đủ vì thiếu tên thuốc mới đã dùng, liều lượng, chức năng gan và xét nghiệm PT/INR tại thời điểm chảy máu (cũng như cần loại trừ nguyên nhân khác như giảm hấp thu thức ăn, thay đổi lượng vitamin K ăn vào hay bệnh lý chảy máu mới).\nCâu 3. Theo slide LEC 6 trang 8, coumarin còn có thể gây dị ứng, rụng tóc, viêm gan/thận, tăng bạch cầu ưa acid nhưng lại giảm hoặc mất bạch cầu.\nDễ nhầm – Cho rằng cứ chảy máu khi đang dùng warfarin thì chắc chắn do người bệnh tự uống quá liều warfarin.\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 8. Tình huống là giả lập."
+  },
+  {
+    "title": "S23-L06-020 · Phát hiện lỗi học thuật trên slide LEC 6 về đường nội sinh",
+    "specialty": "hematology",
+    "difficulty": "expert",
+    "tags": [
+      "Y học cơ sở",
+      "S2.3",
+      "LEC06",
+      "Phân tích sai số"
+    ],
+    "case_content": "Khi đối chiếu sơ đồ đông máu trên slide LEC 6 (trang 4–7) với sơ đồ chuẩn của bài sinh lý đông cầm máu (LEC 4, trang 8), sinh viên phát hiện nhãn 'Nội sinh' trên slide LEC 6 ghi: 'VII, XI, IX' còn nhãn 'Ngoại sinh' ghi 'III, VII'.\nCâu 1. Chỉ ra yếu tố bị ghi nhầm trong nhãn 'Nội sinh' ở slide LEC 6 và bổ sung các yếu tố chính xác của con đường nội sinh.\nCâu 2. Nếu sinh viên tin vào nhãn sai đó và suy luận rằng 'thiếu yếu tố VII sẽ làm kéo dài aPTT đơn độc', kết luận đúng phải sửa như thế nào?\nCâu 3. Nêu thêm một lỗi thuật ngữ hoặc đánh máy khác trong phần chống đông/tiêu fibrin của slide LEC 6 (từ handout bảng P1) để tránh nhầm khi học.",
+    "answer_key": "Câu 1. Yếu tố VII bị ghi nhầm vào con đường nội sinh (VII thuộc con đường ngoại sinh, đi cùng yếu tố III/TF). Con đường nội sinh chuẩn gồm: XII, XI, IX, VIII (cùng prekallikrein và HMWK khi khởi phát tiếp xúc).\nCâu 2. Sửa đúng: thiếu đơn độc yếu tố VII làm kéo dài *PT* (đường ngoại sinh), trong khi *aPTT* (đường nội sinh) vẫn bình thường.\nCâu 3. Các lỗi gõ khác trên slide LEC 6 đã được handout đính chính gồm: 'trirofiban' → tirofiban; 'abcximab' → abciximab; 'Phosphodyesterase' → phosphodiesterase; 'Cylostazol' → cilostazol; 'idoparinux' → idraparinux; 'út tương tác với CYP' → ít tương tác với CYP; 'Retaplase' → reteplase; 'Natri flourid' → natri fluorid; 'trẻ sơ sinh < 30 tháng tuổi' → < 30 ngày tuổi.\nDễ nhầm – Sao chép máy móc sơ đồ có lỗi in nhầm từ một bài giảng mà không đối chiếu chéo với bài sinh lý gốc (LEC 4).\nNguồn cho câu 1–3 – LEC 6. Thuốc chống đông và tiêu sợi huyết.pdf, trang 4–7, 9; LEC 4. Sinh lý đông cầm máu.pdf, trang 8; LEC6_Handout_Thuoc_Chong_Dong_va_Tieu_Soi_Huyet.docx, bảng P1."
+  }
+]
